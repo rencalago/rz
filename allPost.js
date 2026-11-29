@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/philippine-hawk-eagle-forest-birdwatching.jpg",
+    postNumber: 300,
+    title: "Birdwatching in the Philippines: Where, When and How",
+    desc: "Birdwatching in the Philippines: the best sites from Olango to Mount Apo, endemic birds to know, migrant season, beginner gear and a simple first trip in Cebu.",
+    datePublished: "29 November 2026",
+    comments: 0,
+    link: "./birdwatching-philippines-guide",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/laguindingan-diving-coral-reef-anthias.jpg",
     postNumber: 299,
     title: "Laguindingan Diving Guide: Lembeh Sea Dragon and Tips",
