@@ -174,6 +174,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/pasko-sa-tanjay-festival-2026-christmas-lights.jpg": [739, 400],
   "featured-images/philippine-coffee-trail-benguet-sagada-batangas-mt-apo.jpg": [1280, 400, 720],
   "featured-images/philippine-eagle-center.jpg": [2032, 400, 720],
+  "featured-images/philippine-hawk-eagle-forest-birdwatching.jpg": [1000, 400],
   "featured-images/philippines-ferry-travel-guide-routes-booking.jpg": [1280, 400],
   "featured-images/pintados-kasadyaan-festival-tacloban-guide.jpg": [768, 400],
   "featured-images/pondo-falls-biliran.jpg": [480, 400],
