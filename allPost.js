@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/calaguas-mahabang-buhangin-tinaga-island.jpg",
+    postNumber: 304,
+    title: "Calaguas Islands Guide: Mahabang Buhangin, Boats and Costs",
+    desc: "Plan a Calaguas trip: Mahabang Buhangin, Vinzons vs Paracale boats, joiner or charter, camping vs cottages, a 2D1N plan, budget and the best months to go.",
+    datePublished: "1 December 2026",
+    comments: 0,
+    link: "./calaguas-islands-travel-guide",
+    location: "Vinzons, Camarines Norte",
+    agodaDestination: "Daet",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/philippines-ferry-travel-guide-routes-booking.jpg",
     postNumber: 303,
     title: "15 Best Places to Visit in the Philippines Without Flying",
