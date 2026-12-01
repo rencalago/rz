@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/osmena-peak-traverse-to-kawasan.jpg",
+    postNumber: 302,
+    title: "15 Underrated Places to Visit in Cebu Beyond the Beaches",
+    desc: "Underrated places to visit in Cebu: heritage towns, cool highlands, quiet waterfalls, caves and a bird sanctuary, with how to get there and when to go.",
+    datePublished: "1 December 2026",
+    comments: 0,
+    link: "./underrated-places-to-visit-in-cebu",
+    location: "Cebu",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/kadayawan-festival-dancer-davao.jpg",
     postNumber: 301,
     title: "Philippines Travel Calendar 2027: Festivals and Holidays",
