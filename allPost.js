@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/mercedes-islands-camarines-norte-coast.jpg",
+    postNumber: 305,
+    title: "Mercedes Islands Guide: Apuao Sandbar and Island Hopping",
+    desc: "Mercedes Islands guide: the seven islands of Siete Pecados, the Apuao sandbar, Canimog lighthouse, boats from Mercedes, a day plan, costs and when to go.",
+    datePublished: "1 December 2026",
+    comments: 0,
+    link: "./mercedes-islands-travel-guide",
+    location: "Mercedes, Camarines Norte",
+    agodaDestination: "Daet",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/calaguas-mahabang-buhangin-tinaga-island.jpg",
     postNumber: 304,
     title: "Calaguas Islands Guide: Mahabang Buhangin, Boats and Costs",

@@ -148,6 +148,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/mayon-volcano-from-cagsawa-ruins-albay.jpg": [850, 400, 720],
   "featured-images/mayon-volcano-from-legazpi-bay.jpg": [1056, 400, 720],
   "featured-images/medellin-cebu-cane-field-highway.jpg": [800, 400],
+  "featured-images/mercedes-islands-camarines-norte-coast.jpg": [800, 400],
   "featured-images/michelin-guide-cebu-sashimi-sushi-calamansi.jpg": [1536, 400, 720],
   "featured-images/moalboal-sardine-run-and-pescador-island.jpg": [1024, 400],
   "featured-images/moalboal-tourism-in-cebu.jpg": [1024, 400],
