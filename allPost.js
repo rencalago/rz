@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/bicol-region-mayon-volcano-cagsawa-view.jpg",
+    postNumber: 306,
+    title: "Bicol Natural Park Guide: Mother Tree, Hornbills and Treks",
+    desc: "Bicol Natural Park guide: the Mother Tree, the Kalaw hornbill, how guided treks work through DENR in Daet, what to bring, costs and the best months to go.",
+    datePublished: "1 December 2026",
+    comments: 0,
+    link: "./bicol-natural-park-travel-guide",
+    location: "Basud, Camarines Norte",
+    agodaDestination: "Daet",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/mercedes-islands-camarines-norte-coast.jpg",
     postNumber: 305,
     title: "Mercedes Islands Guide: Apuao Sandbar and Island Hopping",
