@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/philippines-ferry-travel-guide-routes-booking.jpg",
+    postNumber: 303,
+    title: "15 Best Places to Visit in the Philippines Without Flying",
+    desc: "Skip the plane: 15 places in the Philippines you can reach by bus and ferry, with routes, travel times, sample loops, costs and tips for each trip.",
+    datePublished: "1 December 2026",
+    comments: 0,
+    link: "./best-places-to-visit-in-the-philippines-without-flying",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/osmena-peak-traverse-to-kawasan.jpg",
     postNumber: 302,
     title: "15 Underrated Places to Visit in Cebu Beyond the Beaches",
