@@ -1,7 +1,7 @@
 let newPostTwo = [
   {
     category: "Travel",
-    imagesrc: "./Images/featured-images/sinulog-2027-festival-queen-santo-nino.jpg",
+    imagesrc: "./Images/featured-images/kadayawan-festival-dancer-davao.jpg",
     postNumber: 301,
     title: "Philippines Travel Calendar 2027: Festivals and Holidays",
     desc: "Philippines travel calendar 2027: festivals month by month, the official holiday list, long weekends and seasonal weather to help you time your trip.",
