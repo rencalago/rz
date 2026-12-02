@@ -41,9 +41,7 @@ import { commentsReady } from "../config.js";
 import { SOCIAL } from "../layout.js";
 import { ICONS as ALL_ICONS } from "./icons.mjs";
 import { svgIcon as runtimeIcon } from "../icons.js";
-import { ADSENSE_CLIENT as RAW_ADSENSE_CLIENT, SQUARE_AD } from "../ad-codes.js";
 import { headerSignupHtml } from "../article-header.js";
-const ADSENSE_CLIENT = String(RAW_ADSENSE_CLIENT || "").trim();
 
 // Icons written by the build use the same markup as the ones the page scripts
 // draw (icons.js); the full set lives in _tools/icons.mjs.
@@ -664,9 +662,10 @@ const fontsBlock = `
 function withHeadAssets(html, file) {
   // Font Awesome is no longer used (see ICONS above).
   html = html.replace(/\s*<link\s+rel="stylesheet"\s+href="https:\/\/cdnjs\.cloudflare\.com\/ajax\/libs\/font-awesome\/[^"]+"[^>]*>/g, "");
-  // AdSense: drop any hand-pasted copy of the script outside the build:seo block;
-  // seoTags() writes the one copy every page gets.
-  html = html.replace(/(<!-- build:seo -->[\s\S]*?<!-- \/build:seo -->)|\s*<script async src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=[^"]*"\s*crossorigin="anonymous"><\/script>/g, (m, block) => block || "");
+  // AdSense has been removed from the site: drop its account tag and script
+  // wherever they still sit in a page.
+  html = html.replace(/\s*<meta name="google-adsense-account"[^>]*>/g, "");
+  html = html.replace(/\s*<script async src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, "");
   if (!html.includes("<!-- build:fonts -->")) {
     const styleLink = /(\n?[ \t]*)(<link rel="stylesheet" href="\.?\/style\.css")/;
     if (!styleLink.test(html)) {
@@ -1057,9 +1056,6 @@ function seoTags(html, slug, isPost, post) {
   // "All stories" pages 2, 3... are only lists of links: search engines may follow
   // them to reach the stories but should not show them in results.
   if (/^all-stories-\d+$/.test(slug) && !has("name", "robots")) tags.push(`<meta name="robots" content="noindex, follow" />`);
-  // AdSense: the account tag and the script go in every page's head, as Google asks.
-  if (ADSENSE_CLIENT && !has("name", "google-adsense-account")) tags.push(`<meta name="google-adsense-account" content="${ADSENSE_CLIENT}" />`);
-  if (ADSENSE_CLIENT) tags.push(`<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}" crossorigin="anonymous"></script>`);
   if (!has("rel", "canonical")) tags.push(`<link rel="canonical" href="${url}" />`);
   if (!has("property", "og:type")) tags.push(`<meta property="og:type" content="${isPost ? "article" : "website"}" />`);
   if (!has("property", "og:site_name")) tags.push(`<meta property="og:site_name" content="Ren Calago Blog" />`);
@@ -1110,10 +1106,10 @@ function checkSearchSnippet(html, file) {
   }
 }
 
-// STEP: title band and ad box written into the page (layout shift) ----------------
+// STEP: title band written into the page (layout shift) ----------------
 // post.js used to build these in the browser: it moved the title into a band
-// above the article and put the AdSense square at the top of the article text.
-// Both happened after the page had appeared, so everything below jumped down,
+// above the article. That happened after the page had appeared, so everything
+// below jumped down,
 // which Search Console reported as "CLS issue: more than 0.25 (mobile)".
 // Now the build writes them into the HTML, and post.js only wires them up.
 
@@ -1142,17 +1138,9 @@ function withArticleHeader(html, file, isPost) {
   return html;
 }
 
-// The AdSense square at the top of the article text, with its space reserved
-// in style.css (.ad-square), so the text does not move when the ad arrives.
-function withSquareAd(html, file) {
-  const code = String(SQUARE_AD || "").trim();
-  if (!html.includes("<!-- build:ad -->")) {
-    if (!code) return html;
-    html = html.replace(/(<article class="full-content">)/, "$1<!-- build:ad --><!-- /build:ad -->");
-    if (!html.includes("<!-- build:ad -->")) return html;
-  }
-  const box = code ? `<aside class="ad-square" aria-label="Advertisement">${code}</aside>` : "";
-  return fillBlock(html, "ad", box, file);
+// AdSense has been removed: take out the old ad box markers from each article.
+function withoutSquareAd(html) {
+  return html.replace(/<!-- build:ad -->[\s\S]*?<!-- \/build:ad -->/g, "");
 }
 
 function buildPages(site, destinationPages) {
@@ -1197,7 +1185,7 @@ function buildPages(site, destinationPages) {
         warnings.push(`${file}: no <div class="title"><h1> block, so no breadcrumb trail was added`);
       }
       html = withImageSizes(html);
-      html = withSquareAd(html, file);
+      html = withoutSquareAd(html);
       html = ensureRelatedMarkers(html);
       if (html.includes("<!-- build:related -->")) html = fillBlock(html, "related", relatedBlock(related.get(slug)), file);
       html = ensureShareMarkers(html);

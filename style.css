@@ -1268,11 +1268,6 @@ my-sidebar {
   color: var(--muted);
 }
 
-/* Empty ad containers: paste your AdSense units inside .ad-slot */
-.ad-slot:empty {
-  display: none;
-}
-
 /* ===== Footer ===== */
 .site-footer {
   background: var(--deep);
@@ -2111,56 +2106,6 @@ my-sidebar {
   content: "";
   display: block;
   clear: both;
-}
-
-.ad-square {
-  float: right;
-  width: 250px;
-  max-width: 100%;
-  /* Space kept for a 250x250 rectangle ad, so the text does not move when the
-     ad arrives (layout shift). See ad-codes.js. */
-  min-height: 250px;
-  margin: 4px 0 16px 24px;
-  line-height: 0;
-}
-
-.ad-square ins.adsbygoogle {
-  width: 100%;
-  min-height: 250px;
-}
-
-/* No ad came, but the reader can already see the box: keep the space (closing
-   it would make the text jump) and show it as a quiet empty panel. */
-.ad-square.is-unfilled {
-  border-radius: 6px;
-  background: #eef3f2;
-}
-
-.ad-square--placeholder {
-  aspect-ratio: 1 / 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 1.5px dashed #8fa5a3;
-  border-radius: 6px;
-  background: #fff;
-  color: var(--muted);
-  font-size: 13px;
-  text-align: center;
-  line-height: 1.4;
-}
-
-@media (max-width: 600px) {
-  .ad-square {
-    float: none;
-    display: block;
-    margin: 16px auto;
-  }
-}
-
-/* Hidden when AdSense has no ad to show, so no empty space is left */
-.ad-square.is-empty {
-  display: none;
 }
 
 /* Klook and Agoda widgets (klook-codes.js, agoda-codes.js): full-width boxes inside the article text */
