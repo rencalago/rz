@@ -662,10 +662,9 @@ const fontsBlock = `
 function withHeadAssets(html, file) {
   // Font Awesome is no longer used (see ICONS above).
   html = html.replace(/\s*<link\s+rel="stylesheet"\s+href="https:\/\/cdnjs\.cloudflare\.com\/ajax\/libs\/font-awesome\/[^"]+"[^>]*>/g, "");
-  // AdSense has been removed from the site: drop its account tag and script
-  // wherever they still sit in a page.
-  html = html.replace(/\s*<meta name="google-adsense-account"[^>]*>/g, "");
-  html = html.replace(/\s*<script async src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, "");
+  // AdSense: drop any hand-pasted copy of the script outside the build:seo block;
+  // seoTags() writes the one copy every page gets.
+  html = html.replace(/(<!-- build:seo -->[\s\S]*?<!-- \/build:seo -->)|\s*<script async src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, (m, block) => block || "");
   if (!html.includes("<!-- build:fonts -->")) {
     const styleLink = /(\n?[ \t]*)(<link rel="stylesheet" href="\.?\/style\.css")/;
     if (!styleLink.test(html)) {
@@ -1056,6 +1055,8 @@ function seoTags(html, slug, isPost, post) {
   // "All stories" pages 2, 3... are only lists of links: search engines may follow
   // them to reach the stories but should not show them in results.
   if (/^all-stories-\d+$/.test(slug) && !has("name", "robots")) tags.push(`<meta name="robots" content="noindex, follow" />`);
+  // AdSense: the script goes in every page's head.
+  tags.push(`<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4229724093840415" crossorigin="anonymous"></script>`);
   if (!has("rel", "canonical")) tags.push(`<link rel="canonical" href="${url}" />`);
   if (!has("property", "og:type")) tags.push(`<meta property="og:type" content="${isPost ? "article" : "website"}" />`);
   if (!has("property", "og:site_name")) tags.push(`<meta property="og:site_name" content="Ren Calago Blog" />`);
