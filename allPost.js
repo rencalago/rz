@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/apayao-travel-guide-underground-river.jpg",
+    postNumber: 307,
+    title: "Apayao Travel Guide: 20 Places, Itinerary and Costs",
+    desc: "Apayao travel guide: Dupag rocks, Lussok Crystal Cave, Pudtol's church ruins and Calanasan's peaks, with 3 to 5 day plans, transport, lodging and costs.",
+    datePublished: "2 December 2026",
+    comments: 0,
+    link: "./apayao-travel-guide",
+    location: "Luna, Apayao",
+    agodaDestination: "Tuguegarao",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/bicol-region-mayon-volcano-cagsawa-view.jpg",
     postNumber: 306,
     title: "Bicol Natural Park Guide: Mother Tree, Hornbills and Treks",
