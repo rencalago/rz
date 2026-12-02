@@ -2,14 +2,8 @@
 import { newPostTwo } from "./allPost.js";
 import { regionsOf } from "./regions.js";
 import { registerLayout, thumb, srcsetAttrs, escapeHtml as esc, metaLine, storyCard } from "./layout.js";
-import { ADSENSE_CLIENT } from "./ad-codes.js";
-import { afterFirstInteraction, loadAdSenseScript } from "./third-party.js";
 
 registerLayout();
-
-// AdSense (Auto ads) starts after the page has drawn: on the first scroll or tap,
-// or a few seconds after loading, so the hero photo and menu are not kept waiting.
-afterFirstInteraction(() => loadAdSenseScript(ADSENSE_CLIENT));
 
 // SETTINGS you may want to edit -----------------------------------------------
 const PER_PAGE = 6; // stories per page in "Latest stories"

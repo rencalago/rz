@@ -9,7 +9,7 @@
 //   ("Cebu and Bohol"), the one named first wins.
 // - One Klook widget per article, at most. It sits in the article text, right
 //   after the first paragraph that mentions one of the widget's keywords
-//   (from the third paragraph on, so it never sits beside the AdSense square).
+//   (from the third paragraph on, so it never sits in the intro).
 //   If both widgets match, the keyword that comes first in the article wins.
 // - No keyword anywhere in the article: the first widget that has a code goes
 //   at the bottom of the article instead.
@@ -21,7 +21,6 @@
 // - Manual override: put <div class="klook-here"></div> in an article where the
 //   widget should go. Optional: data-place="cebu" (any match word) and
 //   data-widget="tours" or "activities".
-// - The AdSense square at the top of the article is not affected.
 //
 // To add a place: copy a block below, set its name and "match" words (lower
 // case words found in the article's location), and paste the Travelpayouts

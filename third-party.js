@@ -1,4 +1,4 @@
-// Third-party scripts (AdSense, the Agoda and Klook widgets) load after the page
+// Third-party scripts (the Agoda and Klook widgets) load after the page
 // has drawn, so the story, its photo and the menu appear first. Used by
 // layout.js, app.js and post.js. Every function does nothing outside a browser,
 // because the build also runs layout.js and app.js (in Node).
@@ -53,19 +53,6 @@ export function whenNear(el, fn, margin = "800px") {
     );
     io.observe(el);
   });
-}
-
-// Adds the AdSense script once. Ad slots already pushed to window.adsbygoogle
-// are filled as soon as it arrives; Auto ads start then too.
-export function loadAdSenseScript(client) {
-  if (!inBrowser || !client) return;
-  if (document.querySelector('script[data-adsense-loader], script[src*="adsbygoogle.js"]')) return;
-  const s = document.createElement("script");
-  s.async = true;
-  s.crossOrigin = "anonymous";
-  s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(client)}`;
-  s.dataset.adsenseLoader = "1";
-  document.head.appendChild(s);
 }
 
 // Ad and widget frames arrive without a title, which screen readers announce

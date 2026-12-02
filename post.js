@@ -2,13 +2,12 @@
 // lazy-loaded images, the share bar and the comment form.
 import { newPostTwo } from "./allPost.js";
 import * as config from "./config.js";
-import { ADSENSE_CLIENT, SQUARE_AD } from "./ad-codes.js";
 import { KLOOK_PLACES } from "./klook-codes.js";
 import { AGODA_PLACES, AGODA_TEMPLATE, STAY_KEYWORDS } from "./agoda-codes.js";
 import { registerLayout, currentSlug, escapeHtml as esc } from "./layout.js";
 import { svgIcon } from "./icons.js";
 import { headerSignupHtml } from "./article-header.js";
-import { afterFirstInteraction, whenNear, loadAdSenseScript } from "./third-party.js";
+import { whenNear } from "./third-party.js";
 
 // Read the settings defensively: an old config.js (without these names) must
 // never stop the page from loading. Comments simply stay off until it is updated.
@@ -25,7 +24,6 @@ const post = newPost.find((item) => item.link.replace("./", "") === slug);
 articleEssential();
 buildArticleHeader();
 cleanOldSidebar();
-insertArticleAd();
 insertKlookWidget();
 insertAgodaWidget();
 improveImages();
@@ -102,31 +100,6 @@ function articleEssential() {
   if (commentsLink) postingMeta.querySelector("p").append(commentsLink);
 }
 
-// SQUARE AD: only added when SQUARE_AD in ad-codes.js has code in it.
-// If it is empty, the article is shown exactly as it was before (no box).
-// The build writes the box (with its reserved height, see .ad-square in
-// style.css) at the top of the article text, so adding it here no longer
-// pushes the text down. Creating it here is only a fallback for unbuilt pages.
-function insertArticleAd() {
-  if (!post) return; // listed articles only (not the contact page)
-  const hasCode = (SQUARE_AD || "").trim() !== "";
-  if (!hasCode) return; // IF no ad code: regular article layout
-
-  const body = document.querySelector(".full-content");
-  if (!body) return;
-
-  let box = body.querySelector(":scope > .ad-square");
-  if (!box) {
-    box = document.createElement("aside");
-    box.className = "ad-square";
-    box.setAttribute("aria-label", "Advertisement");
-    box.innerHTML = SQUARE_AD;
-    body.insertBefore(box, body.firstChild);
-  }
-
-  loadAdSense(() => collapseIfUnfilled(box));
-}
-
 // KLOOK WIDGET: one horizontal Klook widget per article, from klook-codes.js.
 // 1. A manual spot in the article HTML wins: <div class="klook-here"></div>,
 //    optionally with data-place="negros" (a match word) and
@@ -161,9 +134,8 @@ function insertKlookWidget() {
   if (place) {
     const widgets = usableWidgets(place);
     if (!widgets.length) return;
-    // Paragraphs of the article itself (not image captions or the ad box).
-    // The first two (the intro, beside the AdSense square) are skipped so the
-    // two ads never sit together at the top.
+    // Paragraphs of the article itself (not image captions). The first two
+    // (the intro) are skipped so the widget never sits at the very top.
     const paragraphs = Array.from(body.children).filter((el) => el.tagName === "P").slice(2);
     const hit = firstKeywordParagraph(paragraphs, widgets);
     const box = makeKlookBox((hit ? hit.widget : widgets[0]).code);
@@ -392,55 +364,6 @@ function setHtmlWithScripts(el, html) {
     s.text = old.text;
     old.replaceWith(s);
   });
-}
-
-// AdSense leaves an empty slot when it has no ad to show. The box keeps its
-// reserved space while it waits. If no ad comes (or an ad blocker stops it),
-// the space is closed up only while the box is still below the screen: closing
-// it once the reader can see it, or has scrolled past it, would make the text
-// jump (Core Web Vitals counts that as layout shift). Otherwise it waits and
-// tries again, and a box the reader has already passed keeps its space.
-function collapseIfUnfilled(box) {
-  const ins = box.querySelector("ins.adsbygoogle");
-  if (!ins) return;
-  let tries = 0;
-  const timer = setInterval(function () {
-    tries += 1;
-    const status = ins.getAttribute("data-ad-status");
-    if (status === "filled") {
-      clearInterval(timer);
-      return;
-    }
-    if (status !== "unfilled" && tries <= 40) return;
-    box.classList.add("is-unfilled");
-    if (box.getBoundingClientRect().top > window.innerHeight) {
-      box.classList.add("is-empty");
-      clearInterval(timer);
-    } else if (box.getBoundingClientRect().bottom < 0 || tries > 240) {
-      clearInterval(timer); // already scrolled past: leave the space alone
-    }
-  }, 250);
-}
-
-// Asks AdSense to fill the ad slot(s) on this page. The request is queued now;
-// the AdSense script itself loads after the article has drawn (first scroll or
-// tap, or a few seconds after loading), then fills the queued slots. afterLoad
-// runs once the script has been added.
-function loadAdSense(afterLoad) {
-  const client = (ADSENSE_CLIENT || "").trim();
-  if (!client) {
-    console.warn("Ads: add your publisher ID (ADSENSE_CLIENT) in ad-codes.js.");
-    return;
-  }
-  afterFirstInteraction(() => {
-    loadAdSenseScript(client);
-    if (afterLoad) afterLoad();
-  });
-  try {
-    (window.adsbygoogle = window.adsbygoogle || []).push({});
-  } catch (e) {
-    console.warn("Ads: could not show the ad yet.", e);
-  }
 }
 
 // Photos in the article: load them lazily and make sure each has alt text.

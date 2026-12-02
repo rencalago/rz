@@ -54,7 +54,7 @@ const fixAmpersands = (html) =>
   html.replace(/&(?!(?:[a-zA-Z][a-zA-Z0-9]*|#[0-9]+|#x[0-9a-fA-F]+);)/g, "&amp;");
 
 // The browser modules app.js and layout.js need (directly or through each other).
-const MODULES = ["allPost", "layout", "app", "regions", "icons", "image-variants", "third-party", "ad-codes"];
+const MODULES = ["allPost", "layout", "app", "regions", "icons", "image-variants", "third-party"];
 
 // overrides: { "image-variants": "<source>" } uses that source instead of the
 // file on disk (the build passes the image list it has just worked out).
