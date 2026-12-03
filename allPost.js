@@ -1,5 +1,17 @@
 let newPostTwo = [
   {
+    category: "News",
+    imagesrc: "./Images/featured-images/philippines-ferry-travel-guide-routes-booking.jpg",
+    postNumber: 308,
+    title: "Christmas Ferry Travel in Cebu 2026: Schedules and Tips",
+    desc: "Sailing out of Cebu this Christmas? Holiday ferry schedule changes, Coast Guard alert dates, the busiest days at the pier and how to get a seat on a full boat.",
+    datePublished: "3 December 2026",
+    comments: 0,
+    link: "./christmas-ferry-travel-cebu-2026-schedules-tips",
+    location: "Cebu City, Cebu",
+    author: "Ren Calago",
+  },
+  {
     category: "Travel",
     imagesrc: "./Images/featured-images/apayao-travel-guide-underground-river.jpg",
     postNumber: 307,
