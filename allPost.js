@@ -6,6 +6,7 @@ let newPostTwo = [
     title: "New Year's Eve in Cebu 2026: Fireworks and Countdown",
     desc: "Where to watch New Year's Eve fireworks in Cebu in 2026: the free city countdown, hilltop and seaside packages, firecracker rules and the ride home.",
     datePublished: "4 December 2026",
+    dateModified: "5 December 2026",
     comments: 0,
     link: "./new-years-eve-cebu-2026-fireworks-countdown",
     location: "Cebu City, Cebu",
