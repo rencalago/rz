@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "News",
+    imagesrc: "./Images/featured-images/new-years-eve-philippines-fireworks-guide.jpg",
+    postNumber: 309,
+    title: "New Year's Eve in Cebu 2026: Fireworks and Countdown",
+    desc: "Where to watch New Year's Eve fireworks in Cebu in 2026: the free city countdown, hilltop and seaside packages, firecracker rules and the ride home.",
+    datePublished: "4 December 2026",
+    comments: 0,
+    link: "./new-years-eve-cebu-2026-fireworks-countdown",
+    location: "Cebu City, Cebu",
+    author: "Ren Calago",
+  },
+  {
+    category: "News",
     imagesrc: "./Images/featured-images/philippines-ferry-travel-guide-routes-booking.jpg",
     postNumber: 308,
     title: "Christmas Ferry Travel in Cebu 2026: Schedules and Tips",
