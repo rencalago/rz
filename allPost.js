@@ -1,7 +1,7 @@
 let newPostTwo = [
   {
     category: "News",
-    imagesrc: "./Images/featured-images/new-years-eve-philippines-fireworks-guide.jpg",
+    imagesrc: "./Images/featured-images/new-years-eve-cebu-city-fireworks-skyline.jpg",
     postNumber: 309,
     title: "New Year's Eve in Cebu 2026: Fireworks and Countdown",
     desc: "Where to watch New Year's Eve fireworks in Cebu in 2026: the free city countdown, hilltop and seaside packages, firecracker rules and the ride home.",
