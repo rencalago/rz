@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/burnham-park-lake-baguio-swan-boats.jpg",
+    postNumber: 312,
+    title: "Baguio on a 2-Day Budget: Costs, Plan and Cheap Eats",
+    desc: "Baguio on a 2-day budget: about ₱3,500 to ₱5,800 per person from Manila, with bus fares, a cheap room near Burnham, a walking plan, cheap eats and fees.",
+    datePublished: "6 December 2026",
+    comments: 0,
+    link: "./baguio-2-day-budget-trip",
+    location: "Baguio City, Benguet",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/black-nazarene-traslacion-manila-visitor-guide.jpg",
     postNumber: 311,
     title: "Traslacion 2027: Black Nazarene Schedule, Route, Closures",
