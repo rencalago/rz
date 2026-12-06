@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/black-nazarene-traslacion-manila-visitor-guide.jpg",
+    postNumber: 311,
+    title: "Traslacion 2027: Black Nazarene Schedule, Route, Closures",
+    desc: "Traslacion 2027 on January 9: the Black Nazarene schedule, Pahalik, the route from Quirino Grandstand to Quiapo, road closures and what you can bring.",
+    datePublished: "6 December 2026",
+    comments: 0,
+    link: "./traslacion-2027-black-nazarene-schedule-route-road-closures",
+    location: "Manila",
+    agodaDestination: "Manila",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/cebu-white-sand-beach-bangka-boats-aerial.jpg",
     postNumber: 310,
     title: "New Year Long Weekend: Short Trips from Cebu and Dumaguete",
