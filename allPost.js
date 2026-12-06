@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/taoist-temple-cebu-city-beverly-hills.jpg",
+    postNumber: 314,
+    title: "Taoist Temple, Cebu City: How to Visit and What to Know",
+    desc: "Taoist Temple in Lahug, Cebu City: free entry, opening hours, dress code, how to get up to Beverly Hills, the 81 steps, temple etiquette and nearby Busay stops.",
+    datePublished: "7 December 2026",
+    comments: 0,
+    link: "./taoist-temple-cebu-city-how-to-visit",
+    location: "Cebu City, Cebu",
+    agodaDestination: "Cebu City",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/siquijor-island-beach-best.jpg",
     postNumber: 313,
     title: "Cambugahay Falls, Siquijor: Entrance Fee, Rope Swing, Tips",
