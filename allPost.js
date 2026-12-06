@@ -1,5 +1,17 @@
 let newPostTwo = [
   {
+    category: "Travel",
+    imagesrc: "./Images/featured-images/cebu-white-sand-beach-bangka-boats-aerial.jpg",
+    postNumber: 310,
+    title: "New Year Long Weekend: Short Trips from Cebu and Dumaguete",
+    desc: "Five days off from Dec 30 to Jan 3: island and hill trips out of Cebu City and Dumaguete, with ferry routes, return-day tips and 3- and 5-day plans.",
+    datePublished: "6 December 2026",
+    comments: 0,
+    link: "./new-year-long-weekend-short-trips-cebu-dumaguete",
+    location: "Cebu City, Cebu",
+    author: "Ren Calago",
+  },
+  {
     category: "News",
     imagesrc: "./Images/featured-images/new-years-eve-cebu-city-fireworks-skyline.jpg",
     postNumber: 309,
