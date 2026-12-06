@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/siquijor-island-beach-best.jpg",
+    postNumber: 313,
+    title: "Cambugahay Falls, Siquijor: Entrance Fee, Rope Swing, Tips",
+    desc: "Cambugahay Falls in Lazi, Siquijor: the entrance fee, how the rope swing and rafts work, getting there, the best time to go and nearby stops for a full morning.",
+    datePublished: "6 December 2026",
+    comments: 0,
+    link: "./cambugahay-falls-siquijor-entrance-fee-rope-swing-tips",
+    location: "Lazi, Siquijor",
+    agodaDestination: "Siquijor",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/burnham-park-lake-baguio-swan-boats.jpg",
     postNumber: 312,
     title: "Baguio on a 2-Day Budget: Costs, Plan and Cheap Eats",
