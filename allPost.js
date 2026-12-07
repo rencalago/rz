@@ -1,5 +1,17 @@
 let newPostTwo = [
   {
+    category: "Travel",
+    imagesrc: "./Images/featured-images/bohol-itinerary-2-3-days-chocolate-hills.jpg",
+    postNumber: 317,
+    title: "Chocolate Hills, Bohol: How to Visit, Fees and Best Time",
+    desc: "Visiting the Chocolate Hills in Carmen, Bohol: current entrance fee, the 214-step climb, getting there by bus or tour, brown season and other viewpoints.",
+    datePublished: "7 December 2026",
+    comments: 0,
+    link: "./chocolate-hills-bohol-how-to-visit-fees-best-time",
+    location: "Carmen, Bohol",
+    author: "Ren Calago",
+  },
+  {
     category: "News",
     imagesrc: "./Images/featured-images/mactan-cebu-airport-terminal-2-interior.jpg",
     postNumber: 316,
