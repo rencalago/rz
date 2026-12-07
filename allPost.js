@@ -1,5 +1,17 @@
 let newPostTwo = [
   {
+    category: "Travel",
+    imagesrc: "./Images/featured-images/tanay-rizal-tinipak-river-daraitan.jpg",
+    postNumber: 322,
+    title: "Tanay, Rizal: Tourist Spots, Falls and Mountain Day Trips",
+    desc: "A complete Tanay, Rizal guide: Daranak and Batlag Falls, Mt. Daraitan and Tinipak River, Treasure Mountain, beginner hikes, fees, getting there and best times.",
+    datePublished: "7 December 2026",
+    comments: 0,
+    link: "./tanay-rizal-tourist-spots-falls-mountain-day-trips",
+    location: "Tanay, Rizal",
+    author: "Ren Calago",
+  },
+  {
     category: "News",
     imagesrc: "./Images/featured-images/mactan-resort-day-pass-white-sand-beach.jpg",
     postNumber: 321,
