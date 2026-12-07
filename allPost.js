@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/manila-airport-airlines.jpg",
+    postNumber: 318,
+    title: "Cheap Domestic Flights: Seat Sales, Baggage and Booking Tips",
+    desc: "How to score cheap domestic flights: when seat sales happen, what promo fares include, baggage rules on Cebu Pacific, PAL and AirAsia, and hidden fees.",
+    datePublished: "7 December 2026",
+    comments: 0,
+    link: "./cheap-domestic-flights-seat-sales-baggage-booking-tips",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/bohol-itinerary-2-3-days-chocolate-hills.jpg",
     postNumber: 317,
     title: "Chocolate Hills, Bohol: How to Visit, Fees and Best Time",
