@@ -1,5 +1,18 @@
 let newPostTwo = [
   {
+    category: "News",
+    imagesrc: "./Images/featured-images/mactan-cebu-airport-terminal-2-interior.jpg",
+    postNumber: 316,
+    title: "New International Flights to Cebu This Holiday Season",
+    desc: "New nonstop flights at Mactan-Cebu this holiday season: Nagoya, Shanghai, Hanoi and Ho Chi Minh City, with flying days, night departures, visas and travel tax.",
+    datePublished: "7 December 2026",
+    comments: 0,
+    link: "./new-international-flights-cebu-holiday-season",
+    location: "Lapu-Lapu City, Cebu",
+    agodaDestination: "Lapu-Lapu City",
+    author: "Ren Calago",
+  },
+  {
     category: "Travel",
     imagesrc: "./Images/featured-images/lake-sebu-south-cotabato.jpg",
     postNumber: 315,
