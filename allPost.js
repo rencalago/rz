@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/lake-sebu-south-cotabato.jpg",
+    postNumber: 315,
+    title: "GenSan, Sarangani and Lake Sebu Loop: A 5-Day Route",
+    desc: "A 5-day GenSan, Lake Sebu and Sarangani loop: the best order, vans and travel times, nights at each stop, the fish port at dawn, Gumasa Beach and rough costs.",
+    datePublished: "7 December 2026",
+    comments: 0,
+    link: "./gensan-sarangani-lake-sebu-loop",
+    location: "General Santos City, South Cotabato",
+    agodaDestination: "General Santos",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/taoist-temple-cebu-city-beverly-hills.jpg",
     postNumber: 314,
     title: "Taoist Temple, Cebu City: How to Visit and What to Know",
