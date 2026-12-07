@@ -1,5 +1,17 @@
 let newPostTwo = [
   {
+    category: "News",
+    imagesrc: "./Images/featured-images/mactan-resort-day-pass-white-sand-beach.jpg",
+    postNumber: 321,
+    title: "New Hotels and Attractions Opening in the Philippines 2027",
+    desc: "New hotels and travel upgrades opening in the Philippines in 2027: Nustar's Grand Summit, Courtyard Boracay, The Lind Coron, Caticlan terminal and MRT-7.",
+    datePublished: "7 December 2026",
+    comments: 0,
+    link: "./new-hotels-attractions-opening-philippines-2027",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
     category: "Travel",
     imagesrc: "./Images/featured-images/where-to-eat-lechon-in-cebu.jpg",
     postNumber: 320,
