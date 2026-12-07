@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/boracay-beach-island-philippines.jpg",
+    postNumber: 319,
+    title: "Boracay Travel Guide: Stations, Fees and Getting Around",
+    desc: "A complete Boracay guide: White Beach stations compared, jetty and environmental fees, e-trike fares, island rules, best months, things to do and a 3-day plan.",
+    datePublished: "7 December 2026",
+    comments: 0,
+    link: "./boracay-travel-guide-stations-fees-getting-around",
+    location: "Boracay, Aklan",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/manila-airport-airlines.jpg",
     postNumber: 318,
     title: "Cheap Domestic Flights: Seat Sales, Baggage and Booking Tips",
