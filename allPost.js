@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/intramuros-manila.jpg",
+    postNumber: 324,
+    title: "Intramuros Guide: Entrance Fees, Kalesa and Walking Route",
+    desc: "Intramuros guide: entrance fees and hours for Fort Santiago, Casa Manila and San Agustin, official kalesa rates, free weekend tours and an easy walking route.",
+    datePublished: "7 December 2026",
+    comments: 0,
+    link: "./intramuros-guide-entrance-fees-kalesa-walking-route",
+    location: "Intramuros, Manila",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/papaya-cove-nasugbu-batangas-beach.jpg",
     postNumber: 323,
     title: "Batangas Beaches Near Manila: Where to Go, How to Get There",
