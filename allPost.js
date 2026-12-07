@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/where-to-eat-lechon-in-cebu.jpg",
+    postNumber: 320,
+    title: "Filipino Food by Region: What to Eat Where",
+    desc: "Filipino food by region, from Ilocos bagnet and Bicol Express to Cebu lechon, Iloilo batchoy and Mindanao tuna: what to eat on each island and where to find it.",
+    datePublished: "7 December 2026",
+    comments: 0,
+    link: "./filipino-food-by-region-what-to-eat-where",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/boracay-beach-island-philippines.jpg",
     postNumber: 319,
     title: "Boracay Travel Guide: Stations, Fees and Getting Around",
