@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/papaya-cove-nasugbu-batangas-beach.jpg",
+    postNumber: 323,
+    title: "Batangas Beaches Near Manila: Where to Go, How to Get There",
+    desc: "Batangas beaches near Manila compared: Nasugbu and Fortune Island, Calatagan sandbars, Anilao, Masasa on Tingloy and Laiya, with fees, buses and best months.",
+    datePublished: "7 December 2026",
+    comments: 0,
+    link: "./batangas-beaches-near-manila-where-to-go-how-to-get-there",
+    location: "Batangas",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/tanay-rizal-tinipak-river-daraitan.jpg",
     postNumber: 322,
     title: "Tanay, Rizal: Tourist Spots, Falls and Mountain Day Trips",
