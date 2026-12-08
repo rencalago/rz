@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/moalboal-tourism-in-cebu.jpg",
+    postNumber: 329,
+    title: "Moalboal or Port Barton: Where Would You Go Snorkeling?",
+    desc: "Moalboal or Port Barton for snorkeling? Compare the sardine run and shore reefs with Palawan boat tours and turtles: costs, crowds, best months and access.",
+    datePublished: "8 December 2026",
+    comments: 0,
+    link: "./moalboal-vs-port-barton-snorkeling",
+    location: "Moalboal, Cebu and Port Barton, Palawan",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/cebu-city-skyline-sunrise-haze.jpg",
     postNumber: 328,
     title: "Digital Nomad Philippines: Best Cities, Internet and Costs",
