@@ -3045,6 +3045,7 @@ let newPostTwo = [
     desc: "Panagbenga Baguio February 2027? Get month-long schedule, grand street dance and floral float parade dates, how to get there from Cebu, costs, and tips.",
     datePublished: "18 October 2026",
     comments: 0,
+    dateModified: "8 December 2026",
     link: "./panagbenga-baguio-february",
     festival: [{ name: "Panagbenga", place: "Baguio City", month: 2, region: "luzon", when: "Usually all of February, with the main parades in late February or early March", about: "Baguio's flower festival, with a street dance and a float parade covered in blooms." }],
     location: "Baguio City",
