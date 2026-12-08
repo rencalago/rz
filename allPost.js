@@ -1,5 +1,17 @@
 let newPostTwo = [
   {
+    category: "News",
+    imagesrc: "./Images/featured-images/palawan-quiet-beach-bangka-kayak.jpg",
+    postNumber: 330,
+    title: "Entalula Beach in El Nido Named World's Best Beach for 2026",
+    desc: "Entalula Beach in El Nido, Palawan tops The World's 50 Best Beaches 2026. Why it won, the full top 10, Kalanggaman's debut, and how to visit on Tour B.",
+    datePublished: "8 December 2026",
+    comments: 0,
+    link: "./entalula-beach-el-nido-worlds-best-beach-2026",
+    location: "El Nido, Palawan",
+    author: "Ren Calago",
+  },
+  {
     category: "Travel",
     imagesrc: "./Images/featured-images/moalboal-tourism-in-cebu.jpg",
     postNumber: 329,
