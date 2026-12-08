@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/san-pablo-coconut-festival-street-dancers.jpg",
+    postNumber: 332,
+    title: "San Pablo Coconut Festival 2027: New Date, Events and Guide",
+    desc: "Coconut Festival in San Pablo City, Laguna: the new May 7 date for 2027, street dancing and coco floats, how to get there from Manila, and what to eat and see.",
+    datePublished: "8 December 2026",
+    comments: 0,
+    link: "./san-pablo-coconut-festival-2027-new-date-events-guide",
+    location: "San Pablo City, Laguna",
+    agodaDestination: "San Pablo, Laguna",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/cebu-marathon-2027-runner-hydration-road-race.jpg",
     postNumber: 331,
     title: "Cebu Marathon 2027: Race Date, Route and Road Closures",
