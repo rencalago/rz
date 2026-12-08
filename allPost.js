@@ -4068,10 +4068,10 @@ let newPostTwo = [
     imagesrc:
       "https://drive.google.com/thumbnail?id=1b3L0Tqpxi2sOuY_C-RFFthNZePHshdSR&sz=s4000",
     postNumber: 8,
-    title: "Places to Visit in Dumaguete: City Spots, Falls and Lakes",
-    desc: "Places to visit in Dumaguete: Rizal Boulevard, the bell tower, Pulangbato Falls, Forest Camp and Twin Lakes, with fees, transport and when to go.",
+    title: "Things to Do in Dumaguete (2027): Places, Food and Day Trips",
+    desc: "Things to do in Dumaguete for 2027: Rizal Boulevard, Silliman, Valencia falls, Twin Lakes, food and nights out, plus Apo Island, Bais and Siquijor trips.",
     datePublished: "26 Mar 2023",
-    dateModified: "22 October 2026",
+    dateModified: "8 December 2026",
     comments: "",
     link: "./travel-to-dumaguete-places-to-visit",
     location: "Dumaguete City",
