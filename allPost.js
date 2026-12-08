@@ -1,7 +1,7 @@
 let newPostTwo = [
   {
     category: "Travel",
-    imagesrc: "./Images/featured-images/baguio-garden-cafe-koi-pond-interior.jpg",
+    imagesrc: "./Images/featured-images/antipolo-crescent-moon-cafe-garden.jpg",
     postNumber: 325,
     title: "Antipolo Day Trip: Cafés, Hinulugang Taktak and Viewpoints",
     desc: "Antipolo day trip guide: Hinulugang Taktak hours, Pinto Art Museum fees, cafés with a view, Cloud 9 and Sumulong Highway viewpoints, and how to get there.",

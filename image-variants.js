@@ -10,6 +10,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/anda-bohol-tourism.jpg": [1280, 400, 720],
   "featured-images/anilao-diving-batangas.jpg": [600, 400],
   "featured-images/animasola-island-masbate-rock-formations-guide.jpg": [1161, 400, 720],
+  "featured-images/antipolo-crescent-moon-cafe-garden.jpg": [500, 400],
   "featured-images/apayao-travel-guide-underground-river.jpg": [1000, 400],
   "featured-images/apo-island-snorkeling.jpg": [1680, 400],
   "featured-images/asean-summit-2026-manila-traffic.jpg": [968, 400],
