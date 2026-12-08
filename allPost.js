@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/antipolo-crescent-moon-cafe-garden.jpg",
+    postNumber: 325,
+    title: "Antipolo Day Trip: Cafés, Hinulugang Taktak and Viewpoints",
+    desc: "Antipolo day trip guide: Hinulugang Taktak hours, Pinto Art Museum fees, cafés with a view, Cloud 9 and Sumulong Highway viewpoints, and how to get there.",
+    datePublished: "8 December 2026",
+    comments: 0,
+    link: "./antipolo-day-trip-cafes-hinulugang-taktak-viewpoints",
+    location: "Antipolo, Rizal",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/intramuros-manila.jpg",
     postNumber: 324,
     title: "Intramuros Guide: Entrance Fees, Kalesa and Walking Route",
