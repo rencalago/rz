@@ -9,6 +9,7 @@ let newPostTwo = [
     comments: 0,
     link: "./san-pablo-coconut-festival-2027-new-date-events-guide",
     location: "San Pablo City, Laguna",
+    agodaDestination: "San Pablo, Laguna",
     author: "Ren Calago",
   },
   {
