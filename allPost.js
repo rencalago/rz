@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/bislig-city-tinuy-an-falls-surigao-del-sur.jpg",
+    postNumber: 326,
+    title: "Rainy-Season Destinations in the Philippines",
+    desc: "Rainy-season destinations in the Philippines: where it rains less from June to October, from Dumaguete, Bohol and Siargao to Davao, with rainfall data and tips.",
+    datePublished: "8 December 2026",
+    comments: 0,
+    link: "./rainy-season-destinations-philippines",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/antipolo-crescent-moon-cafe-garden.jpg",
     postNumber: 325,
     title: "Antipolo Day Trip: Cafés, Hinulugang Taktak and Viewpoints",
