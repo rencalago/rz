@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/banaue-rice-terraces.jpg",
+    postNumber: 327,
+    title: "UNESCO World Heritage Sites in the Philippines: How to Visit",
+    desc: "How to visit all 6 UNESCO World Heritage Sites in the Philippines: Baroque Churches, rice terraces, Vigan, Tubbataha, Underground River and Mt. Hamiguitan.",
+    datePublished: "8 December 2026",
+    comments: 0,
+    link: "./unesco-world-heritage-sites-philippines-how-to-visit",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/bislig-city-tinuy-an-falls-surigao-del-sur.jpg",
     postNumber: 326,
     title: "Rainy-Season Destinations in the Philippines",
