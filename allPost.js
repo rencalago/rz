@@ -1,7 +1,7 @@
 let newPostTwo = [
   {
     category: "Travel",
-    imagesrc: "./Images/featured-images/sinulog-festival-dancers-santo-nino-cebu.jpg",
+    imagesrc: "X
     postNumber: 331,
     title: "Cebu Marathon 2027: Race Date, Route and Road Closures",
     desc: "Cebu Marathon 2027 on January 10: gun times, fees, the 42K and 21K CCLEX routes, expected SRP and CCLEX road closures, and tips for runners and drivers.",
@@ -791,7 +791,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "./Images/featured-images/sinulog-festival-dancers-santo-nino-cebu.jpg",
+    imagesrc: "X
     postNumber: 268,
     title: "Sinulog de Kabankalan 2027: Festival and Travel Guide",
     desc: "Sinulog de Kabankalan 2027: the expected January dates, tribal dance events, getting to Kabankalan City, where to stay, local food and festival-day tips.",
@@ -1805,7 +1805,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "./Images/featured-images/sinulog-festival-dancers-santo-nino-cebu.jpg",
+    imagesrc: "X
     postNumber: 187,
     title: "Sinulog 2027: Where to Stay and How to Get Around",
     desc: "Where to stay for Sinulog 2027 in Cebu City, how early to book, road closures, festival buses, getting in from the airport and leaving for the south.",
