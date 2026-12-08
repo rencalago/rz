@@ -1,5 +1,17 @@
 let newPostTwo = [
   {
+    category: "Travel",
+    imagesrc: "./Images/featured-images/cebu-marathon-2027-runner-hydration-road-race.jpg",
+    postNumber: 331,
+    title: "Cebu Marathon 2027: Race Date, Route and Road Closures",
+    desc: "Cebu Marathon 2027 on January 10: gun times, fees, the 42K and 21K CCLEX routes, expected SRP and CCLEX road closures, and tips for runners and drivers.",
+    datePublished: "8 December 2026",
+    comments: 0,
+    link: "./cebu-marathon-2027-race-date-route-road-closures",
+    location: "Cebu City",
+    author: "Ren Calago",
+  },
+  {
     category: "News",
     imagesrc: "./Images/featured-images/palawan-quiet-beach-bangka-kayak.jpg",
     postNumber: 330,
