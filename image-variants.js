@@ -212,6 +212,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/subic-beach-matnog-sorsogon-pink-sand.jpg": [1169, 400, 720],
   "featured-images/taal-volcano-view-from-tagaytay.jpg": [900, 400, 720],
   "featured-images/tambobo-bay-siaton-sailboats-anchorage.jpg": [1000, 400, 720],
+  "featured-images/tanay-rizal-tinipak-river-daraitan.jpg": [900, 400],
   "featured-images/taoist-temple-cebu-city-beverly-hills.jpg": [800, 400],
   "featured-images/temple-of-leah-busay-cebu-city.jpg": [1824, 400, 720],
   "featured-images/the-ruins-fountain-talisay-negros.jpg": [850, 400],
