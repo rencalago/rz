@@ -196,6 +196,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/roxas-city-capiz-seafood-scallops-feast.jpg": [960, 400],
   "featured-images/samal-island-beach-sign.jpg": [896, 400],
   "featured-images/san-juanico-bridge.jpg": [704, 400],
+  "featured-images/san-pablo-coconut-festival-street-dancers.jpg": [738, 400],
   "featured-images/san-vicente-long-beach-palawan.jpg": [640, 400],
   "featured-images/sandugo-festival-bohol-guide.jpg": [1280, 400],
   "featured-images/sandurot-festival-2026-street-dancers-red-costumes.jpg": [1024, 400, 720],
