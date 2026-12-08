@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/cebu-city-skyline-sunrise-haze.jpg",
+    postNumber: 328,
+    title: "Digital Nomad Philippines: Best Cities, Internet and Costs",
+    desc: "Digital nomad guide to the Philippines: best cities to live and work, internet speeds and fiber, monthly costs, visa extensions and the nomad visa status.",
+    datePublished: "8 December 2026",
+    comments: 0,
+    link: "./digital-nomad-philippines-best-cities-internet-costs",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/banaue-rice-terraces.jpg",
     postNumber: 327,
     title: "UNESCO World Heritage Sites in the Philippines: How to Visit",
