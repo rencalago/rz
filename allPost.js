@@ -1,5 +1,19 @@
 let newPostTwo = [
   {
+    category: "News",
+    imagesrc: "./Images/featured-images/mmff-2026-metro-manila-film-festival-poster.jpg",
+    postNumber: 333,
+    title: "MMFF 2026: Movie Schedule, Ticket Prices and Key Dates",
+    desc: "MMFF 2026 runs Dec 25 to Jan 7 with eight films and a ₱299 ticket cap. See the entries, Parade of Stars routes, awards night and how to find screening times.",
+    datePublished: "9 December 2026",
+    comments: 0,
+    link: "./mmff-2026-movie-schedule-ticket-prices-key-dates",
+    festival: [{ name: "Metro Manila Film Festival", place: "Cinemas nationwide", month: 12, start: "2026-12-25", end: "2027-01-07", region: "luzon", when: "25 December 2026 to 7 January 2027", about: "Eight Filipino films take over cinemas nationwide, with a Parade of Stars and an awards night." }],
+    location: "Mandaluyong and San Juan, Metro Manila",
+    agodaDestination: "Manila",
+    author: "Ren Calago",
+  },
+  {
     category: "Travel",
     imagesrc: "./Images/featured-images/san-pablo-coconut-festival-street-dancers.jpg",
     postNumber: 332,
