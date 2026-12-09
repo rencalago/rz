@@ -1,5 +1,18 @@
 let newPostTwo = [
   {
+    category: "Travel",
+    imagesrc: "./Images/featured-images/cebu-to-bohol-ferry-port-ferries.jpg",
+    postNumber: 334,
+    title: "Cebu to Bohol Ferry: Schedules, Fares and Terminals",
+    desc: "Cebu to Bohol ferry guide: OceanJet times and ₱960 fares to Tagbilaran, cheaper RoRo boats to Tubigon, Argao to Loon, Pier 1 vs Pier 3 and terminal fees.",
+    datePublished: "9 December 2026",
+    comments: 0,
+    link: "./cebu-to-bohol-ferry-schedules-fares-terminals",
+    location: "Tagbilaran City, Bohol",
+    agodaDestination: "Tagbilaran",
+    author: "Ren Calago",
+  },
+  {
     category: "News",
     imagesrc: "./Images/featured-images/mmff-2026-metro-manila-film-festival-poster.jpg",
     postNumber: 333,
