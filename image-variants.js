@@ -71,6 +71,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/cebu-city-traffic-undas-2026.jpg": [800, 400],
   "featured-images/cebu-lighthouse-il-corso-srp.jpg": [502, 400],
   "featured-images/cebu-marathon-2027-runner-hydration-road-race.jpg": [800, 400, 720],
+  "featured-images/cebu-to-bohol-ferry-port-ferries.jpg": [900, 400],
   "featured-images/cebu-white-sand-beach-bangka-boats-aerial.jpg": [1024, 400, 720],
   "featured-images/cebu-white-sand-beach-palm-trees.jpg": [1276, 400, 720],
   "featured-images/christmas-holiday.jpg": [1216, 400],
