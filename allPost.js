@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/baler-ditumabo-falls.jpg",
+    postNumber: 335,
+    title: "Best Waterfalls in the Philippines, Region by Region",
+    desc: "The best waterfalls in the Philippines by region: Kawasan, Cambugahay, Tinuy-an, Casaroro, Ditumabo and more, with swim spots, safety tips and when to go.",
+    datePublished: "9 December 2026",
+    comments: 0,
+    link: "./best-waterfalls-philippines-region-by-region",
+    location: "Philippines",
+    agodaDestination: "Cebu City",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/cebu-to-bohol-ferry-port-ferries.jpg",
     postNumber: 334,
     title: "Cebu to Bohol Ferry: Schedules, Fares and Terminals",
