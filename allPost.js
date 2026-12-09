@@ -2032,6 +2032,7 @@ let newPostTwo = [
     title: "Baguio Arboretum 2026: Entrance Fee, Hours, What to See",
     desc: "Baguio Arboretum guide: one ticket with the Botanical Garden, entrance fees, hours, bird-watching tours, what's inside and getting there on Leonard Wood Road.",
     datePublished: "27 October 2026",
+    dateModified: "9 December 2026",
     comments: 0,
     link: "./baguio-arboretum-guide",
     location: "Baguio City, Benguet",
