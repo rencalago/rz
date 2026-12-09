@@ -1748,7 +1748,7 @@ let newPostTwo = [
     imagesrc: "./Images/featured-images/campuestohan-highland-resort-talisay-negros.jpg",
     postNumber: 196,
     title: "Campuestohan 2026: Fees, Shuttle and the Giant Rooster",
-    desc: "Campuestohan Highland Resort in 2026: ₱250 entrance, ride prices, the ₱100 Bacolod shuttle schedule, Rooster Room rates and how to pair it with The Ruins.",
+    desc: "Campuestohan Highland Resort in 2026: ₱280 entrance, ride prices, the ₱100 Bacolod shuttle schedule, Rooster Room rates and how to pair it with The Ruins.",
     datePublished: "31 October 2026",
     comments: 0,
     link: "./campuestohan-highland-resort-fees-shuttle-rooster",
