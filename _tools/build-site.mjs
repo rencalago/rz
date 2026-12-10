@@ -819,6 +819,10 @@ function ensureMarkers(html) {
   return html;
 }
 
+// AdSense, loaded on the first scroll, tap, key press or mouse move (see seoTags).
+const ADSENSE_CLIENT = "ca-pub-4229724093840415";
+const adsenseLoader = `<script>(function(){var done=0,ev=["scroll","pointerdown","touchstart","keydown","mousemove"];function load(){if(done)return;done=1;ev.forEach(function(e){removeEventListener(e,load)});var s=document.createElement("script");s.async=true;s.crossOrigin="anonymous";s.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}";document.head.appendChild(s);}ev.forEach(function(e){addEventListener(e,load,{passive:true})});})();</script>`;
+
 // Google Analytics 4. Change the ID here and rebuild to update every page.
 const GA_ID = "G-1K13C294LJ";
 const analyticsSnippet = `
@@ -1055,8 +1059,12 @@ function seoTags(html, slug, isPost, post) {
   // "All stories" pages 2, 3... are only lists of links: search engines may follow
   // them to reach the stories but should not show them in results.
   if (/^all-stories-\d+$/.test(slug) && !has("name", "robots")) tags.push(`<meta name="robots" content="noindex, follow" />`);
-  // AdSense: the script goes in every page's head.
-  tags.push(`<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4229724093840415" crossorigin="anonymous"></script>`);
+  // AdSense: the account meta tag keeps the site verified, and the ad script loads
+  // only after the visitor first scrolls, taps or types. Loaded straight away, auto
+  // ads (the mobile anchor ad most of all) pushed the whole page down mid-load and
+  // gave the homepage a mobile CLS of 0.76 in PageSpeed Insights.
+  tags.push(`<meta name="google-adsense-account" content="${ADSENSE_CLIENT}" />`);
+  tags.push(adsenseLoader);
   if (!has("rel", "canonical")) tags.push(`<link rel="canonical" href="${url}" />`);
   if (!has("property", "og:type")) tags.push(`<meta property="og:type" content="${isPost ? "article" : "website"}" />`);
   if (!has("property", "og:site_name")) tags.push(`<meta property="og:site_name" content="Ren Calago Blog" />`);

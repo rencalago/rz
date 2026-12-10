@@ -144,7 +144,7 @@ function renderHero() {
   if (!hero) return;
   heroEl.innerHTML = `
     <a class="hero__img" href="${hero.link}" tabindex="-1" aria-hidden="true">
-      <img src="${thumb(hero.imagesrc, 1400)}"${srcsetAttrs(hero.imagesrc, HERO_IMG_SIZES)} alt="${esc(hero.title)}" fetchpriority="high" decoding="async"${hero.imageFilter ? ` style="filter: ${hero.imageFilter}"` : ""}>
+      <img src="${thumb(hero.imagesrc, 1400)}"${srcsetAttrs(hero.imagesrc, HERO_IMG_SIZES)} alt="${esc(hero.title)}" width="1600" height="900" fetchpriority="high" decoding="async"${hero.imageFilter ? ` style="filter: ${hero.imageFilter}"` : ""}>
     </a>
     <div class="hero__body">
       <p class="kicker">${esc(hero.category)}</p>
