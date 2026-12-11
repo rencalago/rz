@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/cebu-city-night-lights-traffic.jpg",
+    postNumber: 341,
+    title: "Cebu Jeepney Codes Explained: Routes, Fares and How to Ride",
+    desc: "Cebu jeepney codes explained: how to read route numbers like 04L and 13C, the routes visitors use most, 2026 fares, and how to ride and pay.",
+    datePublished: "11 December 2026",
+    comments: 0,
+    link: "./cebu-jeepney-codes-routes-fares-how-to-ride",
+    location: "Cebu City, Cebu",
+    agodaDestination: "Cebu City",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/medellin-cebu-cane-field-highway.jpg",
     postNumber: 340,
     title: "Cebu North Bus Terminal: Buses to Bantayan and Malapascua",
