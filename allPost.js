@@ -1,5 +1,18 @@
 let newPostTwo = [
   {
+    category: "News",
+    imagesrc: "./Images/featured-images/cebu-lighthouse-il-corso-srp.jpg",
+    postNumber: 336,
+    title: "NUSTAR Grand Summit Hotel: What's New at NUSTAR Cebu in 2027",
+    desc: "NUSTAR's Grand Summit hotel soft-opens Feb 23, 2027 on Cebu's SRP. Rooms, the phased opening, new theater and pool park plans, and how it compares to Fili.",
+    datePublished: "11 December 2026",
+    comments: 0,
+    link: "./nustar-grand-summit-hotel-opening-2027",
+    location: "Cebu City, Cebu",
+    agodaDestination: "Cebu City",
+    author: "Ren Calago",
+  },
+  {
     category: "Travel",
     imagesrc: "./Images/featured-images/baler-ditumabo-falls.jpg",
     postNumber: 335,
