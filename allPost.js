@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/panglao-island-bohol.jpg",
+    postNumber: 343,
+    title: "Panglao Airport to Alona Beach: Taxi, Grab, Bus and Fares",
+    desc: "Panglao airport to Alona Beach by taxi, Grab, tricycle, bus or pre-booked transfer: typical fares, travel times and tips to avoid overpaying on arrival.",
+    datePublished: "11 December 2026",
+    comments: 0,
+    link: "./panglao-airport-to-alona-beach-taxi-grab-bus-fares",
+    location: "Panglao, Bohol",
+    agodaDestination: "Tagbilaran",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/loboc-river-cruise-floating-restaurant.jpg",
     postNumber: 342,
     title: "Bohol Countryside Tour: Price, Stops and How to Book",
