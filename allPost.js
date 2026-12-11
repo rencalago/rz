@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/medellin-cebu-cane-field-highway.jpg",
+    postNumber: 340,
+    title: "Cebu North Bus Terminal: Buses to Bantayan and Malapascua",
+    desc: "Cebu North Bus Terminal guide: which Ceres bus to take to Hagnaya for Bantayan and Maya for Malapascua, fares, travel times and boat-timing tips.",
+    datePublished: "11 December 2026",
+    comments: 0,
+    link: "./cebu-north-bus-terminal-guide-bantayan-malapascua-daanbantayan",
+    location: "Cebu City, Cebu",
+    agodaDestination: "Cebu City",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/cebu-city-traffic-undas-2026.jpg",
     postNumber: 339,
     title: "Cebu South Bus Terminal: Fares to Oslob, Moalboal and Badian",
