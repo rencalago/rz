@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/apo-whang-od-traditional-tattoo-buscalan.jpg",
+    postNumber: 346,
+    title: "Buscalan and Whang-Od: Getting There, Etiquette and Costs",
+    desc: "Buscalan and Apo Whang-Od, Kalinga: how to get there from Manila or Baguio, guide and village fees, tattoo prices, the queue, etiquette and a 2-day plan.",
+    datePublished: "12 December 2026",
+    comments: 0,
+    link: "./buscalan-whang-od-kalinga-getting-there-tattoo-etiquette-costs",
+    location: "Tinglayan, Kalinga",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/masungi-georeserve-karst-hanging-bridge.jpg",
     postNumber: 345,
     title: "Masungi Georeserve: Booking, Trail Fees and What to Expect",
