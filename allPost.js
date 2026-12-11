@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/masungi-georeserve-karst-hanging-bridge.jpg",
+    postNumber: 345,
+    title: "Masungi Georeserve: Booking, Trail Fees and What to Expect",
+    desc: "Masungi Georeserve guide: how reservations work, current Discovery Trail fees, other trails, rules, how to get there from Manila and what to expect on the day.",
+    datePublished: "11 December 2026",
+    comments: 0,
+    link: "./masungi-georeserve-reservations-trail-fees-what-to-expect",
+    location: "Baras, Rizal",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/panglao-island-bohol.jpg",
     postNumber: 343,
     title: "Panglao Airport to Alona Beach: Taxi, Grab, Bus and Fares",
