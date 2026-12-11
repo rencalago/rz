@@ -152,6 +152,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/marabut-rock-formations-samar.jpg": [900, 400],
   "featured-images/masskara-festiva-bacolod.jpg": [900, 400],
   "featured-images/masskara-festival-in-bacolod-2026.jpg": [1984, 400, 720],
+  "featured-images/masungi-georeserve-karst-hanging-bridge.jpg": [700, 400],
   "featured-images/mayon-volcano-from-cagsawa-ruins-albay.jpg": [850, 400, 720],
   "featured-images/mayon-volcano-from-legazpi-bay.jpg": [1056, 400, 720],
   "featured-images/medellin-cebu-cane-field-highway.jpg": [800, 400],
