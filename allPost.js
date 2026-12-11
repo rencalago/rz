@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/simala-shrine-sibonga-castle-church.jpg",
+    postNumber: 338,
+    title: "Holy Week 2027 Long Weekend: Trips from Cebu and Dumaguete",
+    desc: "Holy Week 2027 (March 25–28) short trips near Cebu City and Dumaguete: Bantayan and Carcar processions, Siquijor's healers, Minglanilla's Sugat and tips.",
+    datePublished: "11 December 2026",
+    comments: 0,
+    link: "./holy-week-2027-long-weekend-short-trips-cebu-dumaguete",
+    location: "Cebu City, Cebu",
+    agodaDestination: "Cebu City",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/cebu-city-sports-center-aerial-sinulog.jpg",
     postNumber: 337,
     title: "Cebu City Sports Center: Fees, Oval, Pool and Sinulog Guide",
