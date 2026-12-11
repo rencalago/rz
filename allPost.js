@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/lake-danao-ormoc-leyte.jpg",
+    postNumber: 344,
+    title: "Lake Danao, Ormoc: Kayaking, Entrance Fee and Cebu Day Trip",
+    desc: "Lake Danao, Ormoc after its 2026 reopening: kayaking, entrance fee, rentals, getting there from Ormoc and a realistic day trip from Cebu by fast craft.",
+    datePublished: "11 December 2026",
+    comments: 0,
+    link: "./lake-danao-ormoc-kayaking-entrance-fee-day-trip-from-cebu",
+    location: "Ormoc City, Leyte",
+    agodaDestination: "Ormoc",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/panglao-island-bohol.jpg",
     postNumber: 343,
     title: "Panglao Airport to Alona Beach: Taxi, Grab, Bus and Fares",

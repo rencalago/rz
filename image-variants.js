@@ -135,6 +135,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/la-union-surfing.jpg": [1872, 400],
   "featured-images/laguindingan-diving-coral-reef-anthias.jpg": [516, 400],
   "featured-images/lakawon-island-sunset-beach-letters.jpg": [896, 400],
+  "featured-images/lake-danao-ormoc-leyte.jpg": [1000, 400, 720],
   "featured-images/lake-sebu-south-cotabato.jpg": [960, 400],
   "featured-images/lanzones-festival-in-camiguin.jpg": [761, 400],
   "featured-images/lapu-lapu-fiesta-sunset-bridge-silhouette.jpg": [896, 400, 720],
