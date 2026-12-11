@@ -1,5 +1,18 @@
 let newPostTwo = [
   {
+    category: "Travel",
+    imagesrc: "./Images/featured-images/cebu-city-sports-center-aerial-sinulog.jpg",
+    postNumber: 337,
+    title: "Cebu City Sports Center: Fees, Oval, Pool and Sinulog Guide",
+    desc: "Cebu City Sports Center (Abellana) guide: entrance fees, the damaged track oval, the pool, Sinulog 2027 and how it differs from the Provincial Sports Complex.",
+    datePublished: "11 December 2026",
+    comments: 0,
+    link: "./cebu-city-sports-center-guide",
+    location: "Cebu City, Cebu",
+    agodaDestination: "Cebu City",
+    author: "Ren Calago",
+  },
+  {
     category: "News",
     imagesrc: "./Images/featured-images/nustar-cebu-grand-summit-towers-srp.jpg",
     postNumber: 336,
