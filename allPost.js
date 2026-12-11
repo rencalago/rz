@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/loboc-river-cruise-floating-restaurant.jpg",
+    postNumber: 342,
+    title: "Bohol Countryside Tour: Price, Stops and How to Book",
+    desc: "Bohol countryside tour prices for private cars, vans and joiner tours, the standard stops from Baclayon to the Chocolate Hills, extra fees and how to book.",
+    datePublished: "11 December 2026",
+    comments: 0,
+    link: "./bohol-countryside-tour-price-stops-how-to-book",
+    location: "Tagbilaran City, Bohol",
+    agodaDestination: "Tagbilaran",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/cebu-city-night-lights-traffic.jpg",
     postNumber: 341,
     title: "Cebu Jeepney Codes Explained: Routes, Fares and How to Ride",
