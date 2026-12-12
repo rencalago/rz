@@ -479,6 +479,7 @@ function shareBlock(post, slug) {
   const link = (cls, href, label, icon) =>
     `\n    <a class="share-bar__btn share-bar__btn--${cls}" href="${href}" target="_blank" rel="noopener" aria-label="${label}" title="${label}">${shareIcon(icon)}</a>`;
   return `
+<p class="affiliate-note">Some booking boxes and links on this page (Klook, Agoda) are affiliate links. If you book through them, the blog may earn a small commission at no extra cost to you. See the <a href="./disclaimer">Disclaimer</a>.</p>
 <section class="share-bar" aria-label="Share this article">
   <p class="share-bar__label">${shareIcon("share")}<span>Share this article:</span></p>
   <div class="share-bar__buttons">${link("facebook", `https://www.facebook.com/sharer/sharer.php?u=${u}`, "Share on Facebook", "facebook")}${link("messenger", `fb-messenger://share/?link=${u}`, "Send with Messenger", "messenger")}${link("whatsapp", `https://wa.me/?text=${t}%20${u}`, "Share on WhatsApp", "whatsapp")}${link("x", `https://x.com/intent/post?text=${t}&url=${u}`, "Share on X", "x")}

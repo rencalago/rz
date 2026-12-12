@@ -2830,6 +2830,15 @@ my-sidebar {
 }
 
 /* Share bar at the end of each article (build-site.mjs, actions in post.js) */
+/* Affiliate disclosure above the share bar on every post (build-site.mjs). */
+.affiliate-note {
+  margin: 1.5rem 0 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #5b6770;
+}
+.affiliate-note a { color: inherit; text-decoration: underline; }
+
 .share-bar {
   display: flex;
   flex-wrap: wrap;
