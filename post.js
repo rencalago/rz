@@ -233,12 +233,26 @@ function makeAgodaBox(code) {
   const box = document.createElement("aside");
   box.className = "agoda-widget";
   box.setAttribute("aria-label", "Hotels");
+  // Hold the form's height before it loads, so the text below does not jump.
+  requestAnimationFrame(() => reserveAgodaHeight(box));
   // The widget's scripts load once the box comes near the screen.
   whenNear(box, () => {
     setHtmlWithScripts(box, code);
     fitAgodaWidth(box);
   });
   return box;
+}
+
+// The Agoda (Travelpayouts) search form picks one of its layouts from the
+// width of the box when it starts, and each layout has a fixed height
+// (measured in a browser, Dec 2026): stacked on narrow boxes (475px), two rows
+// on medium boxes (334px), one row on wide boxes (183px). Keeping that height
+// from the start stops the article text from jumping down when the form
+// appears, which was counted as layout shift (CLS) on desktop.
+function reserveAgodaHeight(box) {
+  const w = box.clientWidth;
+  if (!w) return;
+  box.style.minHeight = (w < 576 ? 475 : w < 768 ? 334 : 183) + "px";
 }
 
 // The Agoda (Travelpayouts) form sets its bordered box to the full column
@@ -310,6 +324,9 @@ function makeKlookBox(code) {
   const box = document.createElement("aside");
   box.className = "klook-widget";
   box.setAttribute("aria-label", "Tours and activities");
+  // Hold the widget's final height before it loads, so the text below does
+  // not jump when it appears (Core Web Vitals: layout shift).
+  requestAnimationFrame(() => reserveKlookHeight(box));
   // The widget's scripts load once the box comes near the screen.
   whenNear(box, () => {
     setHtmlWithScripts(box, code);
@@ -337,11 +354,18 @@ function placeAtBottom(body, box) {
 // under "Powered by Klook". Trim it once the widget appears. Narrow layouts
 // (cards stacked in a list) really do use the full height, so they are left alone.
 const KLOOK_WIDE_HEIGHT = "375px";
+const KLOOK_WIDE_FROM = 655; // box width (px) from which the frame is trimmed
+// The box keeps exactly the height the widget will end up with: 375px where
+// it gets trimmed, 470px where it stays full height. CSS min-height covers the
+// moment before this runs.
+function reserveKlookHeight(box) {
+  box.style.minHeight = box.clientWidth >= KLOOK_WIDE_FROM ? KLOOK_WIDE_HEIGHT : "470px";
+}
 function trimKlookHeight(box) {
   const fix = () => {
     const frame = box.querySelector("iframe");
     if (!frame || frame.style.height !== "470px") return;
-    if ((frame.parentElement.parentElement || box).clientWidth < 655) return;
+    if ((frame.parentElement.parentElement || box).clientWidth < KLOOK_WIDE_FROM) return;
     frame.style.setProperty("height", KLOOK_WIDE_HEIGHT, "important");
   };
   new MutationObserver(fix).observe(box, { childList: true, subtree: true, attributes: true, attributeFilter: ["style"] });

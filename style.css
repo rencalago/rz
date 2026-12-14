@@ -2131,6 +2131,22 @@ my-sidebar {
   }
 }
 
+/* Klook puts its frame inside an inline <ins>, which adds a text line's worth
+   of space under it (the box ended up 384px, not 375px, and everything below
+   jumped 9px). As blocks, the box is exactly the frame's height. */
+.klook-widget ins,
+.klook-widget iframe {
+  display: block;
+}
+
+/* Sidebar Agoda banner (layout.js): a 160 x 600 frame drawn when the box
+   comes near the screen. Keep its space from the start so nothing below it
+   moves when it appears. */
+.agoda-card [id^="adgshp"] {
+  width: 160px;
+  min-height: 600px;
+}
+
 /* The Agoda date picker opens below the form, so its box must not clip it.
    Its width is kept inside the column by fitAgodaWidth() in post.js. The
    stacking keeps the open calendar above the text that follows. */
