@@ -2860,6 +2860,7 @@ my-sidebar {
 .author-box__photo { flex: none; width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
 .author-box__text p { margin: 0; font-size: 0.95rem; line-height: 1.55; }
 .author-box__name { font-weight: 700; margin-bottom: 4px !important; }
+.author-box__text p + p:not(.author-box__name) { margin-top: 6px; }
 .author-box a { color: inherit; text-decoration: underline; }
 .author-box--about { margin: 0; align-items: center; }
 
