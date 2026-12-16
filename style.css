@@ -2846,6 +2846,23 @@ my-sidebar {
 }
 
 /* Share bar at the end of each article (build-site.mjs, actions in post.js) */
+/* Author box at the end of every post (build-site.mjs). */
+.author-box {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin: 2rem 0 0;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #fbfaf7;
+}
+.author-box__photo { flex: none; width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
+.author-box__text p { margin: 0; font-size: 0.95rem; line-height: 1.55; }
+.author-box__name { font-weight: 700; margin-bottom: 4px !important; }
+.author-box a { color: inherit; text-decoration: underline; }
+.author-box--about { margin: 0; align-items: center; }
+
 /* Affiliate disclosure above the share bar on every post (build-site.mjs). */
 .affiliate-note {
   margin: 1.5rem 0 0;

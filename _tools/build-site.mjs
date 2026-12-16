@@ -479,6 +479,13 @@ function shareBlock(post, slug) {
   const link = (cls, href, label, icon) =>
     `\n    <a class="share-bar__btn share-bar__btn--${cls}" href="${href}" target="_blank" rel="noopener" aria-label="${label}" title="${label}">${shareIcon(icon)}</a>`;
   return `
+<aside class="author-box" aria-label="About the author">
+  <img class="author-box__photo" src="./Images/ren-calago-author.jpg" alt="Ren Calago" width="64" height="64" loading="lazy" decoding="async">
+  <div class="author-box__text">
+    <p class="author-box__name">Written by <a href="./about">Ren Calago</a></p>
+    <p>Ren writes Ren Calago Blog, a Philippines travel blog that began with Cebu and Negros Oriental. Each guide covers the costs, the crowds and the catches, and is updated when fares, fees or rules change. <a href="./about">More about Ren</a></p>
+  </div>
+</aside>
 <p class="affiliate-note">Some booking boxes and links on this page (Klook, Agoda) are affiliate links. If you book through them, the blog may earn a small commission at no extra cost to you. See the <a href="./disclaimer">Disclaimer</a>.</p>
 <section class="share-bar" aria-label="Share this article">
   <p class="share-bar__label">${shareIcon("share")}<span>Share this article:</span></p>
