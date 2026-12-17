@@ -9,6 +9,7 @@ let newPostTwo = [
     comments: 0,
     link: "./philippine-christmas-food-noche-buena-guide",
     location: "Philippines",
+    agodaDestination: "Cebu City",
     author: "Ren Calago",
   },
   {
