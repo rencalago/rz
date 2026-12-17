@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/philippine-christmas-food-noche-buena-guide.jpg",
+    postNumber: 347,
+    title: "Noche Buena Food: Philippine Christmas Dishes to Try",
+    desc: "Noche Buena food guide: the Philippine Christmas Eve dishes to expect, from hamon and queso de bola to lechon and bibingka, how they vary by region, and tips.",
+    datePublished: "17 December 2026",
+    comments: 0,
+    link: "./philippine-christmas-food-noche-buena-guide",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/apo-whang-od-traditional-tattoo-buscalan.jpg",
     postNumber: 346,
     title: "Buscalan and Whang-Od: Getting There, Etiquette and Costs",
