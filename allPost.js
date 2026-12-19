@@ -1370,7 +1370,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1LEeb0qQ-_Gjqg4eXwnZxRrVEtw1VRR6s&sz=s4000",
+      "./Images/featured-images/dumaguete.jpeg",
     postNumber: 237,
     title: "Where to Stay in Dumaguete by Area: Neighbourhood Guide",
     desc: "Where to stay in Dumaguete by area: Rizal Boulevard, Silliman, Piapi and Bantayan, Calindagan, plus Dauin and Valencia, with rough rates and a 3-night plan.",
@@ -3629,7 +3629,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=18vO9wz1uI4Mpr1DRAyEfRUtzAgwaZW5r&sz=s4000",
+    imagesrc: "./Images/featured-images/Undas-visiting-cemetery.webp",
     postNumber: 57,
     title: "Undas 2026 in Cebu and Negros: Dates, Rules and Travel Tips",
     desc: "Undas 2026 falls on a long weekend. Here are the dates, Cebu City cemetery rules, port and bus tips, and how to travel around the rush in Cebu and Negros.",
@@ -3642,7 +3642,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1Xwy98H02dDfx1f-kTyL5XctFb4qatIOr&sz=s4000",
+    imagesrc: "./Images/featured-images/sinulog-in-cebu.jpg",
     postNumber: 56,
     title: "Sinulog 2027 Date: January 17 and What's Confirmed So Far",
     desc: "Sinulog 2027 is on Sunday, 17 January, at the Cebu City Sports Center. See what is confirmed, the 2027 theme, what is still undecided and how to plan your trip.",
@@ -3655,7 +3655,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1d35BP-kqbTunyHUbdCri-Vqk8vx1G_i2&sz=s4000",
+    imagesrc: "./Images/featured-images/cafe-alicia-in-pamplona-negros-oriental.jpg",
     postNumber: 55,
     title: "Beyond Dumaguete: 5 Negros Oriental Towns Worth the Detour",
     desc: "Five Negros Oriental towns beyond Dumaguete: Niludhan Falls, Lake Balanan, the Kansalakan River, Pamplona's ridge and Canlaon's volcano, with access tips.",
@@ -3667,7 +3667,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1Y3Yx83ac4ax3Arub52gEAtxtSn9wNf2U&sz=s4000",
+    imagesrc: "./Images/featured-images/Chicharon-sa-carcar.webp",
     postNumber: 54,
     title: "What to Buy in Cebu: Local Products Worth Bringing Home",
     desc: "What to buy in Cebu: local pasalubong worth bringing home, from rosquillos and tablea to ukuleles and crafts, where to find them, and what to pack for a flight.",
@@ -3679,7 +3679,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1pNpus58yZOwePQkmw2jrrO8fNtaANmhd&sz=s4000",
+    imagesrc: "./Images/featured-images/tops-of-cebu-in-busay.jpg",
     postNumber: 53,
     title: "Tops Cebu Entrance Fee 2026: The Shuttle, Gate Fees and Going at Dusk",
     desc: "Tops Cebu lookout in 2026: the reopened viewing deck in Busay, the ₱200 shuttle with entrance, gate fees, how to get there by jeepney or taxi, and when to go.",
@@ -3691,7 +3691,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1BOQ1LSkINLAAtyW9DFlJ_7edjWsPFQ4e&sz=s4000",
+    imagesrc: "./Images/featured-images/salagdoong-beach.jpg",
     postNumber: 52,
     title: "Salagdoong Beach in Siquijor: Cliff Jumps, Fees and When to Go",
     desc: "Salagdoong Beach in Siquijor: the cliff jumps, the entrance and parking fees, the drive from San Juan, lifeguard advice, and why high tide is the better time.",
@@ -3703,7 +3703,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1yLtivww2SVwiDF7b8cZUU35RCZnCP3SA&sz=s4000",
+    imagesrc: "./Images/featured-images/Tumalog-falls-oslob-cebu-province.jpg",
     postNumber: 51,
     title: "Tumalog Falls in Oslob: The Steep Walk, Fees and Whether to Swim",
     desc: "Tumalog Falls in Oslob: how to reach the steep access road, the entrance fee and daily hours, the walk down, swimming safely and when the falls run strongest.",
@@ -3715,7 +3715,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1WKxLSr_KU92LoGTzGnIwdZSdE4_S1Pzh&sz=s4000",
+    imagesrc: "./Images/featured-images/Silliman-heritage-walk-university.webp",
     postNumber: 50,
     title: "Silliman University Heritage Walk in Dumaguete: Hall, Museum and How to Book",
     desc: "A heritage walk around Silliman University in Dumaguete: the historic Silliman Hall, its anthropology museum, the campus tour booking process, and the fees to confirm.",
@@ -3727,7 +3727,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1FOMn7bC7_Zd5j1mjZ1v6Q6bjBOgRQACr&sz=s4000",
+    imagesrc: "./Images/featured-images/Philippine-tarsier.jpg",
     postNumber: 49,
     title: "Philippine Tarsier Sanctuary in Bohol: Visiting Responsibly, Fees and Hours",
     desc: "Visiting the Philippine tarsier sanctuary in Bohol: how to get there from Tagbilaran, the entrance fee and hours, the rules for visitors, and what to expect.",
@@ -3739,7 +3739,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1HpnIM09sCHa2jFxq96dsEd8e60XNAc6P&sz=s4000",
+    imagesrc: "./Images/featured-images/sumilon-oslob-tour-swimming.jpg",
     postNumber: 48,
     title: "Sumilon Island Day Trip from Oslob: Boats, Fees and What to Expect",
     desc: "Sumilon Island day trip from Oslob: the short boat crossing, the reported boat and entrance fees, the sandbar and reefs, and what to check before you go.",
@@ -3751,7 +3751,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1wckUHBT1dkbhCQNwk7F0r-WaTJ6j_G69&sz=s4000",
+    imagesrc: "./Images/featured-images/twin-lake-balinsasayao-sibulan-negros-oriental.jpg",
     postNumber: 47,
     title: "Balinsasayao Twin Lakes: A Day Hike and Boat Ride from Dumaguete",
     desc: "Balinsasayao Twin Lakes near Dumaguete: how to reach the park in Sibulan, the entrance and rental costs, the lake trail and boat ride, and when to go.",
@@ -3763,7 +3763,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=19WW_S9LHiPzoIOioCRb67tGSKjk6z1vn&sz=s4000",
+    imagesrc: "./Images/featured-images/Bantayan-island-travel-and-tours.webp",
     postNumber: 46,
     title: "Bantayan Island Guide: Getting There, Beaches and Planning a Slow Week",
     desc: "Bantayan Island from northern Cebu: the Hagnaya ferry, rough fares and crossing times, the main beach areas, getting around by tricycle, and when to go.",
@@ -3776,7 +3776,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1L-ADv5QDhaCofFsS9XUwz519-1TRbDM-&sz=s4000",
+    imagesrc: "./Images/featured-images/Sinulog-sa-Cebu.jpg",
     postNumber: 45,
     title: "Sinulog for First-Timers: What to Expect, Where to Stand and How to Plan",
     desc: "Sinulog for first-timers: the third-Sunday grand parade, the crowds, where to stand, getting around Cebu City on festival weekend, and how to plan your days.",
@@ -3788,7 +3788,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1t3i6s8hkB695YlgwifAaZaj4WJycA4r0&sz=s4000",
+    imagesrc: "./Images/featured-images/manjuyod-sandbar-dolphin-watching-bais.jpg",
     postNumber: 44,
     title: "Bais Dolphin Watching and the Manjuyod Sandbar: A Day Trip from Dumaguete",
     desc: "Dolphin watching in the Tañon Strait from Bais, plus the Manjuyod sandbar: boat fares, the trip from Dumaguete, timing, and what to expect on the water.",
@@ -3800,7 +3800,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1Yq8WxkgV6p9ilvOmsCf1cyDeTM9Px8IP&sz=s4000",
+    imagesrc: "./Images/featured-images/oslob-whale-sharks.png",
     postNumber: 43,
     title: "Oslob Whale Shark Watching in 2026: What Visitors Should Know",
     desc: "Oslob whale shark watching in 2026: the visitor cap that is on hold, what to know about fees, getting to Tan-awan, and how to visit with care.",
@@ -3812,7 +3812,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1uESwprXPLsd7uC2dPwdERY7D7Bq0latB&sz=s4000",
+    imagesrc: "./Images/featured-images/traveling-to-negros.png",
     postNumber: 42,
     title: "Cebu to Dumaguete: Ferry, Bus or Flight, and Which to Choose",
     desc: "Getting from Cebu to Dumaguete: the overnight RORO, the Liloan to Sibulan crossing, fast craft and flights, with times, rough fares and how to choose.",
@@ -3824,7 +3824,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1W1Yo3J8J6jpHUtJ1BIFosXngl2C7R80c&sz=s4000",
+    imagesrc: "./Images/featured-images/kawasan-falls-canyoneering.jpg",
     postNumber: 41,
     title: "Kawasan Falls Canyoneering in Cebu: Costs, Safety and How to Choose a Tour",
     desc: "Kawasan Falls canyoneering in Badian: the regulated fee, what the tour includes, how to get there, rainy-season closures and who should skip it.",
@@ -3837,7 +3837,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1NkqFYQwuKGYFLuJqh77Y0YkKreF7sRfB&sz=s4000",
+    imagesrc: "./Images/featured-images/cebu-city.jpg",
     postNumber: 40,
     title: "Cebu Itinerary for 3 Days: A Practical Plan for First-Timers",
     desc: "A 3-day Cebu itinerary: one day in the old city, one up the mountain and along the north, and one trip south, with transport tips and rough costs.",
@@ -3851,7 +3851,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=18J_u-2kjeo495uYwkRVBnCvajzuCF87J&sz=s4000",
+    imagesrc: "./Images/featured-images/bohol-trip.jpeg",
     postNumber: 39,
     title: "Bohol Day Trip from Cebu: Ferry Times, Chocolate Hills and What to Expect",
     desc: "A Bohol day trip from Cebu by fast ferry: sailing times, fares, the Chocolate Hills and what fits in one day, with fares and times to plan around.",
@@ -3863,7 +3863,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1R4UH7xgDYLSLkXbqrmjm9PHLpTPbTjTh&sz=s4000",
+    imagesrc: "./Images/featured-images/cebu-city-arena.png",
     postNumber: 38,
     title: "SM Seaside Cebu Arena: Upcoming Events, Capacity and How to Get There",
     desc: "SM Seaside Cebu Arena in SRP: upcoming concerts and shows, the 2027 FIBA and volleyball events, seating capacity, and getting there from Mactan airport.",
@@ -3876,7 +3876,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=10TTHB4uex39yz8hMba41V9RggXzLAa2T&sz=s4000",
+    imagesrc: "./Images/featured-images/Best-breakfast-spots-dumaguete.jpg",
     postNumber: 37,
     title: "Best Breakfast Spots in Dumaguete: Local Favorites and Early-Morning Stops",
     desc: "The best breakfast spots in Dumaguete: painitan at the public market, budbud kabog, puto maya and a sit-down breakfast on Rizal Boulevard, with prices and tips.",
@@ -3888,7 +3888,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=12nXTKNN-MRT6_Uo9hXmPyJj8iuNsGzyl&sz=s4000",
+    imagesrc: "./Images/featured-images/Mabinay-travel-guide.jpg",
     postNumber: 36,
     title: "Mabinay Travel Guide: Caves, Nature and Things to Do",
     desc: "Mabinay travel guide: the Bulwang and Cayaso caves, getting there from Dumaguete, what to bring for caving and what else to see in this quiet town.",
@@ -3900,7 +3900,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1zIXxH8xzpdHDhYyPGyLbYaTGY1wuNY7a&sz=s4000",
+    imagesrc: "./Images/featured-images/Majuyod-sandbar-bais.jpg",
     postNumber: 35,
     title: "Negros Oriental Weekend Getaways: 5 Trips for Different Budgets",
     desc: "Five Negros Oriental weekend getaways for every budget, from a Valencia waterfall walk to the Manjuyod sandbar and an Apo Island dive day, with rough costs.",
@@ -3912,7 +3912,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=15PKs6kPOXCHK96yBcsI-NKb8C9te1UQB&sz=s4000",
+    imagesrc: "./Images/featured-images/cebu-best-waterfall.png",
     postNumber: 34,
     title: "South Cebu Waterfalls Road Trip: Stops Worth Planning For",
     desc: "A South Cebu waterfalls road trip with five stops worth the drive: Kawasan, Inambakan, Aguinid, Dao and Binalayan Falls, with practical tips for each.",
@@ -3924,7 +3924,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1wljheasbki0u0giTYHJZx7G0i-OSo-dY&sz=s4000",
+    imagesrc: "./Images/featured-images/cebu-historic-walk-tour.png",
     postNumber: 33,
     title: "Cebu Heritage Walk: Old Houses, Historic Streets and Local Stories",
     desc: "A half-day walking route through old Cebu City: Fort San Pedro, Colon Street, the Basilica del Santo Niño and the Yap-San Diego Ancestral House, with tips.",
@@ -3936,7 +3936,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1yP05ZksHhabnt06GsLw6WtKmGaY8Cr8v&sz=s4000",
+    imagesrc: "./Images/featured-images/buglasan-dumaguete.jpg",
     postNumber: 32,
     title: "Buglasan Festival in Dumaguete: Events and What to Expect",
     desc: "Buglasan Festival in Dumaguete: the main events, how the 11 days run, the 2026 schedule and winners, and what to expect at Negros Oriental's biggest festival.",
@@ -3950,7 +3950,7 @@ let newPostTwo = [
   },
   {
     category: "Travel",
-    imagesrc: "https://drive.google.com/thumbnail?id=1m3VrPY6F-rbynG7TyR-9ROVpExRr2R97&sz=s4000",
+    imagesrc: "./Images/featured-images/osmenia-peak-mantalongon-dalaguete-cebu.jpg",
     postNumber: 31,
     title: "7 Cebu Places Beyond the Crowds",
     desc: "Seven places in Cebu that stay calmer than the usual day-trip stops, from a highland summit at sunrise to a quiet river cruise and a northern island escape.",
@@ -3963,7 +3963,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=170POUSsDWWEvEB9F4PByV5vxO3wX4mfv&sz=s4000",
+      "./Images/featured-images/siquijor-dumaguete.png",
     postNumber: 30,
     title: "Dumaguete to Siquijor: A First-Timer's Travel Guide",
     desc: "Planning a trip from Dumaguete to Siquijor? Learn how to plan your ferry crossing, explore the island, choose attractions and make the most of your visit.",
@@ -3976,7 +3976,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=15_NyOiEAaNSMTfn3Tr3YpUiQovWzlSrQ&sz=s4000",
+      "./Images/featured-images/Casaroro_Falls.jpg",
     postNumber: 29,
     title: "5 Places Near Dumaguete Worth the Drive",
     desc: "Five places near Dumaguete worth the drive: Valencia's waterfalls and hot springs, the Twin Lakes, Dauin for diving, Apo Island and the Bais sandbar trip.",
@@ -3989,7 +3989,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1LEeb0qQ-_Gjqg4eXwnZxRrVEtw1VRR6s&sz=s4000",
+      "./Images/featured-images/dumaguete.jpeg",
     postNumber: 28,
     title: "Dumaguete on a Budget: 3-Day Trip Cost",
     desc: "How much does a 3-day Dumaguete trip cost? Here's a realistic 2026 budget for accommodation, food, transportation and affordable things to do.",
@@ -4003,7 +4003,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1X3fd4sgXm7Pjwc5fyVYpgIPpVBV1LCMg&sz=s4000",
+      "./Images/featured-images/moalboal.jpeg",
     postNumber: 27,
     title: "Moalboal Oktoberfest 2026: A Beachside Festival in Cebu",
     desc: "Moalboal's Oktoberfest brings German-inspired food, music and celebrations to the beach, adding another experience to Cebu's popular diving destination.",
@@ -4017,7 +4017,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1dBuIRE6zMQibY3-g3Kq6q2XmksD78Ftq&sz=s4000",
+      "./Images/featured-images/bisnok-sa-dumanjug.jpeg",
     postNumber: 26,
     title:
       "Dumanjug's Bisnok Festival: Why This Cebu Town Celebrates Native Chicken",
@@ -4032,7 +4032,7 @@ let newPostTwo = [
   {
     category: "News",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1Ejx9ppYOl0-q9q9w23raG2L_yHzKu3CN&sz=s4000",
+      "./Images/featured-images/cebu-el-nino.jpeg",
     postNumber: 25,
     title:
       "Cebu Prepares for a Very Strong El Niño: How MCWD Is Securing Water for 2027",
@@ -4046,7 +4046,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1_jxC8gzizABhZ6-EkRRgxuL2KF_JiS93&sz=s4000",
+      "./Images/featured-images/cebu-tops.png",
     postNumber: 24,
     title: "Cebu in October 2026: 5 Things That Made It Busier",
     desc: "Why Cebu got busier in October 2026: ASEAN defence meetings, Lapu-Lapu events, a fuller tourism calendar, sports and new kinds of travellers in the province.",
@@ -4060,7 +4060,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1ue3e1nW8EVPzc7gU-VZm4vm42Od4iWrR&sz=s4000",
+      "./Images/featured-images/sunset-dumaguete-blvd.jpeg",
     postNumber: 23,
     title: "Dumaguete Is Changing: 5 Things That Feel Different in 2026",
     desc: "Dumaguete is changing in 2026: pickleball, new commercial spaces, business, tourism and proposed city projects. Five things that feel different now.",
@@ -4073,7 +4073,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1qJbzxu7Iy9Kf-96k2lI6FEXOqs8m5_YX&sz=s4000",
+      "./Images/featured-images/cebuprovince.jpg",
     postNumber: 22,
     title: "Cebu Is Becoming More Than a Beach Destination",
     desc: "Cebu is becoming more than a beach destination, with growing interest in food, heritage, culture, adventure, diving and festivals across the province.",
@@ -4086,7 +4086,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1wWvpHK2iWeTQCtWgWqfEwTfXsv3_QUyh&sz=s4000",
+      "./Images/featured-images/buglasan-sa-dumaguete.jpg",
     postNumber: 21,
     title:
       "Dumaguete in October: Festivals, Events and Things to Watch",
@@ -4101,7 +4101,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1L6qhFoIOQ62dpI9mXeKU7iQic3wi0Yhw&sz=s4000",
+      "./Images/featured-images/siomai-sa-tisa.jpg",
     postNumber: 20,
     title: "Tisa's Siomai Festival Draws 7,000 People in Cebu City",
     desc: "Barangay Tisa's Siomai Festival drew an estimated 7,000 people on 26 September 2026, with police reporting no major untoward incident at the event.",
@@ -4115,7 +4115,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1QCKoRYuSDUg0ubJ0uvbnUNWQMpmzCGPk&&sz=s4000",
+      "./Images/featured-images/robinsons-dumaguete.jpg",
     postNumber: 19,
     title: "Robinsons Dumaguete Expansion Is Now Open: What's New in 2026",
     desc: "Robinsons Dumaguete opened its major 2026 expansion on 28 September, adding four floors of new stores, dining and entertainment space to the city.",
@@ -4128,7 +4128,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=17RHAmRHMl89wslhXFDpC3iPZGzHMMWmd&sz=s4000",
+      "./Images/featured-images/cebu-hanging-rice.jpg",
     postNumber: 18,
     title: "Cebu's Best Local Food to Try: Beyond Lechon",
     desc: "Cebu's best local food beyond lechon: puso and ngohiong, sutukil, tuslob buwa, siomai and other favorites worth tracking down on a Cebu food trip.",
@@ -4141,7 +4141,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1QVKkJ4Mt6cDDSEPEpl8W3Gs3mg02GUWz&sz=s4000",
+      "./Images/featured-images/Pickleball-in-Dumaguete.jpg",
     postNumber: 16,
     title: "Dumaguete Is Getting Attention as a Pickleball Capital",
     desc: "Dumaguete is getting attention as a pickleball capital, with more than 300 courts, a growing community, and increasing support for sports development.",
@@ -4154,7 +4154,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1b3L0Tqpxi2sOuY_C-RFFthNZePHshdSR&sz=s4000",
+      "./Images/featured-images/Pulangbato-Falls-07-min.jpg",
     postNumber: 15,
     title: "A First-Timer's Food Trip in Dumaguete",
     desc: "What to eat on your first food trip to Dumaguete, from silvanas and sans rival to local breakfast favorites, seafood, street food and boulevard dining.",
@@ -4167,7 +4167,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1b3L0Tqpxi2sOuY_C-RFFthNZePHshdSR&sz=s4000",
+      "./Images/featured-images/Pulangbato-Falls-07-min.jpg",
     postNumber: 14,
     title: "Dumaguete vs Cebu: Which Should You Visit First?",
     desc: "Dumaguete or Cebu first? Compare the vibe, things to do, food, budget, and getting around to pick the best Visayas stop for your first trip.",
@@ -4180,7 +4180,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1rkLoQaeT299ceiWMWiFeWAA11yMRq0eP&sz=s4000",
+      "./Images/featured-images/Sipalay.JPG",
     postNumber: 13,
     title: "Sipalay White Sand Beaches: Where to Go and What to Know",
     desc: "Sipalay's white sand beaches, a 3 to 4 hour drive from Dumaguete: the public beach, Punta Ballo, Sugar Beach, Tinagong Dagat, rough roads and when to go.",
@@ -4195,7 +4195,7 @@ let newPostTwo = [
   {
     category: "Dining",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1n8e8tr-5NeiW7jx7K0YMU7SbmliN2OzI&sz=s4000",
+      "./Images/featured-images/sakada-main-image.jpg",
     postNumber: 2,
     title: "Sakada Cafe and Farm Pamplona: Hours, Food and Road Tips",
     desc: "Planning Sakada Cafe and Farm in Pamplona, Negros Oriental? See hours, reservations, food and coffee prices, the mountain drive and the best seats.",
@@ -4209,7 +4209,7 @@ let newPostTwo = [
   {
     category: "Shopping",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1u15qkLx0UJ9ZWFO5Ymsjqw-rqEtZujCt&sz=s4000",
+      "./Images/featured-images/Metro-Bais-City-03.jpg",
     postNumber: 11,
     title: "Metro Gaisano Bais City: What's Inside and Visiting Tips",
     desc: "Metro in Bais City opened in August 2025. See what's inside the supermarket and department store, where it is, parking, busy hours and what else to do in Bais.",
@@ -4223,7 +4223,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1XTlpJQlYZzI8TL1u077lOkj92Tj6jL4y&sz=s4000",
+      "./Images/featured-images/venice-grand-canal-mckinley-hills-taguig-featured-COVER.jpg",
     postNumber: 10,
     title: "Venice Grand Canal McKinley Hill: Gondola, Food and Tips",
     desc: "Plan a visit to Venice Grand Canal in McKinley Hill, Taguig: how the gondola ride works, where to eat, getting there by bus or car, and when crowds peak.",
@@ -4252,7 +4252,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1b3L0Tqpxi2sOuY_C-RFFthNZePHshdSR&sz=s4000",
+      "./Images/featured-images/Pulangbato-Falls-07-min.jpg",
     postNumber: 8,
     title: "Things to Do in Dumaguete (2027): Places, Food and Day Trips",
     desc: "Things to do in Dumaguete for 2027: Rizal Boulevard, Silliman, Valencia falls, Twin Lakes, food and nights out, plus Apo Island, Bais and Siquijor trips.",
@@ -4266,7 +4266,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=14kJ3ou0ndreCtKhk8jvGo0dZpZOGjlnZ&sz=s4000",
+      "./Images/featured-images/Cebu-Ocean-Park.jpg",
     postNumber: 7,
     title: "Cebu Ocean Park Guide: Tickets, Hours and Show Times",
     desc: "Cebu Ocean Park in SRP, Cebu City: how to get there, ticket rates, opening hours, feeding and show times, add-on experiences and tips for a smoother visit.",
@@ -4293,7 +4293,7 @@ let newPostTwo = [
   {
     category: "Nature",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=1CdEFIWR21dI3X34Kkv0HpPrQYY4-V6TI&sz=s4000",
+      "./Images/featured-images/Cebu-Safari-Adventure-MainImage.jpg",
     postNumber: 5,
     title: "Cebu Safari and Adventure Park: Fees, Hours and Visit Tips",
     desc: "Cebu Safari and Adventure Park in Carmen: ticket prices, show days, how to get there from Cebu City and what a day with a toddler looks like.",
@@ -4307,7 +4307,7 @@ let newPostTwo = [
   {
     category: "Beach Resort",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=10nme7clU1_5CXZ7NG6MpgM2whNunI_RX&sz=s4000",
+      "./Images/featured-images/LaLimar-main-image.jpg",
     postNumber: 4,
     title: "Lalimar Beach Resort in La Libertad: What to Expect",
     desc: "Lalimar Beach Resort in La Libertad, Negros Oriental: rooms, day-use cottages, the infinity pool over the Tañon Strait, food, events and visiting tips.",
@@ -4321,7 +4321,7 @@ let newPostTwo = [
   {
     category: "Cafes & Restaurant",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=13grQ-pFx34CXhk0NfitlPV0g7n361VyB&sz=s4000",
+      "./Images/featured-images/victorias-mountainview-tanjay-city.jpg",
     postNumber: 3,
     title: "Victoria's Mountainview Resort, Tanjay City: Visit Guide",
     desc: "Victoria's Mountainview in Tanjay City, Negros Oriental: the uphill drive, cogon-roofed dining, the countryside view, best time to go and practical tips.",
@@ -4335,7 +4335,7 @@ let newPostTwo = [
   {
     category: "Travel",
     imagesrc:
-      "https://drive.google.com/thumbnail?id=16fR0SpWq1j_5y6cK29xpxYX7Mhg7x6MQ&sz=s4000",
+      "./Images/featured-images/tops-cebu-lookout-main.jpg",
     postNumber: 1,
     title: "Tops Cebu Lookout at Sunrise: Busay Before the Renovation",
     desc: "Our sunrise visit to Tops Lookout in Busay, Cebu City before the renovation: the view, the cold early start, photo tips, and how sunrise compares with dusk.",
