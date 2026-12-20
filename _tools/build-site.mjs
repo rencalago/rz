@@ -1156,9 +1156,21 @@ function withArticleHeader(html, file, isPost) {
   return html;
 }
 
-// AdSense has been removed: take out the old ad box markers from each article.
-function withoutSquareAd(html) {
-  return html.replace(/<!-- build:ad -->[\s\S]*?<!-- \/build:ad -->/g, "");
+// AdSense unit at the top right of the article text, with the opening paragraphs
+// wrapping around it (on phones it sits full width above the text). The
+// adsbygoogle.js library is loaded once per page by adsenseLoader (first
+// scroll/tap); the push() below queues the slot until it arrives.
+const ARTICLE_AD = `<!-- build:ad -->
+<div class="article-ad" aria-label="Advertisement">
+  <!-- 20Dec2026-ADS -->
+  <ins class="adsbygoogle" style="display:block" data-ad-client="${ADSENSE_CLIENT}" data-ad-slot="1077435330" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /build:ad -->`;
+
+function withArticleAd(html) {
+  html = html.replace(/\n?<!-- build:ad -->[\s\S]*?<!-- \/build:ad -->/g, "");
+  return html.replace(/(<article class="full-content">)/, `$1\n${ARTICLE_AD}`);
 }
 
 function buildPages(site, destinationPages) {
@@ -1203,7 +1215,7 @@ function buildPages(site, destinationPages) {
         warnings.push(`${file}: no <div class="title"><h1> block, so no breadcrumb trail was added`);
       }
       html = withImageSizes(html);
-      html = withoutSquareAd(html);
+      html = withArticleAd(html);
       html = ensureRelatedMarkers(html);
       if (html.includes("<!-- build:related -->")) html = fillBlock(html, "related", relatedBlock(related.get(slug)), file);
       html = ensureShareMarkers(html);

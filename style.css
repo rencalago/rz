@@ -3647,14 +3647,24 @@ my-sidebar {
   border: 0;
 }
 
-/* AdSense unit at the top of the article sidebar (layout.js SIDEBAR_ADSENSE).
-   The min-height keeps space for the ad so the sidebar doesn't jump when it fills. */
-.ad-card {
+/* AdSense unit at the top right of the article text (build-site.mjs ARTICLE_AD).
+   The first paragraphs wrap around it; min-height keeps the space so the text
+   doesn't jump when the ad fills. On phones it sits full width above the text. */
+.article-ad {
+  float: right;
+  width: 300px;
   min-height: 250px;
-  padding: 12px;
-  overflow: hidden;
+  margin: 4px 0 16px 24px;
 }
 
-.ad-card ins.adsbygoogle {
+.article-ad ins.adsbygoogle {
   width: 100%;
+}
+
+@media (max-width: 700px) {
+  .article-ad {
+    float: none;
+    width: 100%;
+    margin: 0 0 20px;
+  }
 }

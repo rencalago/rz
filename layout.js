@@ -86,27 +86,6 @@ function startAgodaAd(host) {
   host.parentNode.appendChild(lib);
 }
 
-// AdSense unit beside the article (top of the sidebar, article pages only).
-// The adsbygoogle.js library itself is loaded once per page by the build's
-// lazy loader (first scroll/tap), so only the <ins> slot is written here; the
-// push() call queues the slot until the library arrives. Scripts written
-// through innerHTML never run, so the push is made from connectedCallback.
-const SIDEBAR_ADSENSE = `
-<section class="card ad-card" aria-label="Advertisement">
-  <!-- 1st-1x1-Oct11-2026 -->
-  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4229724093840415" data-ad-slot="1944569184" data-ad-format="auto" data-full-width-responsive="true"></ins>
-</section>`;
-
-function loadSidebarAdsense(slot) {
-  if (!slot || !slot.parentNode || slot.dataset.queued) return;
-  slot.dataset.queued = "1";
-  try {
-    (window.adsbygoogle = window.adsbygoogle || []).push({});
-  } catch (e) {
-    /* ad blocked or not ready: leave the slot empty */
-  }
-}
-
 // Google Drive thumbnails are requested at s4000 (huge). Ask for a sensible width.
 export function thumb(url, width) {
   return String(url).replace(/sz=s\d+/, "sz=w" + width);
@@ -329,7 +308,6 @@ export function registerLayout() {
     class extends HTMLElement {
       connectedCallback() {
         if (!prerendered(this)) this.draw();
-        loadSidebarAdsense(this.querySelector("ins.adsbygoogle"));
         loadAgodaAd(this.querySelector("#adgshp545693965"));
       }
       draw() {
@@ -349,9 +327,7 @@ export function registerLayout() {
     </a>`
           )
           .join("");
-        // AdSense unit at the top of the sidebar, on article pages only
-        const isArticle = newPostTwo.some((p) => p.link === here);
-        this.innerHTML = `${isArticle ? SIDEBAR_ADSENSE : ""}
+        this.innerHTML = `
 <section class="card">
   <h2>Start here</h2>${startItems}
 </section>
