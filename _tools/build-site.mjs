@@ -1162,8 +1162,8 @@ function withArticleHeader(html, file, isPost) {
 // scroll/tap); the push() below queues the slot until it arrives.
 const ARTICLE_AD = `<!-- build:ad -->
 <div class="article-ad" aria-label="Advertisement">
-  <!-- 1st-1x1-Oct11-2026 -->
-  <ins class="adsbygoogle" style="display:block" data-ad-client="${ADSENSE_CLIENT}" data-ad-slot="1944569184" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <!-- 20Dec2026-ADS -->
+  <ins class="adsbygoogle" style="display:block" data-ad-client="${ADSENSE_CLIENT}" data-ad-slot="1077435330" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /build:ad -->`;
