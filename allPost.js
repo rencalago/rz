@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/temple-of-leah-busay-cebu-city.jpg",
+    postNumber: 350,
+    title: "Things to Do in Cebu City: A Daytime Guide",
+    desc: "Things to do in Cebu City by day: the old downtown, Parian houses, museums, the Taoist Temple, Busay viewpoints and SRP, with fees, food and a one-day plan.",
+    datePublished: "21 December 2026",
+    comments: 0,
+    link: "./things-to-do-in-cebu-city-daytime-guide",
+    location: "Cebu City, Cebu",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/quezon-province-island-hopping-boats-aerial.jpg",
     postNumber: 349,
     title: "First Time in the Philippines: Tips and Mistakes to Avoid",
