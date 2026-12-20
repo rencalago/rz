@@ -3646,3 +3646,15 @@ my-sidebar {
   height: 340px;
   border: 0;
 }
+
+/* AdSense unit at the top of the article sidebar (layout.js SIDEBAR_ADSENSE).
+   The min-height keeps space for the ad so the sidebar doesn't jump when it fills. */
+.ad-card {
+  min-height: 250px;
+  padding: 12px;
+  overflow: hidden;
+}
+
+.ad-card ins.adsbygoogle {
+  width: 100%;
+}
