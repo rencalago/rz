@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/quezon-province-island-hopping-boats-aerial.jpg",
+    postNumber: 349,
+    title: "First Time in the Philippines: Tips and Mistakes to Avoid",
+    desc: "First time in the Philippines? Practical tips on pacing the islands, weather, transport, cash, tipping and etiquette, plus mistakes new visitors often make.",
+    datePublished: "20 December 2026",
+    comments: 0,
+    link: "./first-time-in-the-philippines-tips-mistakes-to-avoid",
+    location: "Philippines",
+    agodaDestination: "Cebu City",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/best-dive-sites-philippines-by-season.jpg",
     postNumber: 348,
     title: "Dauin, Negros Oriental: Snorkelling, Muck Diving and Fees",
