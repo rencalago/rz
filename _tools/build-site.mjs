@@ -828,9 +828,11 @@ function ensureMarkers(html) {
   return html;
 }
 
-// AdSense, loaded on the first scroll, tap, key press or mouse move (see seoTags).
+// AdSense: Google's standard tag, in the <head> of every page (see seoTags).
+// It used to load only after the first scroll/tap, but AdSense's own checker
+// never scrolls, so it reported the code as missing (20 Dec 2026).
 const ADSENSE_CLIENT = "ca-pub-4229724093840415";
-const adsenseLoader = `<script>(function(){var done=0,ev=["scroll","pointerdown","touchstart","keydown","mousemove"];function load(){if(done)return;done=1;ev.forEach(function(e){removeEventListener(e,load)});var s=document.createElement("script");s.async=true;s.crossOrigin="anonymous";s.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}";document.head.appendChild(s);}ev.forEach(function(e){addEventListener(e,load,{passive:true})});})();</script>`;
+const adsenseLoader = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}" crossorigin="anonymous"></script>`;
 
 // Google Analytics 4. Change the ID here and rebuild to update every page.
 const GA_ID = "G-1K13C294LJ";
@@ -1068,10 +1070,9 @@ function seoTags(html, slug, isPost, post) {
   // "All stories" pages 2, 3... are only lists of links: search engines may follow
   // them to reach the stories but should not show them in results.
   if (/^all-stories-\d+$/.test(slug) && !has("name", "robots")) tags.push(`<meta name="robots" content="noindex, follow" />`);
-  // AdSense: the account meta tag keeps the site verified, and the ad script loads
-  // only after the visitor first scrolls, taps or types. Loaded straight away, auto
-  // ads (the mobile anchor ad most of all) pushed the whole page down mid-load and
-  // gave the homepage a mobile CLS of 0.76 in PageSpeed Insights.
+  // AdSense: the account meta tag keeps the site verified, and the standard ad
+  // script loads straight away. (A first-scroll loader was tried to cut layout
+  // shift, but AdSense could not detect the code that way.)
   tags.push(`<meta name="google-adsense-account" content="${ADSENSE_CLIENT}" />`);
   tags.push(adsenseLoader);
   if (!has("rel", "canonical")) tags.push(`<link rel="canonical" href="${url}" />`);
@@ -1158,8 +1159,8 @@ function withArticleHeader(html, file, isPost) {
 
 // AdSense unit at the top right of the article text, with the opening paragraphs
 // wrapping around it (on phones it sits full width above the text). The
-// adsbygoogle.js library is loaded once per page by adsenseLoader (first
-// scroll/tap); the push() below queues the slot until it arrives.
+// adsbygoogle.js library is loaded once per page by adsenseLoader in the
+// <head>; the push() below queues the slot until it arrives.
 const ARTICLE_AD = `<!-- build:ad -->
 <div class="article-ad" aria-label="Advertisement">
   <!-- 20Dec2026-ADS -->
