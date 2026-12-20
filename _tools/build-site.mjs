@@ -479,6 +479,11 @@ function shareBlock(post, slug) {
   const link = (cls, href, label, icon) =>
     `\n    <a class="share-bar__btn share-bar__btn--${cls}" href="${href}" target="_blank" rel="noopener" aria-label="${label}" title="${label}">${shareIcon(icon)}</a>`;
   return `
+<div class="footer-ad" aria-label="Advertisement">
+  <!-- Horizontal-footer-20Dec-2026 -->
+  <ins class="adsbygoogle" style="display:block" data-ad-client="${ADSENSE_CLIENT}" data-ad-slot="9062048784" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
 <aside class="author-box" aria-label="About the author">
   <img class="author-box__photo" src="./Images/ren-calago-author.jpg" alt="Ren Calago" width="64" height="64" loading="lazy" decoding="async">
   <div class="author-box__text">
