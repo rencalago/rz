@@ -3676,3 +3676,12 @@ my-sidebar {
   margin-top: 28px;
   margin-bottom: 8px;
 }
+
+/* Article footer AdSense unit, just above the "Written by" author box
+   (added by shareBlock in _tools/build-site.mjs). 90px is reserved so the
+   page doesn't jump while the ad loads. */
+.footer-ad {
+  clear: both;
+  min-height: 90px;
+  margin: 32px 0 24px;
+}
