@@ -3668,3 +3668,11 @@ my-sidebar {
     margin: 0 0 20px;
   }
 }
+
+/* Homepage responsive AdSense unit, between the hero row and "Explore by destination".
+   90px is reserved so the page doesn't jump while the ad loads. */
+.home-ad {
+  min-height: 90px;
+  margin-top: 28px;
+  margin-bottom: 8px;
+}
