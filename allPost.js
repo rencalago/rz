@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/best-dive-sites-philippines-by-season.jpg",
+    postNumber: 348,
+    title: "Dauin, Negros Oriental: Snorkelling, Muck Diving and Fees",
+    desc: "Dauin guide: muck diving and snorkelling in the marine sanctuaries, sanctuary and dive fees, how to get there from Dumaguete, and what to do on land.",
+    datePublished: "20 December 2026",
+    comments: 0,
+    link: "./dauin-negros-oriental-snorkelling-muck-diving-guide",
+    location: "Dauin, Negros Oriental",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/philippine-christmas-food-noche-buena-guide.jpg",
     postNumber: 347,
     title: "Noche Buena Food: Philippine Christmas Dishes to Try",
