@@ -828,9 +828,10 @@ function ensureMarkers(html) {
   return html;
 }
 
-// AdSense, loaded on the first scroll, tap, key press or mouse move (see seoTags).
+// AdSense: Google's standard tag, loaded with the page so the AdSense site check
+// can find it (a loader that waited for the first scroll hid it from the checker).
 const ADSENSE_CLIENT = "ca-pub-4229724093840415";
-const adsenseLoader = `<script>(function(){var done=0,ev=["scroll","pointerdown","touchstart","keydown","mousemove"];function load(){if(done)return;done=1;ev.forEach(function(e){removeEventListener(e,load)});var s=document.createElement("script");s.async=true;s.crossOrigin="anonymous";s.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}";document.head.appendChild(s);}ev.forEach(function(e){addEventListener(e,load,{passive:true})});})();</script>`;
+const adsenseLoader = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}" crossorigin="anonymous"></script>`;
 
 // Google Analytics 4. Change the ID here and rebuild to update every page.
 const GA_ID = "G-1K13C294LJ";
