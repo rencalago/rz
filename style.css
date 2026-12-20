@@ -3669,15 +3669,10 @@ my-sidebar {
   }
 }
 
-/* Homepage 728x90 AdSense unit, between the hero row and "Explore by destination".
-   Height is reserved so the page doesn't jump when the ad loads. A fixed 728px
-   unit can't fit a phone screen, so it is hidden below 760px. */
+/* Homepage responsive AdSense unit, between the hero row and "Explore by destination".
+   90px is reserved so the page doesn't jump while the ad loads. */
 .home-ad {
-  text-align: center;
   min-height: 90px;
   margin-top: 28px;
   margin-bottom: 8px;
-}
-@media (max-width: 759px) {
-  .home-ad { display: none; }
 }
