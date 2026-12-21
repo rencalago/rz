@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/dumaguete-market-street-stalls.jpg",
+    postNumber: 352,
+    title: "Dumaguete Pasalubong: What to Buy and Where",
+    desc: "Dumaguete pasalubong guide: silvanas, sans rival, budbud, local coffee and crafts, with prices, shops, how long each one keeps and how to pack it for the trip.",
+    datePublished: "22 December 2026",
+    comments: 0,
+    link: "./dumaguete-pasalubong-what-to-buy-and-where",
+    location: "Dumaguete City, Negros Oriental",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/honda-bay-puerto-princesa-sandbar-island.jpg",
     postNumber: 351,
     title: "Siargao Island Hopping: Naked, Daku and Guyam Costs",
