@@ -2156,7 +2156,7 @@ my-sidebar {
   display: block;
   width: 300px;
   max-width: 100%;
-  height: 600px;
+  min-height: 600px;
 }
 
 /* The Agoda date picker opens below the form, so its box must not clip it.
