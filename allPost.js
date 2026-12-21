@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/island-hopping-best-thing-to-do-in-philippines.jpg",
+    postNumber: 351,
+    title: "Siargao Island Hopping: Naked, Daku and Guyam Costs",
+    desc: "Siargao island hopping guide: Naked, Daku and Guyam islands, shared tour vs private boat costs, fees, what each island is like and the best time to go.",
+    datePublished: "21 December 2026",
+    comments: 0,
+    link: "./siargao-island-hopping-naked-daku-guyam-costs",
+    location: "General Luna, Surigao del Norte",
+    agodaDestination: "Siargao",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/temple-of-leah-busay-cebu-city.jpg",
     postNumber: 350,
     title: "Things to Do in Cebu City: A Daytime Guide",
