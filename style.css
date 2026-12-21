@@ -3685,3 +3685,64 @@ my-sidebar {
   min-height: 90px;
   margin: 32px 0 24px;
 }
+
+/* Sticky ad bar at the bottom of the screen (made in third-party.js).
+   The bar is see-through so the text behind it shows; the ad stays solid. */
+.sticky-ad {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  display: flex;
+  justify-content: center;
+  padding: 6px 44px calc(6px + env(safe-area-inset-bottom));
+  background: rgba(243, 246, 246, 0.55);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+  border-top: 1px solid rgba(197, 210, 209, 0.6);
+  box-shadow: 0 -4px 16px -10px rgba(18, 59, 60, 0.35);
+}
+.sticky-ad__slot {
+  width: 728px;
+  max-width: 100%;
+  height: 90px;
+  overflow: hidden;
+}
+.sticky-ad__ins {
+  display: inline-block;
+  width: 728px;
+  max-width: 100%;
+  height: 90px;
+}
+.sticky-ad__close {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(27, 38, 38, 0.75);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.sticky-ad__close svg { width: 12px; height: 12px; }
+.sticky-ad__close:hover,
+.sticky-ad__close:focus-visible { background: var(--accent-dark); }
+body.has-sticky-ad { padding-bottom: 104px; }
+
+@media (max-width: 760px) {
+  .sticky-ad { padding: 4px 40px calc(4px + env(safe-area-inset-bottom)); }
+  .sticky-ad__slot,
+  .sticky-ad__ins { width: 320px; height: 50px; }
+  .sticky-ad__close { top: 50%; transform: translateY(-50%); right: 6px; width: 26px; height: 26px; }
+  body.has-sticky-ad { padding-bottom: 62px; }
+}
+
+@media print {
+  .sticky-ad { display: none; }
+}

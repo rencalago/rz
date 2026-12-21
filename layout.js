@@ -3,7 +3,7 @@
 import { newPostTwo } from "./allPost.js";
 import { svgIcon } from "./icons.js";
 import { IMAGE_VARIANTS } from "./image-variants.js";
-import { whenNear, nameFrames } from "./third-party.js";
+import { whenNear, nameFrames, stickyAd } from "./third-party.js";
 
 export function escapeHtml(value) {
   return String(value ?? "").replace(/[&<>"']/g, function (c) {
@@ -179,6 +179,7 @@ const prerendered = (el) => Boolean(el.firstElementChild);
 
 export function registerLayout() {
   nameFrames();
+  stickyAd();
   defineOnce(
     "my-header",
     class extends HTMLElement {

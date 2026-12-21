@@ -80,3 +80,63 @@ export function nameFrames() {
   }).observe(document.documentElement, { childList: true, subtree: true });
   fix(document);
 }
+
+// Sticky ad bar at the bottom of the screen (an "anchor" ad). The bar's
+// background is see-through, so the story text behind it still shows; the ad
+// itself stays fully visible, as AdSense requires. It loads after the reader's
+// first scroll or tap, has a close button, stays closed for the rest of the
+// visit once closed, and hides itself when Google has no ad to show.
+// It uses its own AdSense unit (stickyAds-21Dec2026).
+const ADSENSE_CLIENT = "ca-pub-4229724093840415";
+const STICKY_AD_SLOT = "6881863144"; // stickyAds-21Dec2026
+const STICKY_CLOSED_KEY = "rc-sticky-ad-closed";
+
+export function stickyAd() {
+  if (!inBrowser || window.__rcStickyAd) return;
+  window.__rcStickyAd = true;
+  try {
+    if (sessionStorage.getItem(STICKY_CLOSED_KEY)) return;
+  } catch (e) {}
+  afterFirstInteraction(() => {
+    const bar = document.createElement("div");
+    bar.className = "sticky-ad";
+    bar.setAttribute("role", "complementary");
+    bar.setAttribute("aria-label", "Advertisement");
+    bar.innerHTML = `
+  <button class="sticky-ad__close" type="button" aria-label="Close ad">
+    <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3l-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </button>
+  <div class="sticky-ad__slot">
+    <ins class="adsbygoogle sticky-ad__ins" data-ad-client="${ADSENSE_CLIENT}" data-ad-slot="${STICKY_AD_SLOT}"></ins>
+  </div>`;
+    document.body.appendChild(bar);
+    document.body.classList.add("has-sticky-ad");
+
+    const close = () => {
+      bar.remove();
+      document.body.classList.remove("has-sticky-ad");
+    };
+    bar.querySelector(".sticky-ad__close").addEventListener("click", () => {
+      close();
+      try {
+        sessionStorage.setItem(STICKY_CLOSED_KEY, "1");
+      } catch (e) {}
+    });
+
+    // No ad to show: take the empty bar away.
+    const ins = bar.querySelector("ins");
+    new MutationObserver(() => {
+      if (ins.getAttribute("data-ad-status") === "unfilled") close();
+    }).observe(ins, { attributes: true, attributeFilter: ["data-ad-status"] });
+
+    // The AdSense library is already on the page; load it if it is not.
+    if (!document.querySelector('script[src*="adsbygoogle.js"]')) {
+      const s = document.createElement("script");
+      s.async = true;
+      s.crossOrigin = "anonymous";
+      s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`;
+      document.head.appendChild(s);
+    }
+    (window.adsbygoogle = window.adsbygoogle || []).push({});
+  });
+}
