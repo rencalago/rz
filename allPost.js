@@ -1,7 +1,7 @@
 let newPostTwo = [
   {
     category: "Travel",
-    imagesrc: "./Images/featured-images/island-hopping-best-thing-to-do-in-philippines.jpg",
+    imagesrc: "./Images/featured-images/honda-bay-puerto-princesa-sandbar-island.jpg",
     postNumber: 351,
     title: "Siargao Island Hopping: Naked, Daku and Guyam Costs",
     desc: "Siargao island hopping guide: Naked, Daku and Guyam islands, shared tour vs private boat costs, fees, what each island is like and the best time to go.",
