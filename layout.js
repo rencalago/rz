@@ -78,6 +78,10 @@ function startSidebarAd(host) {
   ins.className = "adsbygoogle sidebar-ad__ins";
   ins.setAttribute("data-ad-client", ADSENSE_CLIENT);
   ins.setAttribute("data-ad-slot", SIDEBAR_AD_SLOT);
+  // "vertical" lets Google fill the box with any tall size (300x600, 160x600,
+  // 120x600), not only one fixed size, so far fewer views come back empty.
+  ins.setAttribute("data-ad-format", "vertical");
+  ins.setAttribute("data-full-width-responsive", "false");
   host.appendChild(ins);
   new MutationObserver(() => {
     if (ins.getAttribute("data-ad-status") === "unfilled") {
