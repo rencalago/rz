@@ -2139,12 +2139,24 @@ my-sidebar {
   display: block;
 }
 
-/* Sidebar Agoda banner (layout.js): a 160 x 600 frame drawn when the box
-   comes near the screen. Keep its space from the start so nothing below it
-   moves when it appears. */
-.agoda-card [id^="adgshp"] {
-  width: 160px;
+/* Sidebar ad (layout.js): a vertical AdSense unit (300 x 600 or 160 x 600)
+   asked for when the box comes near the screen. Its space is kept from the
+   start so nothing below it moves when it appears. */
+.card.sidebar-ad {
+  padding: 0;
+  overflow: hidden;
+}
+.sidebar-ad__slot {
+  width: 100%;
   min-height: 600px;
+  display: flex;
+  justify-content: center;
+}
+.sidebar-ad__ins {
+  display: block;
+  width: 300px;
+  max-width: 100%;
+  height: 600px;
 }
 
 /* The Agoda date picker opens below the form, so its box must not clip it.
