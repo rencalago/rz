@@ -55,6 +55,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/bgc-taguig.jpg": [640, 400],
   "featured-images/bicol-express-albay-food-trip.jpg": [768, 400],
   "featured-images/bicol-region-mayon-volcano-cagsawa-view.jpg": [900, 400],
+  "featured-images/binondo-chinatown-lanterns.jpg": [700, 400],
   "featured-images/binondo-food-crawl.jpg": [600, 400],
   "featured-images/biri-island-rock-formations-northern-samar-guide.jpg": [800, 400],
   "featured-images/bislig-city-tinuy-an-falls-surigao-del-sur.jpg": [900, 400],
