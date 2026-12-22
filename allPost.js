@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/binondo-chinatown-lanterns.jpg",
+    postNumber: 353,
+    title: "Chinese New Year 2027 in Binondo: Date, Events and Tips",
+    desc: "Chinese New Year 2027 falls on Saturday, February 6. Plan your Binondo visit: eve fireworks, lion dances, parade route, road closures, temples and crowd tips.",
+    datePublished: "22 December 2026",
+    comments: 0,
+    link: "./chinese-new-year-2027-binondo-date-events-tips",
+    location: "Binondo, Manila",
+    agodaDestination: "Manila",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/dumaguete-market-street-stalls.jpg",
     postNumber: 352,
     title: "Dumaguete Pasalubong: What to Buy and Where",
