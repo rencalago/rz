@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/where-to-stay-in-panglao-bohol-beach.jpg",
+    postNumber: 354,
+    title: "Where to Stay in Panglao, Bohol: Best Areas",
+    desc: "Where to stay in Panglao, Bohol: Alona, Danao, Dumaluan, Libaong, Doljo and Dauis compared by beach, swimming, food, transport and price, with resort picks.",
+    datePublished: "22 December 2026",
+    comments: 0,
+    link: "./where-to-stay-in-panglao-bohol-best-areas",
+    location: "Panglao, Bohol",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/binondo-chinatown-lanterns.jpg",
     postNumber: 353,
     title: "Chinese New Year 2027 in Binondo: Date, Events and Tips",
