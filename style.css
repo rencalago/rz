@@ -1369,6 +1369,15 @@ my-sidebar {
   min-width: 0;
 }
 
+/* Keep room for the 300px sidebar (plus the 32px gap) from the first paint. Without
+   this the column is full width until the sidebar HTML arrives, and the AdSense
+   unit at the end of the article is sized to that wider column and sticks out. */
+@media (min-width: 1020px) {
+  .main-content {
+    max-width: calc(100% - 332px);
+  }
+}
+
 .mainPostTwo {
   background: var(--card);
   border-radius: var(--radius);
