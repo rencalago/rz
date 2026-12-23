@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/moalboal.jpeg",
+    postNumber: 355,
+    title: "Where to Stay in Moalboal: Panagsama or White Beach?",
+    desc: "Panagsama or White Beach (Basdaku)? Compare where to stay in Moalboal by beach, noise, food, room rates and tricycle fares, with hotel picks for each side.",
+    datePublished: "23 December 2026",
+    comments: 0,
+    link: "./where-to-stay-in-moalboal-panagsama-or-white-beach",
+    location: "Moalboal, Cebu",
+    agodaAlways: true,
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/where-to-stay-in-panglao-bohol-beach.jpg",
     postNumber: 354,
     title: "Where to Stay in Panglao, Bohol: Best Areas",
