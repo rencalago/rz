@@ -60,30 +60,43 @@ export const START_HERE = [
   "./philippines-itinerary-7-10-14-days",
 ];
 
-// Agoda hotel ad (sidebar, below "Browse by label"). Scripts written through
-// innerHTML never run, so the Agoda loader is added as real script elements once
-// the sidebar is on the page. The library must load before its config runs.
-const AGODA_LIBRARY_SRC = "https://cdn0.agoda.net/images/sherpa/js/init-dynamic_v8.min.js";
-const AGODA_CONFIG = `var stg = new Object(); stg.crt="10006486859977";stg.version="1.05"; stg.id=stg.name="adgshp545693965"; stg.Width="160px"; stg.Height="600px";stg.RefKey="ynSCj/jmH6Y9AQrODGh5Rg==";stg.AutoScrollSpeed=3000;stg.AutoScrollToggle=true;stg.SearchboxShow=true;stg.DiscountedOnly=true;stg.Layout="thindynamic"; stg.Language="en-us";stg.ApiKey="636f6ea1-d6d4-4031-ac81-841baef60b1a";stg.Cid="1941279";  stg.City="18871";stg.Currency="USD";stg.OverideConf=false; new AgdDynamic('adgshp545693965').initialize(stg);`;
+// Sidebar ad (below "Browse by label"): a vertical AdSense unit
+// (Sidebar-21Dec2026). The AdSense library is already on every page; the unit
+// is asked for only when the box comes near the screen, and the box hides
+// itself if Google has no ad to show.
+const ADSENSE_CLIENT = "ca-pub-4229724093840415";
+const SIDEBAR_AD_SLOT = "1230915367";
 
-// The widget (about half a megabyte of scripts, fonts and photos) loads only
-// when the sidebar box comes near the screen.
-function loadAgodaAd(host) {
-  whenNear(host, () => startAgodaAd(host));
+function loadSidebarAd(host) {
+  whenNear(host, () => startSidebarAd(host));
 }
 
-function startAgodaAd(host) {
-  if (!host || !host.parentNode || host.dataset.loaded) return;
+function startSidebarAd(host) {
+  if (!host || host.dataset.loaded) return;
   host.dataset.loaded = "1";
-  const lib = document.createElement("script");
-  lib.src = AGODA_LIBRARY_SRC;
-  lib.async = false;
-  lib.onload = () => {
-    const cfg = document.createElement("script");
-    cfg.textContent = AGODA_CONFIG;
-    host.parentNode.appendChild(cfg);
-  };
-  host.parentNode.appendChild(lib);
+  const ins = document.createElement("ins");
+  ins.className = "adsbygoogle sidebar-ad__ins";
+  ins.setAttribute("data-ad-client", ADSENSE_CLIENT);
+  ins.setAttribute("data-ad-slot", SIDEBAR_AD_SLOT);
+  // "vertical" lets Google fill the box with any tall size (300x600, 160x600,
+  // 120x600), not only one fixed size, so far fewer views come back empty.
+  ins.setAttribute("data-ad-format", "vertical");
+  ins.setAttribute("data-full-width-responsive", "false");
+  host.appendChild(ins);
+  new MutationObserver(() => {
+    if (ins.getAttribute("data-ad-status") === "unfilled") {
+      const card = host.closest(".sidebar-ad");
+      if (card) card.hidden = true;
+    }
+  }).observe(ins, { attributes: true, attributeFilter: ["data-ad-status"] });
+  if (!document.querySelector('script[src*="adsbygoogle.js"]')) {
+    const s = document.createElement("script");
+    s.async = true;
+    s.crossOrigin = "anonymous";
+    s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`;
+    document.head.appendChild(s);
+  }
+  (window.adsbygoogle = window.adsbygoogle || []).push({});
 }
 
 // Google Drive thumbnails are requested at s4000 (huge). Ask for a sensible width.
@@ -308,7 +321,7 @@ export function registerLayout() {
     class extends HTMLElement {
       connectedCallback() {
         if (!prerendered(this)) this.draw();
-        loadAgodaAd(this.querySelector("#adgshp545693965"));
+        loadSidebarAd(this.querySelector(".sidebar-ad__slot"));
       }
       draw() {
         const icons = SOCIAL.map(
@@ -345,8 +358,8 @@ export function registerLayout() {
   <h2>Browse by label</h2>
   <div class="labels-container"></div>
 </section>
-<section class="card agoda-card">
-  <div id="adgshp545693965"></div>
+<section class="card sidebar-ad" aria-label="Advertisement">
+  <div class="sidebar-ad__slot"></div>
 </section>`;
         renderLabels(this.querySelector(".labels-container"));
       }
