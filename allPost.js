@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/don-carlos-gothong-avenue-arch.jpg",
+    postNumber: 356,
+    title: "Dumaguete Airport to the City: Tricycle, Fares and Tips",
+    desc: "Dumaguete airport to the city by tricycle costs about ₱100 to ₱150 and takes 10 to 15 minutes. Compare fares, jeepney, Grab and vans, plus tips for arrival.",
+    datePublished: "24 December 2026",
+    comments: 0,
+    link: "./dumaguete-airport-to-city-tricycle-fares-tips",
+    location: "Dumaguete City, Negros Oriental",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/moalboal.jpeg",
     postNumber: 355,
     title: "Where to Stay in Moalboal: Panagsama or White Beach?",
