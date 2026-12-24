@@ -1,5 +1,17 @@
 let newPostTwo = [
   {
+    category: "Travel",
+    imagesrc: "./Images/featured-images/cloud-9-antipolo-manila-skyline-sunset.jpg",
+    postNumber: 359,
+    title: "Cloud 9 Antipolo: Manila City View, Fees and Best Time",
+    desc: "Cloud 9 Antipolo guide: the ₱100 view deck fee, opening hours, hanging bridge rules, best time for the Manila city view, and how it compares with Tops Cebu.",
+    datePublished: "24 December 2026",
+    comments: 0,
+    link: "./cloud-9-antipolo-manila-city-view",
+    location: "Antipolo, Rizal",
+    author: "Ren Calago",
+  },
+  {
     category: "News",
     imagesrc: "./Images/featured-images/new-years-eve-baguio-city-lights-twilight.jpg",
     postNumber: 358,
