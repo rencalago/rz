@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/north-luzon-road-trip-la-trinidad-valley-benguet.jpg",
+    postNumber: 357,
+    title: "North Luzon Road Trip Itinerary: 5 to 7 Days",
+    desc: "A North Luzon road trip itinerary for 5 or 7 days: Baguio, Sagada, Vigan and Paoay by car, with drive times, tolls, fuel costs and the mountain roads to check.",
+    datePublished: "24 December 2026",
+    comments: 0,
+    link: "./north-luzon-road-trip-itinerary-5-to-7-days",
+    location: "Baguio City, Benguet",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/don-carlos-gothong-avenue-arch.jpg",
     postNumber: 356,
     title: "Dumaguete Airport to the City: Tricycle, Fares and Tips",
