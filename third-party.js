@@ -1,4 +1,4 @@
-// Third-party scripts (the Agoda and Klook widgets) load after the page
+// Third-party scripts (the ads) load after the page
 // has drawn, so the story, its photo and the menu appear first. Used by
 // layout.js, app.js and post.js. Every function does nothing outside a browser,
 // because the build also runs layout.js and app.js (in Node).
@@ -61,8 +61,6 @@ export function nameFrames() {
   if (!inBrowser || window.__rcFramesNamed) return;
   window.__rcFramesNamed = true;
   const label = (src) => {
-    if (/agoda|tpemb|travelpayouts/i.test(src)) return "Hotel deals";
-    if (/klook/i.test(src)) return "Tours and activities";
     if (/google|doubleclick|adtrafficquality/i.test(src)) return "Advertisement";
     return "Embedded content";
   };

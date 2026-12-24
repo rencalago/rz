@@ -2117,37 +2117,6 @@ my-sidebar {
   clear: both;
 }
 
-/* Klook and Agoda widgets (klook-codes.js, agoda-codes.js): full-width boxes inside the article text */
-.klook-widget,
-.agoda-widget {
-  clear: both;
-  margin: 16px 0 4px;
-  max-width: 100%;
-  overflow: hidden;
-}
-
-/* Klook's widget is a 470px-tall frame on phones (cards stacked) and is trimmed
-   to 375px on wide layouts (trimKlookHeight in post.js). Its scripts load only
-   as the reader scrolls near, so the space is kept from the start and the text
-   below does not jump when it appears. */
-.klook-widget {
-  min-height: 470px;
-}
-
-@media (min-width: 760px) {
-  .klook-widget {
-    min-height: 375px;
-  }
-}
-
-/* Klook puts its frame inside an inline <ins>, which adds a text line's worth
-   of space under it (the box ended up 384px, not 375px, and everything below
-   jumped 9px). As blocks, the box is exactly the frame's height. */
-.klook-widget ins,
-.klook-widget iframe {
-  display: block;
-}
-
 /* Sidebar ad (layout.js): a vertical AdSense unit (300 x 600 or 160 x 600)
    asked for when the box comes near the screen. Its space is kept from the
    start so nothing below it moves when it appears. */
@@ -2166,15 +2135,6 @@ my-sidebar {
   width: 300px;
   max-width: 100%;
   min-height: 600px;
-}
-
-/* The Agoda date picker opens below the form, so its box must not clip it.
-   Its width is kept inside the column by fitAgodaWidth() in post.js. The
-   stacking keeps the open calendar above the text that follows. */
-.agoda-widget {
-  overflow: visible;
-  position: relative;
-  z-index: 5;
 }
 
 /* ===== All stories (plain list of every post, on the homepage) ===== */
@@ -2884,15 +2844,6 @@ my-sidebar {
 .author-box__text p + p:not(.author-box__name) { margin-top: 6px; }
 .author-box a { color: inherit; text-decoration: underline; }
 .author-box--about { margin: 0; align-items: center; }
-
-/* Affiliate disclosure above the share bar on every post (build-site.mjs). */
-.affiliate-note {
-  margin: 1.5rem 0 0;
-  font-size: 0.85rem;
-  line-height: 1.5;
-  color: #5b6770;
-}
-.affiliate-note a { color: inherit; text-decoration: underline; }
 
 .share-bar {
   display: flex;

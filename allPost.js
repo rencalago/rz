@@ -65,7 +65,6 @@ let newPostTwo = [
     comments: 0,
     link: "./where-to-stay-in-moalboal-panagsama-or-white-beach",
     location: "Moalboal, Cebu",
-    agodaAlways: true,
     author: "Ren Calago",
   },
   {
@@ -90,7 +89,6 @@ let newPostTwo = [
     comments: 0,
     link: "./chinese-new-year-2027-binondo-date-events-tips",
     location: "Binondo, Manila",
-    agodaDestination: "Manila",
     author: "Ren Calago",
   },
   {
@@ -115,7 +113,6 @@ let newPostTwo = [
     comments: 0,
     link: "./siargao-island-hopping-naked-daku-guyam-costs",
     location: "General Luna, Surigao del Norte",
-    agodaDestination: "Siargao",
     author: "Ren Calago",
   },
   {
@@ -140,7 +137,6 @@ let newPostTwo = [
     comments: 0,
     link: "./first-time-in-the-philippines-tips-mistakes-to-avoid",
     location: "Philippines",
-    agodaDestination: "Cebu City",
     author: "Ren Calago",
   },
   {
@@ -165,7 +161,6 @@ let newPostTwo = [
     comments: 0,
     link: "./philippine-christmas-food-noche-buena-guide",
     location: "Philippines",
-    agodaDestination: "Cebu City",
     author: "Ren Calago",
   },
   {
@@ -202,7 +197,6 @@ let newPostTwo = [
     comments: 0,
     link: "./panglao-airport-to-alona-beach-taxi-grab-bus-fares",
     location: "Panglao, Bohol",
-    agodaDestination: "Tagbilaran",
     author: "Ren Calago",
   },
   {
@@ -215,7 +209,6 @@ let newPostTwo = [
     comments: 0,
     link: "./bohol-countryside-tour-price-stops-how-to-book",
     location: "Tagbilaran City, Bohol",
-    agodaDestination: "Tagbilaran",
     author: "Ren Calago",
   },
   {
@@ -228,7 +221,6 @@ let newPostTwo = [
     comments: 0,
     link: "./cebu-jeepney-codes-routes-fares-how-to-ride",
     location: "Cebu City, Cebu",
-    agodaDestination: "Cebu City",
     author: "Ren Calago",
   },
   {
@@ -241,7 +233,6 @@ let newPostTwo = [
     comments: 0,
     link: "./cebu-north-bus-terminal-guide-bantayan-malapascua-daanbantayan",
     location: "Cebu City, Cebu",
-    agodaDestination: "Cebu City",
     author: "Ren Calago",
   },
   {
@@ -254,7 +245,6 @@ let newPostTwo = [
     comments: 0,
     link: "./cebu-south-bus-terminal-guide-oslob-moalboal-badian",
     location: "Cebu City, Cebu",
-    agodaDestination: "Cebu City",
     author: "Ren Calago",
   },
   {
@@ -267,7 +257,6 @@ let newPostTwo = [
     comments: 0,
     link: "./holy-week-2027-long-weekend-short-trips-cebu-dumaguete",
     location: "Cebu City, Cebu",
-    agodaDestination: "Cebu City",
     author: "Ren Calago",
   },
   {
@@ -280,7 +269,6 @@ let newPostTwo = [
     comments: 0,
     link: "./cebu-city-sports-center-guide",
     location: "Cebu City, Cebu",
-    agodaDestination: "Cebu City",
     author: "Ren Calago",
   },
   {
@@ -293,7 +281,6 @@ let newPostTwo = [
     comments: 0,
     link: "./nustar-grand-summit-hotel-opening-2027",
     location: "Cebu City, Cebu",
-    agodaDestination: "Cebu City",
     author: "Ren Calago",
   },
   {
@@ -306,7 +293,6 @@ let newPostTwo = [
     comments: 0,
     link: "./best-waterfalls-philippines-region-by-region",
     location: "Philippines",
-    agodaDestination: "Cebu City",
     author: "Ren Calago",
   },
   {
@@ -319,7 +305,6 @@ let newPostTwo = [
     comments: 0,
     link: "./cebu-to-bohol-ferry-schedules-fares-terminals",
     location: "Tagbilaran City, Bohol",
-    agodaDestination: "Tagbilaran",
     author: "Ren Calago",
   },
   {
@@ -333,7 +318,6 @@ let newPostTwo = [
     link: "./mmff-2026-movie-schedule-ticket-prices-key-dates",
     festival: [{ name: "Metro Manila Film Festival", place: "Cinemas nationwide", month: 12, start: "2026-12-25", end: "2027-01-07", region: "luzon", when: "25 December 2026 to 7 January 2027", about: "Eight Filipino films take over cinemas nationwide, with a Parade of Stars and an awards night." }],
     location: "Mandaluyong and San Juan, Metro Manila",
-    agodaDestination: "Manila",
     author: "Ren Calago",
   },
   {
@@ -346,7 +330,6 @@ let newPostTwo = [
     comments: 0,
     link: "./san-pablo-coconut-festival-2027-new-date-events-guide",
     location: "San Pablo City, Laguna",
-    agodaDestination: "San Pablo, Laguna",
     author: "Ren Calago",
   },
   {
@@ -539,7 +522,6 @@ let newPostTwo = [
     comments: 0,
     link: "./new-international-flights-cebu-holiday-season",
     location: "Lapu-Lapu City, Cebu",
-    agodaDestination: "Lapu-Lapu City",
     author: "Ren Calago",
   },
   {
@@ -552,7 +534,6 @@ let newPostTwo = [
     comments: 0,
     link: "./gensan-sarangani-lake-sebu-loop",
     location: "General Santos City, South Cotabato",
-    agodaDestination: "General Santos",
     author: "Ren Calago",
   },
   {
@@ -565,7 +546,6 @@ let newPostTwo = [
     comments: 0,
     link: "./taoist-temple-cebu-city-how-to-visit",
     location: "Cebu City, Cebu",
-    agodaDestination: "Cebu City",
     author: "Ren Calago",
   },
   {
@@ -578,7 +558,6 @@ let newPostTwo = [
     comments: 0,
     link: "./cambugahay-falls-siquijor-entrance-fee-rope-swing-tips",
     location: "Lazi, Siquijor",
-    agodaDestination: "Siquijor",
     author: "Ren Calago",
   },
   {
@@ -603,7 +582,6 @@ let newPostTwo = [
     comments: 0,
     link: "./traslacion-2027-black-nazarene-schedule-route-road-closures",
     location: "Manila",
-    agodaDestination: "Manila",
     author: "Ren Calago",
   },
   {
@@ -662,7 +640,6 @@ let newPostTwo = [
     comments: 0,
     link: "./apayao-travel-guide",
     location: "Luna, Apayao",
-    agodaDestination: "Tuguegarao",
     author: "Ren Calago",
   },
   {
@@ -675,7 +652,6 @@ let newPostTwo = [
     comments: 0,
     link: "./bicol-natural-park-travel-guide",
     location: "Basud, Camarines Norte",
-    agodaDestination: "Daet",
     author: "Ren Calago",
   },
   {
@@ -688,7 +664,6 @@ let newPostTwo = [
     comments: 0,
     link: "./mercedes-islands-travel-guide",
     location: "Mercedes, Camarines Norte",
-    agodaDestination: "Daet",
     author: "Ren Calago",
   },
   {
@@ -701,7 +676,6 @@ let newPostTwo = [
     comments: 0,
     link: "./calaguas-islands-travel-guide",
     location: "Vinzons, Camarines Norte",
-    agodaDestination: "Daet",
     author: "Ren Calago",
   },
   {
@@ -762,7 +736,6 @@ let newPostTwo = [
     comments: 0,
     link: "./laguindingan-diving-lembeh-sea-dragon",
     location: "Laguindingan, Misamis Oriental",
-    agodaDestination: "Cagayan de Oro",
     author: "Ren Calago",
   },
   {
@@ -775,7 +748,6 @@ let newPostTwo = [
     comments: 0,
     link: "./bani-pangasinan-travel-guide",
     location: "Bani, Pangasinan",
-    agodaDestination: "Bolinao",
     author: "Ren Calago",
   },
   {
@@ -788,7 +760,6 @@ let newPostTwo = [
     comments: 0,
     link: "./zamboanga-city-travel-guide",
     location: "Zamboanga City, Zamboanga del Sur",
-    agodaDestination: "Zamboanga",
     author: "Ren Calago",
   },
   {
@@ -801,7 +772,6 @@ let newPostTwo = [
     comments: 0,
     link: "./bislig-city-travel-guide",
     location: "Bislig City, Surigao del Sur",
-    agodaDestination: "Bislig",
     author: "Ren Calago",
   },
   {
@@ -814,7 +784,6 @@ let newPostTwo = [
     comments: 0,
     link: "./papaya-cove-nasugbu-travel-guide",
     location: "Nasugbu, Batangas",
-    agodaDestination: "Nasugbu",
     author: "Ren Calago",
   },
   {
@@ -827,7 +796,6 @@ let newPostTwo = [
     comments: 0,
     link: "./sarangani-travel-guide",
     location: "Glan, Sarangani",
-    agodaDestination: "General Santos",
     author: "Ren Calago",
   },
   {
@@ -840,7 +808,6 @@ let newPostTwo = [
     comments: 0,
     link: "./quezon-province-travel-guide",
     location: "Lucena City, Quezon Province",
-    agodaDestination: "Lucena",
     author: "Ren Calago",
   },
   {
@@ -868,7 +835,6 @@ let newPostTwo = [
     dateModified: "23 December 2026",
     link: "./pasko-sa-tanjay-festival-2026",
     location: "Tanjay City, Negros Oriental",
-    agodaDestination: "Dumaguete",
     author: "Ren Calago",
   },
   {
@@ -881,7 +847,6 @@ let newPostTwo = [
     comments: 0,
     link: "./divilacan-isabela-travel-guide",
     location: "Divilacan, Isabela",
-    agodaDestination: "Ilagan",
     author: "Ren Calago",
   },
   {
@@ -894,7 +859,6 @@ let newPostTwo = [
     comments: 0,
     link: "./danjugan-island-packages-compared",
     location: "Cauayan, Negros Occidental",
-    agodaDestination: "Sipalay",
     author: "Ren Calago",
   },
   {
@@ -919,7 +883,6 @@ let newPostTwo = [
     comments: 0,
     link: "./capisaan-cave-kasibu-nueva-vizcaya-guide",
     location: "Kasibu, Nueva Vizcaya",
-    agodaDestination: "Bayombong",
     author: "Ren Calago",
   },
   {
@@ -932,7 +895,6 @@ let newPostTwo = [
     comments: 0,
     link: "./calayan-island-travel-guide",
     location: "Calayan Island, Cagayan",
-    agodaDestination: "Claveria",
     author: "Ren Calago",
   },
   {
@@ -945,7 +907,6 @@ let newPostTwo = [
     comments: 0,
     link: "./guimaras-island-hopping-beaches-boat-trips-costs",
     location: "Nueva Valencia, Guimaras",
-    agodaDestination: "Guimaras",
     author: "Ren Calago",
   },
   {
@@ -996,7 +957,6 @@ let newPostTwo = [
     comments: 0,
     link: "./sinadya-festival-2026-roxas-city-guide",
     location: "Roxas City, Capiz",
-    agodaDestination: "Roxas City",
     author: "Ren Calago",
   },
   {
@@ -1033,7 +993,6 @@ let newPostTwo = [
     comments: 0,
     link: "./cresta-de-gallo-travel-guide",
     location: "San Fernando, Romblon",
-    agodaDestination: "Romblon",
     author: "Ren Calago",
   },
   {
@@ -1046,7 +1005,6 @@ let newPostTwo = [
     comments: 0,
     link: "./catanduanes-travel-guide",
     location: "Virac, Catanduanes",
-    agodaDestination: "Virac",
     author: "Ren Calago",
   },
   {
@@ -1071,7 +1029,6 @@ let newPostTwo = [
     comments: 0,
     link: "./calicoan-island-surfing-abcd-beach-guide",
     location: "Guiuan, Eastern Samar",
-    agodaDestination: "Guiuan",
     author: "Ren Calago",
   },
   {
@@ -1084,7 +1041,6 @@ let newPostTwo = [
     comments: 0,
     link: "./cape-san-agustin-governor-generoso-lighthouses-beaches",
     location: "Governor Generoso, Davao Oriental",
-    agodaDestination: "Mati",
     author: "Ren Calago",
   },
   {
@@ -1097,7 +1053,6 @@ let newPostTwo = [
     comments: 0,
     link: "./pujada-bay-island-hopping-guide",
     location: "Mati City, Davao Oriental",
-    agodaDestination: "Mati",
     author: "Ren Calago",
   },
   {
@@ -1110,7 +1065,6 @@ let newPostTwo = [
     comments: 0,
     link: "./marabut-rock-formations-samar",
     location: "Marabut, Samar",
-    agodaDestination: "Tacloban",
     author: "Ren Calago",
   },
   {
@@ -1123,7 +1077,6 @@ let newPostTwo = [
     comments: 0,
     link: "./kadayawan-2027-visitor-guide",
     location: "Davao City, Davao del Sur",
-    agodaDestination: "Davao",
     author: "Ren Calago",
   },
   {
@@ -1136,7 +1089,6 @@ let newPostTwo = [
     comments: 0,
     link: "./matnog-subic-beach-bulusan-lake-sorsogon",
     location: "Matnog, Sorsogon",
-    agodaDestination: "Sorsogon",
     author: "Ren Calago",
   },
   {
@@ -1149,7 +1101,6 @@ let newPostTwo = [
     comments: 0,
     link: "./cagayan-de-oro-city-and-food-guide",
     location: "Cagayan de Oro City, Misamis Oriental",
-    agodaDestination: "Cagayan de Oro",
     author: "Ren Calago",
   },
   {
@@ -1162,7 +1113,6 @@ let newPostTwo = [
     comments: 0,
     link: "./sinulog-de-kabankalan-2027",
     location: "Kabankalan City, Negros Occidental",
-    agodaDestination: "Kabankalan",
     author: "Ren Calago",
   },
   {
@@ -1187,7 +1137,6 @@ let newPostTwo = [
     comments: 0,
     link: "./driving-to-baguio-routes-number-coding-parking",
     location: "Baguio City, Benguet",
-    agodaDestination: "Baguio",
     author: "Ren Calago",
   },
   {
@@ -1212,7 +1161,6 @@ let newPostTwo = [
     comments: 0,
     link: "./best-cafes-in-bacolod",
     location: "Bacolod City, Negros Occidental",
-    agodaDestination: "Bacolod",
     author: "Ren Calago",
   },
   {
@@ -1237,7 +1185,6 @@ let newPostTwo = [
     comments: 0,
     link: "./where-to-stay-in-siquijor",
     location: "Siquijor, Siquijor",
-    agodaDestination: "Siquijor",
     author: "Ren Calago",
   },
   {
@@ -1298,7 +1245,6 @@ let newPostTwo = [
     comments: 0,
     link: "./mount-manunggal-magsaysay-crash-site-hike-guide",
     location: "Balamban, Cebu",
-    agodaDestination: "Cebu City",
     author: "Ren Calago",
   },
   {
@@ -1443,7 +1389,6 @@ let newPostTwo = [
     comments: 0,
     link: "./general-santos-tuna-fish-port-guide",
     location: "General Santos City, South Cotabato",
-    agodaDestination: "General Santos",
     author: "Ren Calago",
   },
   {
@@ -1505,7 +1450,6 @@ let newPostTwo = [
     comments: 0,
     link: "./where-to-stay-in-bacolod-best-areas-hotels",
     location: "Bacolod City, Negros Occidental",
-    agodaDestination: "Bacolod",
     author: "Ren Calago",
   },
   {
@@ -1518,7 +1462,6 @@ let newPostTwo = [
     comments: 0,
     link: "./islas-de-bucas-cagdianao-guide",
     location: "Cagdianao, Dinagat Islands",
-    agodaDestination: "Surigao",
     author: "Ren Calago",
   },
   {
@@ -1531,8 +1474,6 @@ let newPostTwo = [
     comments: 0,
     link: "./where-to-stay-in-baguio-city-by-area",
     location: "Baguio City, Benguet",
-    agodaDestination: "Baguio",
-    agodaAlways: true,
     author: "Ren Calago",
   },
   {
@@ -1546,7 +1487,6 @@ let newPostTwo = [
     comments: 0,
     link: "./where-to-stay-in-dumaguete-by-area",
     location: "Dumaguete City, Negros Oriental",
-    agodaDestination: "Dumaguete",
     author: "Ren Calago",
   },
   {
@@ -1571,7 +1511,6 @@ let newPostTwo = [
     comments: 0,
     link: "./siargao-on-a-budget",
     location: "General Luna, Surigao del Norte",
-    agodaDestination: "Siargao",
     author: "Ren Calago",
   },
   {
@@ -1596,7 +1535,6 @@ let newPostTwo = [
     comments: 0,
     link: "./eden-nature-park-davao-guide",
     location: "Davao City, Davao del Sur",
-    agodaDestination: "Davao City",
     author: "Ren Calago",
   },
   {
@@ -1706,7 +1644,6 @@ let newPostTwo = [
     comments: 0,
     link: "./things-to-do-in-bacolod-city-first-timers-guide",
     location: "Bacolod City, Negros Occidental",
-    agodaDestination: "Bacolod",
     author: "Ren Calago",
   },
   {
@@ -1719,7 +1656,6 @@ let newPostTwo = [
     comments: 0,
     link: "./davao-city-travel-guide-first-time-visitors",
     location: "Davao City, Davao del Sur",
-    agodaDestination: "Davao City",
     author: "Ren Calago",
   },
   {
@@ -1732,7 +1668,6 @@ let newPostTwo = [
     comments: 0,
     link: "./tinalisayan-island-sandbar-masbate-guide",
     location: "San Pascual, Masbate",
-    agodaDestination: "Naga",
     quiz: {name: "Tinalisayan Island, Burias, Masbate", vibes: ["beach","nature"], cost: 2, reach: 3, minDays: 3, family: true, boats: 1, goodMonths: [3,4,5,11,12], why: "a white low-tide sandbar with calm, clear shallows off San Pascual, part of the Burias island-hopping day"},
     author: "Ren Calago",
   },
@@ -1782,7 +1717,6 @@ let newPostTwo = [
     comments: 0,
     link: "./how-to-get-to-dinagat-islands",
     location: "San Jose, Dinagat Islands",
-    agodaDestination: "Surigao",
     author: "Ren Calago",
   },
   {
@@ -1819,7 +1753,6 @@ let newPostTwo = [
     comments: 0,
     link: "./davao-city-itinerary-3-days",
     location: "Davao City, Davao del Sur",
-    agodaDestination: "Davao City",
     author: "Ren Calago",
   },
   {
@@ -1856,7 +1789,6 @@ let newPostTwo = [
     comments: 0,
     link: "./dinagat-islands-travel-guide",
     location: "San Jose, Dinagat Islands",
-    agodaDestination: "Surigao",
     quiz: {name: "Dinagat Islands", vibes: ["nature","beach","slow","adventure"], cost: 1, reach: 3, minDays: 3, family: false, boats: 2, goodMonths: [3,4,5], why: "a quiet island province off Surigao with a karst-walled blue lagoon, a two-layer mountain lake and beaches with few visitors"},
     author: "Ren Calago",
   },
@@ -1882,7 +1814,6 @@ let newPostTwo = [
     comments: 0,
     link: "./animasola-island-masbate-rock-formations-guide",
     location: "San Pascual, Masbate",
-    agodaDestination: "Naga",
     quiz: {name: "Animasola Island, Burias, Masbate", vibes: ["nature","beach","adventure"], cost: 2, reach: 3, minDays: 3, family: false, boats: 1, goodMonths: [3,4,5,11,12], why: "banded rock walls and low-tide pools on a bare island off Burias, reached through Naga and a boat from Pasacao"},
     author: "Ren Calago",
   },
@@ -1920,7 +1851,6 @@ let newPostTwo = [
     comments: 0,
     link: "./bukidnon-tourist-spots-mountains-parks-views",
     location: "Malaybalay City, Bukidnon",
-    agodaDestination: "Malaybalay",
     author: "Ren Calago",
   },
   {
@@ -1947,7 +1877,6 @@ let newPostTwo = [
     dateModified: "23 December 2026",
     link: "./initao-misamis-oriental-diving-destination",
     location: "Initao, Misamis Oriental",
-    agodaDestination: "Cagayan de Oro",
     author: "Ren Calago",
   },
   {
@@ -2069,7 +1998,6 @@ let newPostTwo = [
     dateModified: "23 December 2026",
     link: "./campuestohan-highland-resort-fees-shuttle-rooster",
     location: "Talisay City, Negros Occidental",
-    agodaDestination: "Bacolod",
     author: "Ren Calago",
   },
   {
@@ -2082,7 +2010,6 @@ let newPostTwo = [
     comments: 0,
     link: "./lakawon-island-day-trip-or-overnight",
     location: "Cadiz City, Negros Occidental",
-    agodaDestination: "Bacolod",
     author: "Ren Calago",
   },
   {
@@ -2108,7 +2035,6 @@ let newPostTwo = [
     dateModified: "23 December 2026",
     link: "./is-it-safe-to-visit-mayon-volcano-alert-level",
     location: "Legazpi City, Albay",
-    agodaDestination: "Legazpi",
     author: "Ren Calago",
   },
   {
@@ -2122,7 +2048,6 @@ let newPostTwo = [
     dateModified: "23 December 2026",
     link: "./don-salvador-benedicto-stopover-road-to-bacolod",
     location: "Don Salvador Benedicto, Negros Occidental",
-    agodaDestination: "Bacolod",
     author: "Ren Calago",
   },
   {
@@ -2136,7 +2061,6 @@ let newPostTwo = [
     dateModified: "23 December 2026",
     link: "./mambukal-resort-bacolod-day-trip",
     location: "Murcia, Negros Occidental",
-    agodaDestination: "Bacolod",
     author: "Ren Calago",
   },
   {
@@ -2377,7 +2301,6 @@ let newPostTwo = [
     comments: 0,
     link: "./agusan-marsh-floating-village-lake-panlabuhan",
     location: "Bunawan, Agusan del Sur",
-    agodaDestination: "Butuan",
     author: "Ren Calago",
   },
   {
@@ -2390,7 +2313,6 @@ let newPostTwo = [
     comments: 0,
     link: "./bukidnon-road-trip-malaybalay-valencia",
     location: "Malaybalay City, Bukidnon",
-    agodaDestination: "Malaybalay",
     author: "Ren Calago",
   },
   {
@@ -2478,7 +2400,6 @@ let newPostTwo = [
     comments: 0,
     link: "./malajog-beach-calbayog-samar",
     location: "Calbayog City, Samar",
-    agodaDestination: "Calbayog",
     author: "Ren Calago",
   },
   {
@@ -2491,7 +2412,6 @@ let newPostTwo = [
     comments: 0,
     link: "./daanbantayan-cebu-travel-guide",
     location: "Daanbantayan, Cebu",
-    agodaDestination: "Malapascua",
     author: "Ren Calago",
   },
   {
@@ -2504,7 +2424,6 @@ let newPostTwo = [
     comments: 0,
     link: "./bicol-food-trip-albay-legazpi",
     location: "Legazpi City, Albay",
-    agodaDestination: "Legazpi",
     author: "Ren Calago",
   },
   {
@@ -2603,7 +2522,6 @@ let newPostTwo = [
     comments: 0,
     link: "./biri-island-rock-formations-northern-samar-guide",
     location: "Biri, Northern Samar",
-    agodaDestination: "Catarman",
     author: "Ren Calago",
   },
   {
@@ -2749,7 +2667,6 @@ let newPostTwo = [
     comments: 0,
     link: "./subic-bay-things-to-do-places-to-visit-guide",
     location: "Subic Bay Freeport, Zambales",
-    agodaDestination: "Subic",
     author: "Ren Calago",
   },
   {
@@ -2776,7 +2693,6 @@ let newPostTwo = [
     dateModified: "23 December 2026",
     link: "./giant-lantern-festival-pampanga-guide",
     location: "San Fernando, Pampanga",
-    agodaDestination: "Pampanga",
     author: "Ren Calago",
   },
   {
@@ -2789,7 +2705,6 @@ let newPostTwo = [
     comments: 0,
     link: "./moriones-festival-marinduque-guide",
     location: "Boac, Marinduque",
-    agodaDestination: "Marinduque",
     author: "Ren Calago",
   },
   {
@@ -2814,7 +2729,6 @@ let newPostTwo = [
     comments: 0,
     link: "./philippine-eagle-center-davao-guide",
     location: "Davao, Mindanao",
-    agodaDestination: "Davao City",
     author: "Ren Calago",
   },
   {
@@ -2827,7 +2741,6 @@ let newPostTwo = [
     comments: 0,
     link: "./lake-sebu-tboli-falls-zipline-guide",
     location: "South Cotabato, Mindanao",
-    agodaDestination: "Lake Sebu",
     author: "Ren Calago",
   },
   {
@@ -2864,7 +2777,6 @@ let newPostTwo = [
     comments: 0,
     link: "./tinuy-an-falls-bislig-guide",
     location: "Surigao del Sur",
-    agodaDestination: "Bislig",
     author: "Ren Calago",
   },
   {
@@ -2877,7 +2789,6 @@ let newPostTwo = [
     comments: 0,
     link: "./britania-islands-hinatuan-enchanted-river",
     location: "Surigao del Sur",
-    agodaDestination: "Hinatuan",
     author: "Ren Calago",
   },
   {
@@ -2890,7 +2801,6 @@ let newPostTwo = [
     comments: 0,
     link: "./bucas-grande-sohoton-cove-surigao",
     location: "Bucas Grande, Surigao del Norte",
-    agodaDestination: "Siargao",
     author: "Ren Calago",
   },
   {
@@ -2965,7 +2875,6 @@ let newPostTwo = [
     link: "./samar-caves-sohoton-calbiga",
     quiz: {name: "Samar caves, Sohoton and Calbiga", vibes: ["nature","adventure"], cost: 2, reach: 3, minDays: 3, family: false, boats: 0, goodMonths: [3,4,5,6], why: "an easy river-and-cave half day at Sohoton and a mud-and-rope caving day at Langun-Gobingob, reached by flight to Tacloban"},
     location: "Basey and Calbiga, Samar",
-    agodaDestination: "Tacloban",
     author: "Ren Calago",
   },
   {
@@ -2979,7 +2888,6 @@ let newPostTwo = [
     link: "./kalanggaman-island-sandbar-leyte",
     quiz: {name: "Kalanggaman Island, Leyte", vibes: ["beach","nature","slow","adventure"], cost: 2, reach: 3, minDays: 3, family: false, boats: 1, goodMonths: [11,12,1,2,3,4,5], why: "a 750-metre white sandbar with camping and no resorts, reached by fast craft or ship from Cebu and a boat from Palompon"},
     location: "Palompon, Leyte",
-    agodaDestination: "Ormoc",
     author: "Ren Calago",
   },
   {
@@ -2993,7 +2901,6 @@ let newPostTwo = [
     link: "./the-ruins-silay-heritage-houses-negros",
     quiz: {name: "Silay and The Ruins, Negros Occidental", vibes: ["culture","slow","food"], cost: 2, reach: 2, minDays: 2, family: true, boats: 0, goodMonths: [11,12,1,2,3,4,5], why: "sugar-era ancestral houses in Silay and a burned mansion at sunset in Talisay, reached by a one-hour flight from Cebu"},
     location: "Negros Occidental",
-    agodaDestination: "Bacolod",
     author: "Ren Calago",
   },
   {
@@ -3159,7 +3066,6 @@ let newPostTwo = [
     comments: 0,
     link: "./mayon-volcano-cagsawa-ruins-albay",
     location: "Albay, Bicol",
-    agodaDestination: "Legazpi",
     author: "Ren Calago",
   },
   {
@@ -3232,7 +3138,6 @@ let newPostTwo = [
     comments: 0,
     link: "./pampanga-food-trip-sisig-kapampangan",
     location: "Pampanga",
-    agodaDestination: "Angeles / Clark",
     author: "Ren Calago",
   },
 
@@ -3271,7 +3176,6 @@ let newPostTwo = [
     comments: 0,
     link: "./mount-pinatubo-crater-lake-trek",
     location: "Zambales",
-    agodaDestination: "Angeles / Clark",
     author: "Ren Calago",
   },
   {
@@ -3321,7 +3225,6 @@ let newPostTwo = [
     comments: 0,
     link: "./baler-aurora-surfing-ditumabo-falls",
     location: "Aurora",
-    agodaDestination: "Baler",
     author: "Ren Calago",
   },
   {
@@ -3347,7 +3250,6 @@ let newPostTwo = [
     comments: 0,
     link: "./mount-pulag-sea-of-clouds-permits-trails",
     location: "Benguet",
-    agodaDestination: "Baguio",
     author: "Ren Calago",
   },
   {
@@ -3360,7 +3262,6 @@ let newPostTwo = [
     comments: 0,
     link: "./banaue-batad-rice-terraces-how-to-visit",
     location: "Ifugao",
-    agodaDestination: "Banaue",
     author: "Ren Calago",
   },
   {
@@ -3374,7 +3275,6 @@ let newPostTwo = [
     link: "./sagada-caves-hanging-coffins-etiquette",
     quiz: {name: "Sagada", vibes: ["cool","adventure","culture"], cost: 1, reach: 3, minDays: 3, family: false, boats: 0, why: "caves, hanging coffins and misty mornings in the Mountain Province"},
     location: "Mountain Province",
-    agodaDestination: "Sagada",
     author: "Ren Calago",
   },
   {
@@ -3425,7 +3325,6 @@ let newPostTwo = [
     comments: 0,
     link: "./eat-like-a-local-masskara-bacolod-food-trail",
     location: "Bacolod City, Negros Occidental",
-    agodaDestination: "Bacolod",
     author: "Ren Calago",
   },
   {
@@ -3515,7 +3414,6 @@ let newPostTwo = [
     link: "./davao-samal-island-mount-apo-food",
     quiz: {name: "Davao and Samal", vibes: ["food","beach","nature"], cost: 2, reach: 2, minDays: 3, family: true, boats: 1, why: "durian, Samal Island beaches and the country's highest peak on the horizon"},
     location: "Davao, Mindanao",
-    agodaDestination: "Davao City",
     author: "Ren Calago",
   },
   {
@@ -3684,7 +3582,6 @@ let newPostTwo = [
     link: "./higantes-festival-angono-rizal-2026-visitor-guide",
     festival: [{ name: "Higantes Festival", place: "Angono, Rizal", month: 11, start: "2026-10-31", end: "2026-11-30", region: "luzon", when: "All of November 2026. Grand Parade on 15 November, fluvial parade on 23 November", about: "Giant papier-mache figures parade through the art town of Angono." }],
     location: "Angono, Rizal",
-    agodaDestination: "Antipolo",
     author: "Ren Calago",
   },
   {
@@ -3761,7 +3658,6 @@ let newPostTwo = [
     link: "./masskara-festival-2026-bacolod-final-weekend",
     festival: [{ name: "MassKara", place: "Bacolod City", month: 10, start: "2026-10-01", end: "2026-10-18", region: "negros", when: "1 to 18 October in 2026, peaking in the third week of October", about: "Smiling masks, Electric MassKara at night and street dance competitions." }],
     location: "Bacolod City, Negros Occidental",
-    agodaDestination: "Bacolod",
     author: "Ren Calago",
   },
   {
@@ -4378,7 +4274,6 @@ let newPostTwo = [
     comments: "3",
     link: "./white-sand-beach-of-sipalay",
     location: "Sipalay City, Negros Occidental",
-    agodaDestination: "Sipalay",
     author: "Ren Calago",
   },
   {
