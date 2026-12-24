@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/tagaytay-restaurants-taal-volcano-view.jpg",
+    postNumber: 360,
+    title: "Tagaytay Restaurants with a Taal View: Where to Eat",
+    desc: "Tagaytay restaurants with a Taal view, in order along the ridge: bulalo houses, kubo dining, cafés and a hotel splurge, with prices, hours and seat tips.",
+    datePublished: "24 December 2026",
+    comments: 0,
+    link: "./tagaytay-restaurants-with-taal-view",
+    location: "Tagaytay, Cavite",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/cloud-9-antipolo-manila-skyline-sunset.jpg",
     postNumber: 359,
     title: "Cloud 9 Antipolo: Manila City View, Fees and Best Time",
