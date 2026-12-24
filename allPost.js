@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/siquijor-island-beach-best.jpg",
+    postNumber: 361,
+    title: "Cebu, Bohol, Siquijor and Dumaguete Itinerary: 7 to 10 Days",
+    desc: "Plan a 7 to 10 day Cebu, Bohol, Siquijor and Dumaguete itinerary: ferry times and fares, a day-by-day route, budget per person and the easiest way home.",
+    datePublished: "25 December 2026",
+    comments: 0,
+    link: "./cebu-bohol-siquijor-dumaguete-itinerary-7-to-10-days",
+    location: "Cebu, Bohol, Siquijor and Dumaguete",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/tagaytay-restaurants-taal-volcano-view.jpg",
     postNumber: 360,
     title: "Tagaytay Restaurants with a Taal View: Where to Eat",
