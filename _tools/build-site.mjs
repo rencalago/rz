@@ -986,9 +986,11 @@ function structuredData(html, slug, site, destinationPages) {
     //   organizer: ["Name", { name, url }]   who runs the event
     //   performer: ["Name", { name, url }]   named acts or groups
     //   free: true                           free public event (adds a zero-price offer)
-    //   offers: { price, currency, url, validFrom }   paid tickets
+    //   offers: { price, currency, url, validFrom }   paid tickets; validFrom is the date
+    //     tickets went on sale (YYYY-MM-DD), which Search Console asks for
     if (post.event) {
       const ev = post.event;
+      if (ev.offers && !ev.offers.validFrom) warnings.push(`${slug}.html: event offers has no validFrom (the date tickets went on sale)`);
       graph.push({
         "@type": "Event",
         name: ev.name,
