@@ -1,5 +1,25 @@
 let newPostTwo = [
   {
+    category: "News",
+    imagesrc: "./Images/featured-images/new-years-eve-baguio-city-lights-twilight.jpg",
+    postNumber: 358,
+    title: "New Year's Eve in Baguio 2026: Countdown, Fireworks and Road Tips",
+    desc: "New Year's Eve in Baguio 2026: where the city countdown and fireworks are, number coding on December 31, which mountain road to take and the firecracker ban.",
+    datePublished: "24 December 2026",
+    comments: 0,
+    link: "./new-years-eve-baguio-2026-countdown-fireworks",
+    location: "Baguio City, Benguet",
+    event: {
+      name: "Baguio New Year's Eve Countdown",
+      startDate: "2026-12-31",
+      endDate: "2027-01-01",
+      place: "Melvin Jones Grandstand, Burnham Park",
+      address: "Baguio City, Benguet",
+      organizer: "City Government of Baguio",
+    },
+    author: "Ren Calago",
+  },
+  {
     category: "Travel",
     imagesrc: "./Images/featured-images/north-luzon-road-trip-la-trinidad-valley-benguet.jpg",
     postNumber: 357,

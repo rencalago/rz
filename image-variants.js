@@ -200,6 +200,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/mount-talinis-trail-crater-lake-view.jpg": [633, 400],
   "featured-images/mount-tapyas-coron-sunset-view.jpg": [1200, 400, 720],
   "featured-images/moving-to-dumaguete-long-stay-waterfall.jpg": [1024, 400],
+  "featured-images/new-years-eve-baguio-city-lights-twilight.jpg": [1536, 400, 720],
   "featured-images/new-years-eve-cebu-city-fireworks-skyline.jpg": [800, 400],
   "featured-images/north-luzon-road-trip-la-trinidad-valley-benguet.jpg": [600, 400],
   "featured-images/nustar-cebu-grand-summit-towers-srp.jpg": [1000, 400, 720],
