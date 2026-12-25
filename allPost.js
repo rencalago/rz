@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/clark-pampanga-mount-pinatubo-crater-lake.jpg",
+    postNumber: 363,
+    title: "Mount Pinatubo Trek: What to Know Before You Go",
+    desc: "Planning a Mount Pinatubo trek after its 2027 ASEAN tourism award? Check the season, foreigner clearance, age and health rules, prices and trail closures first.",
+    datePublished: "25 December 2026",
+    comments: 0,
+    link: "./mount-pinatubo-trek-what-to-know-before-you-go",
+    location: "Botolan, Zambales",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/cordova-most-visited-town-in-2026.jpg",
     postNumber: 362,
     title: "Mactan Island Hopping: Nalusuan, Hilutungan and Pandanon",
