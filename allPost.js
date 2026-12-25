@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/boracay-white-beach-sunset-palm-trees.jpg",
+    postNumber: 366,
+    title: "Best Sunset Spots in the Philippines: 10 Places and Times",
+    desc: "The best sunset spots in the Philippines, with sunset times by season for each: Boracay, El Nido, Coron, Paoay, Manila Bay, Siquijor, Moalboal and more.",
+    datePublished: "25 December 2026",
+    comments: 0,
+    link: "./best-sunset-spots-in-the-philippines",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/camotes-beach-cebu-province.jpg",
     postNumber: 365,
     title: "Cheapest Islands to Visit in the Philippines: 6 Budget Picks",

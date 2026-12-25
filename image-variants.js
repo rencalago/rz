@@ -65,6 +65,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/bohol-trip.jpeg": [900, 400],
   "featured-images/boracay-beach-island-philippines.jpg": [1344, 400],
   "featured-images/boracay-vs-palawan-vs-siargao-el-nido-karst.jpg": [1523, 400, 720],
+  "featured-images/boracay-white-beach-sunset-palm-trees.jpg": [1000, 400, 720],
   "featured-images/buglasan-dumaguete.jpg": [800, 400],
   "featured-images/buglasan-sa-dumaguete.jpg": [700, 400],
   "featured-images/buglasan-trade-fair-2026-woven-textiles.jpg": [800, 400],
