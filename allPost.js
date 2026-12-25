@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/camotes-beach-cebu-province.jpg",
+    postNumber: 365,
+    title: "Cheapest Islands to Visit in the Philippines: 6 Budget Picks",
+    desc: "The cheapest islands to visit in the Philippines, priced the same way: ferry fares, rooms, food and fees for Guimaras, Siquijor, Camotes, Bantayan and more.",
+    datePublished: "25 December 2026",
+    comments: 0,
+    link: "./cheapest-islands-to-visit-in-the-philippines",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/cresta-de-gallo-sandbar-sibuyan-romblon.jpg",
     postNumber: 364,
     title: "Least Crowded Islands in the Philippines: 9 Quiet Picks",
