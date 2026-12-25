@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/ilocos-norte-road-trip.jpg",
+    postNumber: 367,
+    title: "Best Road Trips in the Philippines for 2027: Routes, Costs",
+    desc: "The best road trips in the Philippines for 2027, compared: seven scenic routes with distances, days needed, stops, fuel and car rental costs, and road notes.",
+    datePublished: "26 December 2026",
+    comments: 0,
+    link: "./best-road-trips-in-the-philippines-2027",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/boracay-white-beach-sunset-palm-trees.jpg",
     postNumber: 366,
     title: "Best Sunset Spots in the Philippines: 10 Places and Times",
