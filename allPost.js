@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/cresta-de-gallo-sandbar-sibuyan-romblon.jpg",
+    postNumber: 364,
+    title: "Least Crowded Islands in the Philippines: 9 Quiet Picks",
+    desc: "The least crowded islands in the Philippines, from Batanes to Calayan and Cresta de Gallo: real visitor numbers, how to get there, best months and the catch.",
+    datePublished: "25 December 2026",
+    comments: 0,
+    link: "./least-crowded-islands-in-the-philippines",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/clark-pampanga-mount-pinatubo-crater-lake.jpg",
     postNumber: 363,
     title: "Mount Pinatubo Trek: What to Know Before You Go",
