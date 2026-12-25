@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/cordova-most-visited-town-in-2026.jpg",
+    postNumber: 362,
+    title: "Mactan Island Hopping: Nalusuan, Hilutungan and Pandanon",
+    desc: "Mactan island hopping guide to Nalusuan, Hilutungan and Pandanon: entrance fees, boat times, the best order by tide, sample day plans and which to skip.",
+    datePublished: "25 December 2026",
+    comments: 0,
+    link: "./mactan-island-hopping-nalusuan-hilutungan-pandanon",
+    location: "Lapu-Lapu City, Cebu",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/siquijor-island-beach-best.jpg",
     postNumber: 361,
     title: "Cebu, Bohol, Siquijor and Dumaguete Itinerary: 7 to 10 Days",
