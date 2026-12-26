@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/roxas-city-capiz-seafood-scallops-feast.jpg",
+    postNumber: 370,
+    title: "Best Weekend Food Trips in the Philippines: 15 Places to Go",
+    desc: "The best weekend food trips in the Philippines: 15 cities and towns, what to order in each, the best time to eat, and how to fit it all into two days.",
+    datePublished: "27 December 2026",
+    comments: 0,
+    link: "./best-weekend-food-trips-in-the-philippines",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/farm-tourism-philippines-coffee-cherries-harvest.jpg",
     postNumber: 369,
     title: "Farm Tourism in the Philippines: 15 Farms to Visit",
