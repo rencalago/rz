@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/farm-tourism-philippines-coffee-cherries-harvest.jpg",
+    postNumber: 369,
+    title: "Farm Tourism in the Philippines: 15 Farms to Visit",
+    desc: "Farm tourism in the Philippines, sorted by region: 15 farms for strawberries, coffee, cacao and overnight stays, and which ones need booking ahead.",
+    datePublished: "26 December 2026",
+    comments: 0,
+    link: "./farm-tourism-in-the-philippines",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/ilocos-norte-road-trip.jpg",
     postNumber: 367,
     title: "Best Road Trips in the Philippines for 2027: Routes, Costs",
