@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/baguio-pasalubong-balloon-vendor-burnham-park.jpg",
+    postNumber: 368,
+    title: "Baguio Pasalubong: What to Buy and Where",
+    desc: "Baguio pasalubong guide: where to buy ube jam, strawberries, walis tambo, weaving and silver, what each costs, and the best order to shop before you go home.",
+    datePublished: "26 December 2026",
+    comments: 0,
+    link: "./baguio-pasalubong-what-to-buy-and-where",
+    location: "Baguio City, Benguet",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/ilocos-norte-road-trip.jpg",
     postNumber: 367,
     title: "Best Road Trips in the Philippines for 2027: Routes, Costs",
