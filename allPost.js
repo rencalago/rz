@@ -1,7 +1,7 @@
 let newPostTwo = [
   {
     category: "Travel",
-    imagesrc: "./Images/featured-images/best-cafes-in-tagaytay-starbucks-reserve-hiraya-taal-lake.jpg",
+    imagesrc: "./Images/featured-images/best-cafes-in-tagaytay-balcony-taal-lake-view.jpg",
     postNumber: 375,
     title: "15 Best Cafés in Tagaytay with Views of Taal Lake",
     desc: "Find 15 Tagaytay cafés with Taal Lake views, from big terraces to late-night rooftops, with coffee and pastry prices, opening hours and the best photo spots.",
