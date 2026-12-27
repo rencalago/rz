@@ -267,6 +267,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/taal-volcano-view-from-tagaytay.jpg": [900, 400, 720],
   "featured-images/tagaytay-food-trip-filipino-dishes-table.jpg": [900, 400],
   "featured-images/tagaytay-restaurants-taal-volcano-view.jpg": [1000, 400, 720],
+  "featured-images/tagaytay-ridge-road-taal-lake.jpg": [1000, 400, 720],
   "featured-images/tambobo-bay-siaton-sailboats-anchorage.jpg": [1000, 400, 720],
   "featured-images/tanay-rizal-tinipak-river-daraitan.jpg": [900, 400],
   "featured-images/taoist-temple-cebu-city-beverly-hills.jpg": [800, 400],
