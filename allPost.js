@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/vigan-calle-crisologo.jpg",
+    postNumber: 373,
+    title: "Philippines Without Renting a Car: 12 Easy Destinations",
+    desc: "Destinations in the Philippines where you can travel without renting a car: 12 walkable islands, cities and towns, where to stay, and what local rides cost.",
+    datePublished: "27 December 2026",
+    comments: 0,
+    link: "./destinations-to-travel-without-renting-a-car",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/coron-pier-bangka-boat-palawan.jpg",
     postNumber: 372,
     title: "Cost to Travel Around the Philippines in 2027: Real Budgets",
