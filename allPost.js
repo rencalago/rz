@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/kaamulan-festival-bukidnon-street-dancers.jpg",
+    postNumber: 371,
+    title: "Kaamulan Festival 2027: Schedule and Bukidnon Travel Guide",
+    desc: "Plan for Kaamulan Festival 2027 in Malaybalay: listed dates, when the street dancing usually falls, Bukidnon attractions, food and a four-day itinerary.",
+    datePublished: "27 December 2026",
+    comments: 0,
+    link: "./kaamulan-festival-bukidnon-travel-guide",
+    location: "Malaybalay City, Bukidnon",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/roxas-city-capiz-seafood-scallops-feast.jpg",
     postNumber: 370,
     title: "Best Weekend Food Trips in the Philippines: 15 Places to Go",
