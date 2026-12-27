@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/tagaytay-ridge-road-taal-lake.jpg",
+    postNumber: 376,
+    title: "Tagaytay on a Budget: 2027 Travel Costs and Itinerary",
+    desc: "See what Tagaytay costs in 2027, from an ₱800 day trip to a ₱3,500 overnight stay, with bus fares, entrance fees, cheap food, rooms and two easy itineraries.",
+    datePublished: "28 December 2026",
+    comments: 0,
+    link: "./tagaytay-on-a-budget-costs-itinerary",
+    location: "Tagaytay City, Cavite",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/best-cafes-in-tagaytay-balcony-taal-lake-view.jpg",
     postNumber: 375,
     title: "15 Best Cafés in Tagaytay with Views of Taal Lake",
