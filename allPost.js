@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/tagaytay-food-trip-filipino-dishes-table.jpg",
+    postNumber: 377,
+    title: "Mahogany Market Tagaytay Guide: Bulalo, Beef and Produce",
+    desc: "Plan your Mahogany Market visit in Tagaytay: bulalo prices, which beef cuts to ask for, fresh fruit, pasalubong, opening hours, parking and how to get there.",
+    datePublished: "28 December 2026",
+    comments: 0,
+    link: "./mahogany-market-tagaytay-guide",
+    location: "Tagaytay City, Cavite",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/tagaytay-ridge-road-taal-lake.jpg",
     postNumber: 376,
     title: "Tagaytay on a Budget: 2027 Travel Costs and Itinerary",
