@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/coron-pier-bangka-boat-palawan.jpg",
+    postNumber: 372,
+    title: "Cost to Travel Around the Philippines in 2027: Real Budgets",
+    desc: "How much does it cost to travel around the Philippines in 2027? Per-person totals for 1, 2 and 3 weeks, a line-by-line bill, island fares and hidden fees.",
+    datePublished: "27 December 2026",
+    comments: 0,
+    link: "./philippines-travel-cost-2027",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/roxas-city-capiz-seafood-scallops-feast.jpg",
     postNumber: 370,
     title: "Best Weekend Food Trips in the Philippines: 15 Places to Go",
