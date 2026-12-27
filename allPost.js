@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/tagaytay-food-trip-filipino-dishes-table.jpg",
+    postNumber: 374,
+    title: "Tagaytay Food Trip Guide: 20 Restaurants and Must-Try Food",
+    desc: "Plan a Tagaytay food trip with 20 restaurants sorted by craving: bulalo, tawilis, Filipino comfort food, farm-to-table meals, cafés, prices and pasalubong.",
+    datePublished: "27 December 2026",
+    comments: 0,
+    link: "./tagaytay-food-trip-guide",
+    location: "Tagaytay City, Cavite",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/vigan-calle-crisologo.jpg",
     postNumber: 373,
     title: "Philippines Without Renting a Car: 12 Easy Destinations",
