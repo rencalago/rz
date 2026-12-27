@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/best-cafes-in-tagaytay-balcony-taal-lake-view.jpg",
+    postNumber: 375,
+    title: "15 Best Cafés in Tagaytay with Views of Taal Lake",
+    desc: "Find 15 Tagaytay cafés with Taal Lake views, from big terraces to late-night rooftops, with coffee and pastry prices, opening hours and the best photo spots.",
+    datePublished: "27 December 2026",
+    comments: 0,
+    link: "./best-cafes-in-tagaytay-taal-lake-view",
+    location: "Tagaytay City, Cavite",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/tagaytay-food-trip-filipino-dishes-table.jpg",
     postNumber: 374,
     title: "Tagaytay Food Trip Guide: 20 Restaurants and Must-Try Food",
