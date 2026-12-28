@@ -1,5 +1,17 @@
 let newPostTwo = [
   {
+    category: "Travel",
+    imagesrc: "./Images/featured-images/transient-house-in-baguio-morning-exercise.jpg",
+    postNumber: 379,
+    title: "Transient House in Baguio: How to Book a Legit One",
+    desc: "Book a transient house in Baguio with confidence: typical per-head rates, extra charges, how to check a listing before you pay, and a message to send the host.",
+    datePublished: "28 December 2026",
+    comments: 0,
+    link: "./baguio-transient-house-booking-guide",
+    location: "Baguio City, Benguet",
+    author: "Ren Calago",
+  },
+  {
     category: "News",
     imagesrc: "./Images/featured-images/baguio-hillside-houses-fog.jpg",
     postNumber: 378,
