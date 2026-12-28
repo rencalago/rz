@@ -1,7 +1,7 @@
 let newPostTwo = [
   {
     category: "News",
-    imagesrc: "./Images/featured-images/baguio-vs-sagada-cordillera-mountain-town.jpg",
+    imagesrc: "./Images/featured-images/baguio-hillside-houses-fog.jpg",
     postNumber: 378,
     title: "Baguio New Year 2027: New Rules, Mt. Ulap Closures, Crowds",
     desc: "Heading to Baguio this New Year? The new drinking age, the firecracker ban, holiday coding, Mt. Ulap's January closures and how to handle the crowds.",
