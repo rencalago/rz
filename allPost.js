@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/siargao-food-guide-boodle-fight-feast.jpg",
+    postNumber: 382,
+    title: "Siargao Food Guide: 25 Restaurants and Affordable Eats",
+    desc: "Siargao food guide with 25 places to eat: cheap carinderias, kinilaw, mud crab, pizza and special dinners, plus local dishes, prices and Sugba Lagoon tips.",
+    datePublished: "28 December 2026",
+    comments: 0,
+    link: "./siargao-food-guide",
+    location: "Siargao, Surigao del Norte",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/puerto-galera-itinerary-white-beach-view.jpg",
     postNumber: 381,
     title: "Puerto Galera Itinerary: 3 Days of Beaches, Falls and Costs",
