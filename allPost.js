@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/puerto-galera-itinerary-white-beach-view.jpg",
+    postNumber: 381,
+    title: "Puerto Galera Itinerary: 3 Days of Beaches, Falls and Costs",
+    desc: "Plan a 3-day Puerto Galera itinerary from Manila: where to stay, Tamaraw Falls, the Mangyan village, snorkeling, ferry tips and the cost per person.",
+    datePublished: "28 December 2026",
+    comments: 0,
+    link: "./puerto-galera-itinerary-3-days",
+    location: "Puerto Galera, Oriental Mindoro",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/moalboal-day-trip-sunset-beach.jpg",
     postNumber: 380,
     title: "Moalboal Day Trip from Cebu City: Is It Worth It?",
