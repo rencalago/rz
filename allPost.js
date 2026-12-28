@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/moalboal-day-trip-sunset-beach.jpg",
+    postNumber: 380,
+    title: "Moalboal Day Trip from Cebu City: Is It Worth It?",
+    desc: "Is a Moalboal day trip worth it? See the real travel time, an hour-by-hour bus plan, costs by bus, car or tour, and when one night makes more sense.",
+    datePublished: "28 December 2026",
+    comments: 0,
+    link: "./moalboal-day-trip-from-cebu-city",
+    location: "Moalboal, Cebu",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/transient-house-in-baguio-morning-exercise.jpg",
     postNumber: 379,
     title: "Transient House in Baguio: How to Book a Legit One",
