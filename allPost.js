@@ -3281,6 +3281,7 @@ let newPostTwo = [
     desc: "Puerto Galera beaches and diving guide: White Beach vs Sabang, the best dive sites, Batangas ferry route, costs in pesos and the best months to go.",
     datePublished: "20 October 2026",
     comments: 0,
+    dateModified: "28 December 2026",
     link: "./puerto-galera-beaches-diving",
     location: "Puerto Galera, Oriental Mindoro",
     author: "Ren Calago",
