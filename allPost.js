@@ -1,5 +1,17 @@
 let newPostTwo = [
   {
+    category: "News",
+    imagesrc: "./Images/featured-images/baguio-hillside-houses-fog.jpg",
+    postNumber: 378,
+    title: "Baguio New Year 2027: New Rules, Mt. Ulap Closures, Crowds",
+    desc: "Heading to Baguio this New Year? The new drinking age, the firecracker ban, holiday coding, Mt. Ulap's January closures and how to handle the crowds.",
+    datePublished: "28 December 2026",
+    comments: 0,
+    link: "./baguio-new-rules-mt-ulap-closures-holiday-crowds-2027",
+    location: "Baguio City, Benguet",
+    author: "Ren Calago",
+  },
+  {
     category: "Travel",
     imagesrc: "./Images/featured-images/tagaytay-food-trip-filipino-dishes-table.jpg",
     postNumber: 377,
