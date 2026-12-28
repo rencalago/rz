@@ -285,6 +285,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/tops-cebu-lookout-main.jpg": [900, 400],
   "featured-images/tops-of-cebu-in-busay.jpg": [900, 400],
   "featured-images/transcentral-highway-balamban-cebu-road.jpg": [1024, 400],
+  "featured-images/transient-house-in-baguio-morning-exercise.jpg": [1000, 400, 720],
   "featured-images/travel-to-sagada.jpg": [1600, 400],
   "featured-images/twin-lake-balinsasayao-sibulan-negros-oriental.jpg": [800, 400],
   "featured-images/undas-2026-manila-cemetery-crowd.jpg": [1132, 400],

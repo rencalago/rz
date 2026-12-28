@@ -1,7 +1,7 @@
 let newPostTwo = [
   {
     category: "Travel",
-    imagesrc: "./Images/featured-images/baguio-hillside-houses-fog.jpg",
+    imagesrc: "./Images/featured-images/transient-house-in-baguio-morning-exercise.jpg",
     postNumber: 379,
     title: "Transient House in Baguio: How to Book a Legit One",
     desc: "Book a transient house in Baguio with confidence: typical per-head rates, extra charges, how to check a listing before you pay, and a message to send the host.",
