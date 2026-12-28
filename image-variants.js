@@ -194,6 +194,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/mercedes-islands-camarines-norte-coast.jpg": [800, 400],
   "featured-images/michelin-guide-cebu-sashimi-sushi-calamansi.jpg": [1536, 400, 720],
   "featured-images/mmff-2026-metro-manila-film-festival-poster.jpg": [1000, 400],
+  "featured-images/moalboal-day-trip-sunset-beach.jpg": [800, 400],
   "featured-images/moalboal-sardine-run-and-pescador-island.jpg": [1024, 400],
   "featured-images/moalboal-tourism-in-cebu.jpg": [1024, 400],
   "featured-images/moalboal.jpeg": [768, 400],
