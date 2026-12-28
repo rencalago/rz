@@ -253,6 +253,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/sarangani-beach-palm-tree-aerial.jpg": [869, 400, 720],
   "featured-images/siargao-food-guide-boodle-fight-feast.jpg": [600, 400],
   "featured-images/siargao-on-a-budget-cloud-9-boardwalk.jpg": [1024, 400],
+  "featured-images/siargao-surfing-guide-woman-riding-wave.jpg": [1200, 400, 720],
   "featured-images/simala-shrine-sibonga-castle-church.jpg": [768, 400],
   "featured-images/simbang-gabi-parol-star-lanterns.jpg": [772, 400],
   "featured-images/sinadya-festival-2026-roxas-city-guitar-jam.jpg": [900, 400],
