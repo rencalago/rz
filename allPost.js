@@ -1,7 +1,7 @@
 let newPostTwo = [
   {
     category: "Travel",
-    imagesrc: "./Images/featured-images/siargao-on-a-budget-cloud-9-boardwalk.jpg",
+    imagesrc: "./Images/featured-images/siargao-food-guide-boodle-fight-feast.jpg",
     postNumber: 382,
     title: "Siargao Food Guide: 25 Restaurants and Affordable Eats",
     desc: "Siargao food guide with 25 places to eat: cheap carinderias, kinilaw, mud crab, pizza and special dinners, plus local dishes, prices and Sugba Lagoon tips.",
