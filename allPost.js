@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/siargao-beyond-general-luna-cloud-9-boardwalk.jpg",
+    postNumber: 384,
+    title: "Siargao Beyond General Luna: 15 Places to Explore",
+    desc: "Explore Siargao beyond General Luna: 15 beaches, pools, lagoons and viewpoints with fees, tide tips, day loops, airport notes and the best places to stay.",
+    datePublished: "29 December 2026",
+    comments: 0,
+    link: "./siargao-beyond-general-luna",
+    location: "Siargao, Surigao del Norte",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/siargao-surfing-guide-woman-riding-wave.jpg",
     postNumber: 383,
     title: "Siargao Surfing Guide: Spots, Seasons, Lessons and Costs",
