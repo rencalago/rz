@@ -1107,7 +1107,7 @@ let newPostTwo = [
     desc: "Dagitab Festival in Naga, Cebu opens every December 8. When to see the Festival of Lights, the dance showdown, an evening plan, transport and 2027 dates.",
     datePublished: "26 November 2026",
     comments: 0,
-    dateModified: "23 December 2026",
+    dateModified: "29 December 2026",
     link: "./dagitab-festival-naga-cebu-2026",
     festival: [{ name: "Dagitab Festival", place: "City of Naga, Cebu", month: 12, start: "2026-12-08", end: "2026-12-08", region: "cebu", when: "Opens every 8 December", about: "Naga's festival of light, tied to the city's role as an energy centre, with the Festival of Lights running through Christmas." }],
     location: "Naga, Cebu",
