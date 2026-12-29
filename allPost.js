@@ -1,7 +1,7 @@
 let newPostTwo = [
   {
     category: "Travel",
-    imagesrc: "./Images/featured-images/where-to-stay-in-siargao-beach-palms-surfboards.jpg",
+    imagesrc: "./Images/featured-images/motorcycling-in-siargao.jpg",
     postNumber: 385,
     title: "Where to Stay in Siargao: Resorts, Hostels and Villas",
     desc: "Where to stay in Siargao: eight areas compared, with resorts, hostels and villas for every budget, plus Airbnb tips, plane fares and airport transfers.",
