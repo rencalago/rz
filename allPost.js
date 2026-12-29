@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/where-to-stay-in-siargao-beach-palms-surfboards.jpg",
+    postNumber: 385,
+    title: "Where to Stay in Siargao: Resorts, Hostels and Villas",
+    desc: "Where to stay in Siargao: eight areas compared, with resorts, hostels and villas for every budget, plus Airbnb tips, plane fares and airport transfers.",
+    datePublished: "29 December 2026",
+    comments: 0,
+    link: "./where-to-stay-in-siargao",
+    location: "Siargao, Surigao del Norte",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/siargao-beyond-general-luna-cloud-9-boardwalk.jpg",
     postNumber: 384,
     title: "Siargao Beyond General Luna: 15 Places to Explore",
