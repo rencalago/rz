@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/working-remotely-in-siargao-laptop-beach-palms.jpg",
+    postNumber: 386,
+    title: "Working Remotely in Siargao: Internet, Coworking and Costs",
+    desc: "Working remotely in Siargao: how good the internet is, five coworking spaces with prices, monthly rent, power cuts, visas and two sample monthly budgets.",
+    datePublished: "29 December 2026",
+    comments: 0,
+    link: "./working-remotely-in-siargao",
+    location: "Siargao, Surigao del Norte",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/motorcycling-in-siargao.jpg",
     postNumber: 385,
     title: "Where to Stay in Siargao: Resorts, Hostels and Villas",

@@ -301,6 +301,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/where-to-eat-lechon-in-cebu.jpg": [1920, 400, 720],
   "featured-images/where-to-stay-in-panglao-bohol-beach.jpg": [1000, 400, 720],
   "featured-images/where-to-stay-in-siquijor-sunset-beach.jpg": [1200, 400, 720],
+  "featured-images/working-remotely-in-siargao-laptop-beach-palms.jpg": [800, 400],
   "destinations/baguio.jpg": [640, 400],
   "destinations/cebu.jpg": [720, 400],
   "destinations/dumaguete.jpg": [640, 400],
