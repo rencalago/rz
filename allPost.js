@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/baguio-hillside-houses-fog.jpg",
+    postNumber: 387,
+    title: "BenCab Museum Guide: Fees, Hours and How to Get There",
+    desc: "BenCab Museum guide for 2027: ₱200 entrance, Tuesday to Sunday hours, jeepney and taxi options from Baguio, the galleries to see and what his paintings cost.",
+    datePublished: "30 December 2026",
+    comments: 0,
+    link: "./bencab-museum-guide",
+    location: "Tuba, Benguet",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/working-remotely-in-siargao-laptop-beach-palms.jpg",
     postNumber: 386,
     title: "Working Remotely in Siargao: Internet, Coworking and Costs",
