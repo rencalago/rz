@@ -1165,8 +1165,8 @@ function withArticleHeader(html, file, isPost) {
 // "rectangle", not "auto": auto also serves tall 300x600 ads in this column.
 const ARTICLE_AD = `<!-- build:ad -->
 <div class="article-ad" aria-label="Advertisement">
-  <!-- Square-29Dec-2026 -->
-  <ins class="adsbygoogle" style="display:block" data-ad-client="${ADSENSE_CLIENT}" data-ad-slot="9638759120" data-ad-format="rectangle" data-full-width-responsive="true"></ins>
+  <!-- 20Dec2026-ADS -->
+  <ins class="adsbygoogle" style="display:block" data-ad-client="${ADSENSE_CLIENT}" data-ad-slot="1077435330" data-ad-format="rectangle" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /build:ad -->`;
