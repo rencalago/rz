@@ -1162,11 +1162,11 @@ function withArticleHeader(html, file, isPost) {
 // wrapping around it (on phones it sits full width above the text). The
 // adsbygoogle.js library is loaded once per page by adsenseLoader in the
 // <head>; the push() below queues the slot until it arrives. The format is
-// "rectangle", not "auto": auto also serves tall 300x600 ads in this column.
+// "auto" (responsive), so Google picks the size, including tall 300x600 ads.
 const ARTICLE_AD = `<!-- build:ad -->
 <div class="article-ad" aria-label="Advertisement">
   <!-- 20Dec2026-ADS -->
-  <ins class="adsbygoogle" style="display:block" data-ad-client="${ADSENSE_CLIENT}" data-ad-slot="1077435330" data-ad-format="rectangle" data-full-width-responsive="true"></ins>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="${ADSENSE_CLIENT}" data-ad-slot="1077435330" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /build:ad -->`;
