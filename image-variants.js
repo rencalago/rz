@@ -251,6 +251,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/sandugo-festival-bohol-guide.jpg": [1280, 400],
   "featured-images/sandurot-festival-2026-street-dancers-red-costumes.jpg": [1024, 400, 720],
   "featured-images/sarangani-beach-palm-tree-aerial.jpg": [869, 400, 720],
+  "featured-images/siargao-beyond-general-luna-cloud-9-boardwalk.jpg": [1000, 400, 720],
   "featured-images/siargao-food-guide-boodle-fight-feast.jpg": [600, 400],
   "featured-images/siargao-on-a-budget-cloud-9-boardwalk.jpg": [1024, 400],
   "featured-images/siargao-surfing-guide-woman-riding-wave.jpg": [1200, 400, 720],
