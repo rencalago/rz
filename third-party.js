@@ -37,24 +37,6 @@ export function afterFirstInteraction(fn) {
   else window.addEventListener("load", startTimer, { once: true });
 }
 
-// Runs fn once the element is within about a screen of the viewport. The check
-// waits a frame, so the element may be created and placed on the page first.
-export function whenNear(el, fn, margin = "800px") {
-  if (!inBrowser || !el) return;
-  requestAnimationFrame(() => {
-    const io = new IntersectionObserver(
-      (entries) => {
-        if (entries.some((e) => e.isIntersecting)) {
-          io.disconnect();
-          fn();
-        }
-      },
-      { rootMargin: margin }
-    );
-    io.observe(el);
-  });
-}
-
 // Ad and widget frames arrive without a title, which screen readers announce
 // as an unnamed frame. Give each one a short name as it appears.
 export function nameFrames() {
