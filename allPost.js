@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/davao-food-trip-durian-stall.jpg",
+    postNumber: 388,
+    title: "Davao Food Trip: Durian, Kinilaw and Where to Eat",
+    desc: "Plan a Davao food trip: durian prices per kilo, where to eat kinilaw and grilled tuna panga, six local restaurants, Sunday closures and a one-day eating plan.",
+    datePublished: "31 December 2026",
+    comments: 0,
+    link: "./davao-food-trip-durian-kinilaw-where-to-eat",
+    location: "Davao City, Davao del Sur",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/baguio-hillside-houses-fog.jpg",
     postNumber: 387,
     title: "BenCab Museum Guide: Fees, Hours and How to Get There",

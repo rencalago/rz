@@ -120,6 +120,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/danao-adventure-park-sky-ride-bohol.jpg": [700, 400],
   "featured-images/danjugan-island-cove-negros-occidental.jpg": [1000, 400],
   "featured-images/davao-city-downtown-street.jpg": [682, 400],
+  "featured-images/davao-food-trip-durian-stall.jpg": [1000, 400, 720],
   "featured-images/davao-samal-island-cove-turquoise-water.jpg": [864, 400],
   "featured-images/davao-samal-island.jpg": [1600, 400],
   "featured-images/dinagat-islands-travel-guide-outrigger-boats.jpg": [688, 400],
