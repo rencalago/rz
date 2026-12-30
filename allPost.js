@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/manila-to-zambales-cove-bangka-boats.jpg",
+    postNumber: 389,
+    title: "Manila to Zambales Guide: Beaches, Islands, Camping, Surf",
+    desc: "Manila to Zambales travel guide: bus fares, camping coves, Liwliwa surfing, white-sand islands, weekend budgets, two itineraries and what to check first.",
+    datePublished: "31 December 2026",
+    comments: 0,
+    link: "./manila-to-zambales-travel-guide",
+    location: "Zambales",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/davao-food-trip-durian-stall.jpg",
     postNumber: 388,
     title: "Davao Food Trip: Durian, Kinilaw and Where to Eat",
