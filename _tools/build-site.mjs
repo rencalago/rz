@@ -479,11 +479,6 @@ function shareBlock(post, slug) {
   const link = (cls, href, label, icon) =>
     `\n    <a class="share-bar__btn share-bar__btn--${cls}" href="${href}" target="_blank" rel="noopener" aria-label="${label}" title="${label}">${shareIcon(icon)}</a>`;
   return `
-<div class="footer-ad" aria-label="Advertisement">
-  <!-- Horizontal-footer-20Dec-2026 -->
-  <ins class="adsbygoogle" style="display:block" data-ad-client="${ADSENSE_CLIENT}" data-ad-slot="9062048784" data-ad-format="auto" data-full-width-responsive="true"></ins>
-  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-</div>
 <aside class="author-box" aria-label="About the author">
   <img class="author-box__photo" src="./Images/ren-calago-author.jpg" alt="Ren Calago" width="64" height="64" loading="lazy" decoding="async">
   <div class="author-box__text">
@@ -1163,22 +1158,10 @@ function withArticleHeader(html, file, isPost) {
   return html;
 }
 
-// AdSense unit at the top right of the article text, with the opening paragraphs
-// wrapping around it (on phones it sits full width above the text). The
-// adsbygoogle.js library is loaded once per page by adsenseLoader in the
-// <head>; the push() below queues the slot until it arrives. The format is
-// "auto" (responsive), so Google picks the size, including tall 300x600 ads.
-const ARTICLE_AD = `<!-- build:ad -->
-<div class="article-ad" aria-label="Advertisement">
-  <!-- 20Dec2026-ADS -->
-  <ins class="adsbygoogle" style="display:block" data-ad-client="${ADSENSE_CLIENT}" data-ad-slot="1077435330" data-ad-format="auto" data-full-width-responsive="true"></ins>
-  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-</div>
-<!-- /build:ad -->`;
-
-function withArticleAd(html) {
-  html = html.replace(/\n?<!-- build:ad -->[\s\S]*?<!-- \/build:ad -->/g, "");
-  return html.replace(/(<article class="full-content">)/, `$1\n${ARTICLE_AD}`);
+// Articles carry no ad units. This clears the old top-right ad block from any
+// article written before it was dropped.
+function withoutArticleAd(html) {
+  return html.replace(/\n?<!-- build:ad -->[\s\S]*?<!-- \/build:ad -->/g, "");
 }
 
 function buildPages(site, destinationPages) {
@@ -1223,7 +1206,7 @@ function buildPages(site, destinationPages) {
         warnings.push(`${file}: no <div class="title"><h1> block, so no breadcrumb trail was added`);
       }
       html = withImageSizes(html);
-      html = withArticleAd(html);
+      html = withoutArticleAd(html);
       html = ensureRelatedMarkers(html);
       if (html.includes("<!-- build:related -->")) html = fillBlock(html, "related", relatedBlock(related.get(slug)), file);
       html = ensureShareMarkers(html);

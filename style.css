@@ -1370,8 +1370,7 @@ my-sidebar {
 }
 
 /* Keep room for the 300px sidebar (plus the 32px gap) from the first paint. Without
-   this the column is full width until the sidebar HTML arrives, and the AdSense
-   unit at the end of the article is sized to that wider column and sticks out. */
+   this the column is full width until the sidebar HTML arrives, then jumps narrower. */
 @media (min-width: 1020px) {
   .main-content {
     max-width: calc(100% - 332px);
@@ -2115,26 +2114,6 @@ my-sidebar {
   content: "";
   display: block;
   clear: both;
-}
-
-/* Sidebar ad (layout.js): a vertical AdSense unit (300 x 600 or 160 x 600)
-   asked for when the box comes near the screen. Its space is kept from the
-   start so nothing below it moves when it appears. */
-.card.sidebar-ad {
-  padding: 0;
-  overflow: hidden;
-}
-.sidebar-ad__slot {
-  width: 100%;
-  min-height: 600px;
-  display: flex;
-  justify-content: center;
-}
-.sidebar-ad__ins {
-  display: block;
-  width: 300px;
-  max-width: 100%;
-  min-height: 600px;
 }
 
 /* ===== All stories (plain list of every post, on the homepage) ===== */
@@ -3617,43 +3596,4 @@ my-sidebar {
   width: 100%;
   height: 340px;
   border: 0;
-}
-
-/* AdSense unit at the top right of the article text (build-site.mjs ARTICLE_AD).
-   The first paragraphs wrap around it; min-height keeps the space so the text
-   doesn't jump when the ad fills. On phones it sits full width above the text. */
-.article-ad {
-  float: right;
-  width: 300px;
-  min-height: 250px;
-  margin: 4px 0 16px 24px;
-}
-
-.article-ad ins.adsbygoogle {
-  width: 100%;
-}
-
-@media (max-width: 700px) {
-  .article-ad {
-    float: none;
-    width: 100%;
-    margin: 0 0 20px;
-  }
-}
-
-/* Homepage responsive AdSense unit, between the hero row and "Explore by destination".
-   90px is reserved so the page doesn't jump while the ad loads. */
-.home-ad {
-  min-height: 90px;
-  margin-top: 28px;
-  margin-bottom: 8px;
-}
-
-/* Article footer AdSense unit, just above the "Written by" author box
-   (added by shareBlock in _tools/build-site.mjs). 90px is reserved so the
-   page doesn't jump while the ad loads. */
-.footer-ad {
-  clear: both;
-  min-height: 90px;
-  margin: 32px 0 24px;
 }

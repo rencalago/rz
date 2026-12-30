@@ -3,7 +3,7 @@
 import { newPostTwo } from "./allPost.js";
 import { svgIcon } from "./icons.js";
 import { IMAGE_VARIANTS } from "./image-variants.js";
-import { whenNear, nameFrames } from "./third-party.js";
+import { nameFrames } from "./third-party.js";
 
 export function escapeHtml(value) {
   return String(value ?? "").replace(/[&<>"']/g, function (c) {
@@ -59,45 +59,6 @@ export const START_HERE = [
   "./dumaguete-vs-cebu-which-to-visit-first",
   "./philippines-itinerary-7-10-14-days",
 ];
-
-// Sidebar ad (below "Browse by label"): a vertical AdSense unit
-// (Sidebar-21Dec2026). The AdSense library is already on every page; the unit
-// is asked for only when the box comes near the screen, and the box hides
-// itself if Google has no ad to show.
-const ADSENSE_CLIENT = "ca-pub-4229724093840415";
-const SIDEBAR_AD_SLOT = "1230915367";
-
-function loadSidebarAd(host) {
-  whenNear(host, () => startSidebarAd(host));
-}
-
-function startSidebarAd(host) {
-  if (!host || host.dataset.loaded) return;
-  host.dataset.loaded = "1";
-  const ins = document.createElement("ins");
-  ins.className = "adsbygoogle sidebar-ad__ins";
-  ins.setAttribute("data-ad-client", ADSENSE_CLIENT);
-  ins.setAttribute("data-ad-slot", SIDEBAR_AD_SLOT);
-  // "vertical" lets Google fill the box with any tall size (300x600, 160x600,
-  // 120x600), not only one fixed size, so far fewer views come back empty.
-  ins.setAttribute("data-ad-format", "vertical");
-  ins.setAttribute("data-full-width-responsive", "false");
-  host.appendChild(ins);
-  new MutationObserver(() => {
-    if (ins.getAttribute("data-ad-status") === "unfilled") {
-      const card = host.closest(".sidebar-ad");
-      if (card) card.hidden = true;
-    }
-  }).observe(ins, { attributes: true, attributeFilter: ["data-ad-status"] });
-  if (!document.querySelector('script[src*="adsbygoogle.js"]')) {
-    const s = document.createElement("script");
-    s.async = true;
-    s.crossOrigin = "anonymous";
-    s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`;
-    document.head.appendChild(s);
-  }
-  (window.adsbygoogle = window.adsbygoogle || []).push({});
-}
 
 // Google Drive thumbnails are requested at s4000 (huge). Ask for a sensible width.
 export function thumb(url, width) {
@@ -321,7 +282,6 @@ export function registerLayout() {
     class extends HTMLElement {
       connectedCallback() {
         if (!prerendered(this)) this.draw();
-        loadSidebarAd(this.querySelector(".sidebar-ad__slot"));
       }
       draw() {
         const icons = SOCIAL.map(
@@ -357,9 +317,6 @@ export function registerLayout() {
 <section class="card">
   <h2>Browse by label</h2>
   <div class="labels-container"></div>
-</section>
-<section class="card sidebar-ad" aria-label="Advertisement">
-  <div class="sidebar-ad__slot"></div>
 </section>`;
         renderLabels(this.querySelector(".labels-container"));
       }
