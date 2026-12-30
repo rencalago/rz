@@ -184,6 +184,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/mambulod-marble-cave-la-libertad-negros-oriental.jpeg": [632, 400],
   "featured-images/manila-airport-airlines.jpg": [1616, 400],
   "featured-images/manila-to-baguio-bus-arrival-baguio-city.jpg": [614, 400],
+  "featured-images/manila-to-zambales-cove-bangka-boats.jpg": [1200, 400, 720],
   "featured-images/manjuyod-sandbar-dolphin-watching-bais.jpg": [1600, 400, 720],
   "featured-images/marabut-rock-formations-samar.jpg": [900, 400],
   "featured-images/masskara-festiva-bacolod.jpg": [900, 400],
