@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/tagaytay-ridge-road-taal-lake.jpg",
+    postNumber: 390,
+    title: "Best Weekend Getaways Near Manila Without Flying",
+    desc: "Best weekend getaways near Manila without flying: 12 trips by bus, car or ferry, sorted by when you can leave, with travel times, fares and costs.",
+    datePublished: "31 December 2026",
+    comments: 0,
+    link: "./best-weekend-getaways-near-manila-without-flying",
+    location: "Manila",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/manila-to-zambales-cove-bangka-boats.jpg",
     postNumber: 389,
     title: "Manila to Zambales Guide: Beaches, Islands, Camping, Surf",
