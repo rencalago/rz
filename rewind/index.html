@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>reWind: trip planner and travel journal for iPhone</title>
+<meta name="description" content="Plan trips day by day, save stories with photos and places, and turn them into photo albums. reWind is a travel app for iPhone.">
+<link rel="canonical" href="https://www.rencalago.com/rewind/">
+<meta name="theme-color" content="#171717">
+<meta property="og:title" content="reWind: trip planner and travel journal for iPhone">
+<meta property="og:description" content="Plan trips day by day, save stories with photos and places, and turn them into photo albums. reWind is a travel app for iPhone.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Crect width='1024' height='1024' rx='230' fill='%23171717'/%3E%3Cg fill='none' stroke='%23e6c48d' stroke-width='106' stroke-linecap='round'%3E%3Cpath d='M330 787V357A120 120 0 0 1 450 237H615A121 121 0 0 1 675 463L475 578L695 787'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+:root{--ink:#171717;--gold:#e6c48d;--gold-deep:#7d5a2a;--bg:#fff;--soft:#f3f4f4;--text:#1f2021;--muted:#5b5e60;--line:#dcdfe0;--link:#7d5a2a}
+@media (prefers-color-scheme:dark){:root{--bg:#222221;--soft:#2b2b29;--text:#efeeec;--muted:#b0aeaa;--line:#454340;--link:#e6c48d}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Segoe UI",Roboto,sans-serif}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1080px,100% - 44px);margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:12px;z-index:9;background:#fff;color:#171717;padding:10px 14px}
+.hero{background:var(--ink);color:#f6f3ee;overflow:hidden}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:20px 0}
+.brand{display:flex;align-items:center;gap:11px;color:inherit;text-decoration:none;font-weight:650;font-size:20px;letter-spacing:-.02em}
+.icon{width:38px;height:38px;flex:none}
+.bar nav{display:flex;gap:4px;margin-inline:-12px}
+.bar nav a{color:#c9c4bc;text-decoration:none;padding:10px 12px;font-size:16px}
+.bar nav a:hover{color:#fff}
+.bar nav a[aria-current]{color:var(--gold);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
+.lead{position:relative;padding:64px 0 76px;min-height:330px}
+.lead>div{position:relative;max-width:620px;z-index:1}
+h1{font-size:clamp(42px,7.4vw,72px);line-height:1.02;letter-spacing:-.04em;font-weight:700;margin:0 0 20px;text-wrap:balance}
+.lead p{font-size:20px;line-height:1.5;color:#dcd7cf;margin:0;max-width:33em}
+.lead .date{font-size:16px;color:#aaa59d;margin-top:22px}
+.fold{position:absolute;right:-10px;top:-6px;height:530px;width:auto}
+.cols{display:grid;grid-template-columns:220px minmax(0,680px);gap:72px;padding:60px 0 88px}
+.toc{position:sticky;top:28px;align-self:start;font-size:15.5px;line-height:1.4}
+.toc ul{list-style:none;margin:0;padding:0}
+.toc a{display:block;padding:7px 0;color:var(--muted);text-decoration:none}
+.toc a:hover{color:var(--text);text-decoration:underline}
+main h2{font-size:27px;line-height:1.2;letter-spacing:-.022em;font-weight:700;margin:56px 0 14px;scroll-margin-top:24px}
+main section:first-child h2{margin-top:0}
+main h3{font-size:18px;margin:28px 0 6px;line-height:1.35}
+main p{margin:0 0 16px}
+main ul,main ol{padding-left:1.25em;margin:0 0 18px}main li{margin-bottom:8px}
+main li::marker{color:var(--gold-deep)}
+.data{width:100%;border-collapse:collapse;margin:22px 0;font-size:16px;line-height:1.5}
+.data th,.data td{text-align:left;vertical-align:top;padding:15px 18px 15px 0;border-top:1px solid var(--line)}
+.data thead th{border-top:0;color:var(--muted);font-weight:500;padding-block:0 10px}
+.data tbody th{font-weight:650;width:25%}
+.write{background:var(--ink);color:#f6f3ee;border-radius:20px;padding:30px 32px;margin-bottom:12px}
+.write p{color:#dcd7cf;margin:0 0 18px}
+.write h2{margin-top:0!important}
+.write a.btn{display:inline-block;background:var(--gold);color:#171717;font-weight:650;text-decoration:none;padding:13px 22px;border-radius:999px}
+.write a.btn:hover{background:#f3dcb4}
+.write .addr{margin:16px 0 0;font-size:16px}.write .addr a{color:var(--gold)}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:17px 36px 17px 0;font-weight:600;list-style:none;position:relative;line-height:1.4}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:8px;top:23px;width:9px;height:9px;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg)}
+details[open] summary::after{transform:rotate(-135deg);top:28px}
+details>div{padding:0 36px 8px 0}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:15.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 26px;padding:26px 0 38px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 22px}footer a{color:inherit;padding:4px 0}
+@media (max-width:860px){.cols{grid-template-columns:minmax(0,1fr);gap:0;padding:36px 0 64px}.toc{position:static;margin-bottom:44px;border-bottom:1px solid var(--line);padding-bottom:18px}.toc ul{columns:2;column-gap:24px}.toc li{break-inside:avoid}.fold{height:330px;right:-120px;top:40px;opacity:.12}.lead{padding:40px 0 56px;min-height:0}}
+@media (max-width:560px){.lead p{font-size:18px}.data thead{display:none}.data tr{display:block;border-top:1px solid var(--line);padding:14px 0}.data th,.data td,.data tbody th{display:block;border:0;padding:0 0 4px;width:auto}.data td[data-l]::before{content:attr(data-l) ": ";color:var(--muted)}.write{padding:24px 22px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.hero{background:none;color:#000}.lead p,.lead .date{color:#333}.fold,.bar nav,.toc{display:none}.cols{display:block}}
+
+.home .lead{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:60px;align-items:center;padding:36px 0 0}
+.home .lead>div:first-child{padding-bottom:64px}
+.home h1{font-size:clamp(42px,6.300vw,68px)}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:32px}
+.btn,.soon{display:inline-block;font-weight:650;padding:13px 22px;border-radius:999px;text-decoration:none}
+.btn{background:var(--gold);color:#171717}.btn:hover{background:#f3dcb4}
+.soon{border:1px solid var(--gold);color:var(--gold)}
+.cta a:not(.btn){color:#f6f3ee}
+.phone{width:330px;height:560px;overflow:hidden;border-radius:46px 46px 0 0;background:#000;border:solid #4a453d;border-width:2px 2px 0;padding:10px 10px 0;justify-self:end}
+.screen{background:#f8f7f4;color:#171717;border-radius:36px 36px 0 0;height:100%;padding:30px 16px 0;line-height:1.3;overflow:hidden}
+.screen>img{display:block;width:calc(100% + 32px);margin:-30px -16px 0}
+.lead .screen p{color:inherit;font-size:13px}
+.lead .screen .ptitle{font-size:26px;font-weight:700;letter-spacing:-.03em}
+.lead .screen .psub{color:#6f6b64;margin:2px 0 12px}
+.cover{height:128px;border-radius:20px;overflow:hidden;position:relative}
+.cover svg,.acov svg,.apage svg{width:100%;height:100%;display:block}
+.cover em{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font:600 13px/1 inherit;font-style:normal;font-size:13px;padding:7px 11px;border-radius:99px}
+.lead .screen .pday{font-weight:600;color:#34322f;margin:14px 0 7px}
+ul.stops{list-style:none;padding:0;margin:0;display:grid;gap:7px}
+.stop{display:flex;align-items:center;gap:11px;background:#fff;color:#171717;border-radius:15px;padding:9px 11px;margin:0!important}
+.stop i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none;color:var(--k);background:color-mix(in srgb,var(--k) 16%,#fff)}
+.stop svg{width:18px}.stop b{display:block;font-size:15px;font-weight:600}.stop small{color:#6f6b64;font-size:12.500px}
+.k-travel{--k:#4a78b8}.k-stay{--k:#8467b0}.k-food{--k:#c2603f}.k-do{--k:#c98a2e}.k-people{--k:#b85c82}
+.block{padding:84px 0}.block+.block{border-top:1px solid var(--line)}
+.block h2,.soft h2{font-size:clamp(30px,4.200vw,42px);line-height:1.1;letter-spacing:-.032em;margin:0 0 16px;text-wrap:balance}
+.block h3{font-size:19px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:19px;max-width:38em;margin:0 0 44px}
+.phase{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:40px 80px;align-items:center;padding:44px 0}
+.phase h3{font-size:27px;letter-spacing:-.022em;margin-bottom:12px;line-height:1.2}
+.phase p{margin:0 0 14px}.phase ul.plain{padding-left:1.200em;margin:0}.plain li{margin-bottom:7px}.plain li::marker{color:var(--gold-deep)}
+.panel{background:var(--soft);border-radius:28px;padding:30px}
+.kinds{list-style:none;display:flex;flex-wrap:wrap;gap:9px;padding:0;margin:0}
+.kinds li{background:var(--bg);border-radius:99px;padding:8px 15px;font-size:16px;font-weight:550}
+.today{background:#162f75;color:#fff;border-radius:22px;padding:22px 24px;line-height:1.35}
+.phase .today p{margin:0}.today .t{display:flex;justify-content:space-between;font-weight:600;font-size:15px;margin-bottom:20px!important}
+.today .n{font-size:14px;color:#cbd5f2}.today strong{display:block;font-size:22px;letter-spacing:-.015em;margin:3px 0}.today .m{color:#cbd5f2;font-size:15px}
+.album{display:grid;grid-template-columns:1fr 1fr;gap:4px;aspect-ratio:2.500/1}
+.acov{position:relative;border-radius:5px 0 0 5px;overflow:hidden}.acov b{position:absolute;left:14px;bottom:11px;color:#fff;font-size:18px;letter-spacing:-.02em}
+.apage{background:#fff;padding:9px;display:grid;grid-template-columns:1.500fr 1fr;grid-template-rows:1fr 1fr;gap:6px;border-radius:0 5px 5px 0}.apage span{overflow:hidden;min-height:0;min-width:0}.apage span:first-child{grid-row:span 2}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:34px 72px;margin:0}.more dt{font-weight:650;font-size:19px;margin-bottom:4px}.more dd{margin:0;color:var(--muted)}
+.soft{background:var(--soft);padding:84px 0}
+.plans{width:100%;border-collapse:collapse;font-size:17px;line-height:1.45}
+.plans th,.plans td{text-align:left;vertical-align:top;padding:17px 20px 17px 0;border-top:1px solid var(--line)}
+.plans thead td{border:0}.plans thead th{border:0;font-size:22px;letter-spacing:-.02em;vertical-align:bottom}.plans thead small{display:block;font-weight:400;font-size:16px;color:var(--muted);letter-spacing:0}
+.plans tbody th{font-weight:600;width:32%}
+.fine{color:var(--muted);font-size:16px;margin:22px 0 0;max-width:46em}
+.priv{background:var(--ink);color:#f6f3ee;padding:84px 0}.priv .wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px 80px;align-items:start}
+.priv h2{font-size:clamp(30px,4.200vw,42px);line-height:1.1;letter-spacing:-.032em;margin:0;text-wrap:balance}.priv p{color:#dcd7cf;margin:0 0 16px}.priv a{color:var(--gold)}
+.facts{display:grid;grid-template-columns:220px minmax(0,1fr);margin:28px 0 0;max-width:820px}.facts dt,.facts dd{margin:0;padding:15px 0;border-top:1px solid var(--line)}.facts dt{color:var(--muted)}
+.narrow{max-width:820px}
+@media (max-width:900px){.home .lead{grid-template-columns:minmax(0,1fr);gap:8px;padding-top:20px}.home .lead>div:first-child{padding-bottom:36px}.phone{justify-self:center;height:430px}.phase{grid-template-columns:minmax(0,1fr)}.more,.priv .wrap{grid-template-columns:minmax(0,1fr)}.block,.soft,.priv{padding:60px 0}}
+@media (max-width:560px){.phone{width:100%;max-width:330px}.panel{padding:20px;border-radius:22px}.facts{grid-template-columns:1fr}.facts dt{padding-bottom:0}.facts dd{border:0;padding-top:2px}.plans{font-size:16px}.plans th,.plans td{padding-right:12px}.plans thead th{font-size:19px}.plans tbody th{width:34%}}
+</style>
+</head>
+<body class="home">
+<a class="skip" href="#content">Skip to content</a>
+<header class="hero"><div class="wrap">
+<div class="bar"><a class="brand" href="./index.html"><svg class="icon" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="ia" gradientUnits="userSpaceOnUse" x1="300" y1="200" x2="720" y2="800"><stop offset="0" stop-color="#fdeccd"/><stop offset=".45" stop-color="#e6c48d"/><stop offset="1" stop-color="#d3a86f"/></linearGradient>
+<linearGradient id="ib" gradientUnits="userSpaceOnUse" x1="500" y1="600" x2="720" y2="810"><stop offset="0" stop-color="#8f6535"/><stop offset=".35" stop-color="#bd9058"/><stop offset="1" stop-color="#eccf9c"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" rx="230" fill="#24211d"/><g fill="none" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"><g stroke="url(#ib)"><path d="M475 578L695 787"/></g><g stroke="url(#ia)"><path d="M330 787V357A120 120 0 0 1 450 237H615A121 121 0 0 1 675 463L475 578"/></g></g>
+</svg>reWind</a><nav aria-label="reWind pages"><a href="./index.html" aria-current=page>About</a><a href="./support.html">Support</a><a href="./privacy.html">Privacy</a><a href="./terms.html">Terms</a></nav></div>
+<div class="lead"><div><h1>Plan the trip. Keep the story.</h1><p>reWind is an iPhone app for planning your travels, saving what happened along the way, and turning it all into a photo album.</p>
+<div class="cta">
+<!-- EDIT: when the app is live, delete the "soon" line and use this button with your App Store link:
+<a class="btn" href="https://apps.apple.com/app/YOUR-APP-ID">Get it on the App Store</a> -->
+<span class="soon">Coming soon to the App Store</span>
+<a href="#features">See what it does</a></div></div>
+<!-- EDIT: this drawing of the app can be replaced with a real screenshot. Put the image in the rewind folder and
+     swap everything inside <div class="screen"> for: <img src="./screenshot.png" alt="A trip plan in reWind"> -->
+<div class="phone" role="img" aria-label="Illustration of a trip plan in reWind, with a countdown and a list of stops"><div class="screen" aria-hidden="true">
+<p class="ptitle">Cebu Weekend</p><p class="psub">Cebu, Mar 12 – Mar 15, 2027</p>
+<div class="cover"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#31406d"/><stop offset="1" stop-color="#f0b98a"/></linearGradient></defs><path fill="url(#s1)" d="M0 0h400v260H0z"/><circle cx="285" cy="92" r="26" fill="#fde6bd"/><path fill="#4d5578" d="M0 150c50-46 92-52 138-14 34-30 82-38 124 4 42-24 92-18 138 14v50H0z"/><path fill="#7f7d95" d="M0 174h400v86H0z"/><path fill="#1f2a3d" d="M0 214c72-28 150-16 214 10 60 22 122 18 186 4v32H0z"/></svg><em>In 9 days</em></div>
+<p class="pday">Friday, Mar 12</p>
+<ul class="stops"><li class="stop k-travel"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13l18-7-7 15-3-6z"/></svg></i><span><b>Flight to Cebu</b><small>8:15 AM</small></span></li><li class="stop k-stay"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18V7M3 14h18v4M21 14v-1a3 3 0 0 0-3-3h-7v4"/><circle cx="7" cy="11" r="1.6"/></svg></i><span><b>Hotel check-in</b><small>2:00 PM</small></span></li><li class="stop k-food"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v18M4 3v5a3 3 0 0 0 6 0V3M17 21V3c-3 1-4 5-4 9h4"/></svg></i><span><b>Dinner by the sea</b><small>6:30 PM</small></span></li></ul>
+<p class="pday">Saturday, Mar 13</p>
+<ul class="stops"><li class="stop k-do"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19l5-9 4 6 2-3 5 6z"/><circle cx="16" cy="7" r="1.8"/></svg></i><span><b>Waterfall morning</b><small>7:00 AM</small></span></li><li class="stop k-people"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-4 2.500-6 6-6s6 2 6 6M16 5.500a3 3 0 0 1 0 5.500M18 14.500c2 .8 3 2.700 3 5.500"/></svg></i><span><b>Lunch with Ana</b><small>12:30 PM</small></span></li></ul>
+</div></div></div>
+</div></header>
+<main id="content">
+<!-- EDIT: planning, during and after the trip -->
+<section class="block" id="features"><div class="wrap">
+<h2>One app for the whole trip</h2>
+<p class="sub">reWind keeps the plan, the days themselves and the memories in one place.</p>
+<div class="phase"><div><h3>Before you go, build the plan</h3><p>Set your dates and destination, then add each stop with its time, place, booking reference and notes. reWind sorts them into days and counts down to departure.</p><ul class="plain"><li>Find a place by name or address, then drag the pin to the exact spot</li><li>Keep notes for places to see, food to try and things to pack</li><li>See the weather forecast once your trip is less than 16 days away</li></ul></div>
+<div class="panel"><ul class="kinds" aria-label="Kinds of stops you can add"><li>Flight</li><li>Hotel</li><li>Activity</li><li>Restaurant</li><li>Tour</li><li>Car rental</li><li>Cruise</li><li>Meeting</li><li>Parking</li><li>Transportation</li><li>Church</li><li>Park</li><li>Visiting friends</li><li>Other</li></ul></div></div>
+<div class="phase"><div><h3>While you’re there, see what’s next</h3><p>During the trip, your plan opens with today: which day you’re on, the weather, and the next stop on your list.</p><p>Save a story whenever something is worth keeping, with photos, videos, a few words and the place it happened.</p></div>
+<div class="panel" role="img" aria-label="Illustration of the Today card in reWind, showing the next stop"><div class="today" aria-hidden="true"><p class="t"><span>Today, day 2 of 4</span><span>31° Sunny</span></p><p class="n">Next at 12:30 PM</p><strong>Lunch with Ana</strong><p class="m">Cebu City</p></div></div></div>
+<div class="phase"><div><h3>When you’re home, keep it</h3><p>Finished plans move to Trips by themselves. Add your stories to the trip, then turn its photos into an album.</p><ul class="plain"><li>Choose the covers, page layouts and captions</li><li>Keep the Classic theme, or pick from eight with reWind Plus</li><li>With reWind Plus, save it as a PDF to share or print, or as JPG pages in Photos</li></ul></div>
+<div class="panel"><div class="album" role="img" aria-label="Illustration of a photo album cover and page made in reWind"><div class="acov" aria-hidden="true"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#31406d"/><stop offset="1" stop-color="#f0b98a"/></linearGradient></defs><path fill="url(#s2)" d="M0 0h400v260H0z"/><circle cx="285" cy="92" r="26" fill="#fde6bd"/><path fill="#4d5578" d="M0 150c50-46 92-52 138-14 34-30 82-38 124 4 42-24 92-18 138 14v50H0z"/><path fill="#7f7d95" d="M0 174h400v86H0z"/><path fill="#1f2a3d" d="M0 214c72-28 150-16 214 10 60 22 122 18 186 4v32H0z"/></svg><b>Cebu Weekend</b></div><div class="apage" aria-hidden="true"><span><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb5cf"/><stop offset="1" stop-color="#dceef0"/></linearGradient></defs><path fill="url(#s3)" d="M0 0h400v260H0z"/><circle cx="285" cy="92" r="26" fill="#fff7de"/><path fill="#5f8d86" d="M0 150c50-46 92-52 138-14 34-30 82-38 124 4 42-24 92-18 138 14v50H0z"/><path fill="#3d8f9d" d="M0 174h400v86H0z"/><path fill="#d9c197" d="M0 214c72-28 150-16 214 10 60 22 122 18 186 4v32H0z"/></svg></span><span><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9c8bd"/><stop offset="1" stop-color="#e9efdc"/></linearGradient></defs><path fill="url(#s4)" d="M0 0h400v260H0z"/><circle cx="285" cy="92" r="26" fill="#fdf6d8"/><path fill="#5f8763" d="M0 150c50-46 92-52 138-14 34-30 82-38 124 4 42-24 92-18 138 14v50H0z"/><path fill="#6fa79b" d="M0 174h400v86H0z"/><path fill="#2f4f3c" d="M0 214c72-28 150-16 214 10 60 22 122 18 186 4v32H0z"/></svg></span><span><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb5cf"/><stop offset="1" stop-color="#dceef0"/></linearGradient></defs><path fill="url(#s5)" d="M0 0h400v260H0z"/><circle cx="285" cy="92" r="26" fill="#fff7de"/><path fill="#5f8d86" d="M0 150c50-46 92-52 138-14 34-30 82-38 124 4 42-24 92-18 138 14v50H0z"/><path fill="#3d8f9d" d="M0 174h400v86H0z"/><path fill="#d9c197" d="M0 214c72-28 150-16 214 10 60 22 122 18 186 4v32H0z"/></svg></span></div></div></div></div>
+</div></section>
+
+<!-- EDIT: more features -->
+<section class="block" id="more"><div class="wrap">
+<h2>Made for looking back</h2><p class="sub">The longer you use reWind, the more there is to find in it.</p>
+<dl class="more">
+<div><dt>Your stories on a map</dt><dd>Every story with a place appears on the map, so you can return to a memory by where it happened.</dd></div>
+<div><dt>On this day</dt><dd>When a story from an earlier year shares today’s date, it comes back to your home screen.</dd></div>
+<div><dt>Countries and nights away</dt><dd>Your profile adds up the countries you’ve saved stories in and the nights you’ve spent travelling.</dd></div>
+<div><dt>Recommendations and return visits</dt><dd>Add tips to a story, such as a restaurant to recommend, and reminders of what to do next time.</dd></div>
+<div><dt>Light and dark</dt><dd>Choose light, dark, or let reWind follow your iPhone.</dd></div>
+<div><dt>No account needed</dt><dd>Open the app and start. There is nothing to sign up for.</dd></div>
+</dl></div></section>
+
+<!-- EDIT: plans and prices -->
+<section class="soft" id="plus"><div class="wrap narrow">
+<h2>Free, with more in Plus</h2><p class="sub">Stories, trips and the map are free without limits. Plus is for frequent planners and album makers.</p>
+<table class="plans"><thead><tr><td></td><th scope="col">Free <small>No cost</small></th><th scope="col">reWind Plus <small>About US$2 a month or US$20 a year</small></th></tr></thead><tbody>
+<tr><th scope="row">Stories, trips and map</th><td>Unlimited</td><td>Unlimited</td></tr>
+<tr><th scope="row">Upcoming trip plans</th><td>One at a time</td><td>Unlimited</td></tr>
+<tr><th scope="row">Finding places</th><td>Search by name or address</td><td>Search, with Google suggestions as you type</td></tr>
+<tr><th scope="row">Photo albums</th><td>Design and preview, Classic theme</td><td>All eight themes, with PDF and JPG export</td></tr>
+</tbody></table>
+<p class="fine">Prices vary by country, and the app shows the exact price in your currency before you buy. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends. If you stop, your stories, trips and existing plans stay. See the <a href="./terms.html">Terms of Use</a>.</p>
+</div></section>
+
+<section class="priv" id="private"><div class="wrap"><h2>Your memories stay on your iPhone</h2><div><p>Your stories, photos and trips are stored on your phone, not on our servers. We can’t see them. There are no ads and no advertising trackers in the app.</p><p>Maps, weather, place suggestions and subscriptions do connect to outside services. The <a href="./privacy.html">Privacy Policy</a> lists what each one receives.</p><p>Because we don’t hold a copy, please back up your iPhone regularly.</p></div></div></section>
+
+<!-- EDIT: facts about the app -->
+<section class="block" id="details"><div class="wrap">
+<h2>App details</h2>
+<dl class="facts">
+<dt>Works on</dt><dd>iPhone with iOS 16.4 or later</dd>
+<dt>Price</dt><dd>Free, with an optional reWind Plus subscription</dd>
+<dt>Language</dt><dd>English</dd>
+<dt>Internet</dt><dd>Needed for maps, place search, weather and purchases. Your saved stories and plans open offline.</dd>
+<dt>Permissions</dt><dd>Photos and location, both optional</dd>
+<dt>Availability</dt><dd>Coming soon to the App Store</dd>
+<dt>Made by</dt><dd><a href="https://www.rencalago.com/about">Ren Calago</a>, an independent developer in the Philippines</dd>
+<dt>Contact</dt><dd><a href="mailto:rencalago@gmail.com">rencalago@gmail.com</a>, or visit <a href="./support.html">Support</a></dd>
+</dl></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Ren Calago</span><nav aria-label="Footer"><a href="./index.html">About reWind</a><a href="./support.html">Support</a><a href="./privacy.html">Privacy Policy</a><a href="./terms.html">Terms of Use</a><a href="https://www.rencalago.com/">rencalago.com</a></nav></div></footer>
+</body>
+</html>
