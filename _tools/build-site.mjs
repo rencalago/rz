@@ -54,7 +54,7 @@ const BASE = "https://www.rencalago.com";
 
 // Pages that are not posts but belong in the sitemap. Add a page here (the file
 // name without .html) when you create one.
-const STATIC_PAGES = ["contact", "about", "privacy-policy", "terms", "disclaimer", "trip-budget-calculator", "festival-calendar", "packing-checklist", "free-travel-guides", "where-to-go-philippines-quiz", "philippines-travel-map"];
+const STATIC_PAGES = ["contact", "about", "privacy-policy", "terms", "disclaimer", "trip-budget-calculator", "festival-calendar", "packing-checklist", "free-travel-guides", "where-to-go-philippines-quiz", "philippines-travel-map", "rewind/index", "rewind/support", "rewind/privacy", "rewind/terms"];
 
 // FILES -----------------------------------------------------------------------
 // All changes are collected first and written at the end (or only reported, in
@@ -1244,7 +1244,9 @@ function buildSitemap(site, destinationPages, archivePages) {
 
   for (const page of STATIC_PAGES) {
     if (!fs.existsSync(path.join(root, page + ".html"))) throw new Error(`STATIC_PAGES lists "${page}" but ${page}.html does not exist`);
-    entries.push({ loc: `${BASE}/${page}`, lastmod: existing.get(`${BASE}/${page}`) });
+    // A folder's index page is listed as the folder itself (rewind/index -> /rewind/).
+    const loc = `${BASE}/${page.replace(/(^|\/)index$/, "$1")}`;
+    entries.push({ loc, lastmod: existing.get(loc.replace(/\/$/, "")) });
   }
 
   for (const post of site.posts) {
