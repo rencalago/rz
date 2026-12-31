@@ -159,6 +159,33 @@ ul.stops{list-style:none;padding:0;margin:0;display:grid;gap:7px}
 .planrow{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:40px 90px;align-items:center}
 .planrow .kinds{margin-top:26px}.planrow .kinds li{background:var(--soft)}
 #plan{padding-bottom:0}.phone .screen p{margin:0;font-size:13px}.phone .screen .ptitle{font-size:26px;font-weight:700;letter-spacing:-.03em}.phone .screen .psub{color:#6f6b64;margin:2px 0 12px}.phone .screen .pday{font-weight:600;color:#34322f;margin:14px 0 7px}
+
+.tiers{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:stretch}
+.tier{padding:44px 44px 48px;background:var(--bg);border-radius:30px 0 0 30px;margin:28px 0}
+.tier h3{font-size:22px;letter-spacing:-.02em;margin:0 0 22px}
+.tier .price{margin:0;font-size:20px;line-height:1.1}.tier .price b{font-size:52px;font-weight:700;letter-spacing:-.045em;margin-right:4px}
+.tier .per{color:var(--muted);margin:10px 0 30px;font-size:16px;line-height:1.4}
+.tier ul{list-style:none;margin:0;padding:0;display:grid;gap:15px}
+.tier li{display:flex;gap:13px;margin:0;line-height:1.4}.tier li svg{width:17px;flex:none;height:17px;margin-top:4px;color:var(--gold-deep)}
+.tier li small{display:block;font-size:15px;color:var(--muted)}
+.tier.gold{position:relative;overflow:hidden;margin:0;border-radius:30px;padding:60px 60px 64px;color:#f6f3ee;background:linear-gradient(#171717,#171717) padding-box,linear-gradient(150deg,#fdeccd,#a67c49 32%,#4a3a26 62%,#e6c48d) border-box;border:1.500px solid transparent}
+.gold>*{position:relative}.gold .fold{position:absolute;height:342px;right:-56px;top:-62px}
+.gold h3{font-size:26px}.gold .price b{font-size:76px;background:linear-gradient(110deg,#fdeccd,#d3a86f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gold .per{color:#c9c4bc;max-width:15em;margin-bottom:36px}.gold .all{font-weight:650;margin:0 0 16px;padding-top:26px;border-top:1px solid #3c3833}
+.gold li{font-size:18px}.gold li svg{color:var(--gold)}.gold li small{color:#aaa59d}
+.plus .fine{margin-top:34px}
+.colophon{display:grid;grid-template-columns:300px minmax(0,1fr);gap:56px 96px;align-items:start}
+.ident .icon{width:148px;height:148px;display:block;margin:0 0 30px -4px;filter:drop-shadow(0 14px 22px rgba(0,0,0,.22))}
+.ident h2{margin-bottom:12px}.ident p{color:var(--muted);margin:0 0 18px}.ident .avail{color:var(--link);font-weight:600}
+.spec{display:grid;grid-template-columns:1fr 1fr;column-gap:48px;margin:0}
+.spec>div{border-top:1px solid var(--line);padding:22px 0 30px}
+.spec dt{color:var(--muted);font-size:16px;margin-bottom:5px}.spec dd{margin:0;font-size:24px;font-weight:650;letter-spacing:-.022em;line-height:1.25}
+.spec small{display:block;font-size:16px;font-weight:400;letter-spacing:0;color:var(--muted);margin-top:5px;line-height:1.45}
+.reach{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:28px}.reach p{margin:0}.reach b{display:block}
+.btn.dark{background:var(--ink);color:#f6f3ee}.btn.dark:hover{background:#34302a}
+@media (prefers-color-scheme:dark){.btn.dark{background:var(--gold);color:#171717}.btn.dark:hover{background:#f3dcb4}.tier li svg{color:var(--gold)}.ident .icon rect{stroke:#5a5145;stroke-width:12}}
+@media (max-width:900px){.gold .fold{opacity:1}.tiers{grid-template-columns:minmax(0,1fr);gap:16px}.tier{border-radius:26px;margin:0;padding:32px 28px 36px}.tier.gold{border-radius:26px;padding:38px 28px 40px}.gold .fold{height:230px;right:-62px;top:-34px}.gold .price b{font-size:62px}.colophon{grid-template-columns:minmax(0,1fr)}.ident .icon{width:112px;height:112px;margin-bottom:22px}}
+@media (max-width:560px){.gold .fold{height:136px;right:-20px;top:-26px;opacity:1}.gold .price{white-space:nowrap;font-size:18px}.gold .price b{font-size:56px}.spec{column-gap:24px}.spec dd{font-size:20px}.spec small{font-size:15px}}
 @media (max-width:900px){.home .lead{grid-template-columns:minmax(0,1fr);gap:44px;padding:24px 0 60px}.book{max-width:500px}.step,.planrow{grid-template-columns:minmax(0,1fr)}.albumsec{padding:64px 0}.spread{grid-template-columns:1fr 1fr}.opts{grid-template-columns:minmax(0,1fr)}.cv b{font-size:24px}#plan .phone{margin-top:8px}}
 </style>
 </head>
@@ -231,32 +258,46 @@ ul.stops{list-style:none;padding:0;margin:0;display:grid;gap:7px}
 </dl></div></section>
 
 <!-- EDIT: plans and prices -->
-<section class="soft" id="plus"><div class="wrap narrow">
+<section class="soft plus" id="plus"><div class="wrap">
 <h2>Free, with more in Plus</h2><p class="sub">Add as many stories and trips as you like for free. Plus is for saving your albums and planning more than one trip at a time.</p>
-<table class="plans"><thead><tr><td></td><th scope="col">Free <small>No cost</small></th><th scope="col">reWind Plus <small>About US$2 a month or US$20 a year</small></th></tr></thead><tbody>
-<tr><th scope="row">Stories and trips</th><td>Unlimited</td><td>Unlimited</td></tr>
-<tr><th scope="row">Photo albums</th><td>Design and preview</td><td>Save as PDF or JPG</td></tr>
-<tr><th scope="row">Album themes</th><td>Classic</td><td>All eight</td></tr>
-<tr><th scope="row">Upcoming trip plans</th><td>One at a time</td><td>Unlimited</td></tr>
-<tr><th scope="row">Finding places</th><td>Search by name or address</td><td>Search, with Google suggestions as you type</td></tr>
-</tbody></table>
-<p class="fine">Prices vary by country, and the app shows the exact price in your currency before you buy. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends. If you stop, your stories, trips and existing plans stay. See the <a href="./terms">Terms of Use</a>.</p>
+<div class="tiers">
+<div class="tier"><h3>Free</h3><p class="price"><b>US$0</b></p><p class="per">No account, no time limit</p>
+<ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>Unlimited stories and trips</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>Design and preview albums<small>In the Classic theme</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>One upcoming trip plan at a time</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>Find places by name or address</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>Story map and memories on this day</span></li></ul></div>
+<div class="tier gold"><svg class="fold" viewBox="265 172 535 680" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="pa" gradientUnits="userSpaceOnUse" x1="300" y1="200" x2="720" y2="800"><stop offset="0" stop-color="#fdeccd"/><stop offset=".45" stop-color="#e6c48d"/><stop offset="1" stop-color="#d3a86f"/></linearGradient>
+<linearGradient id="pb" gradientUnits="userSpaceOnUse" x1="500" y1="600" x2="720" y2="810"><stop offset="0" stop-color="#8f6535"/><stop offset=".35" stop-color="#bd9058"/><stop offset="1" stop-color="#eccf9c"/></linearGradient>
+</defs>
+<g fill="none" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"><g stroke="url(#pb)"><path d="M475 578L695 787"/></g><g stroke="url(#pa)"><path d="M330 787V357A120 120 0 0 1 450 237H615A121 121 0 0 1 675 463L475 578"/></g></g>
+</svg><h3>reWind Plus</h3><p class="price"><b>US$2</b> a month</p><p class="per">or US$20 a year, about US$4 less than paying monthly</p>
+<p class="all">Everything in Free, and:</p>
+<ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>Save albums as PDF or JPG<small>Print them, post them or send them to family</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>All eight album themes</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>Unlimited upcoming trip plans</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span>Google place suggestions as you type</span></li></ul></div>
+</div>
+<p class="fine">Prices are approximate and vary by country. The app shows the exact price in your currency before you buy. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends. If you stop, your stories, trips and existing plans stay. See the <a href="./terms">Terms of Use</a>.</p>
 </div></section>
 <section class="priv" id="private"><div class="wrap"><h2>Your memories stay on your iPhone</h2><div><p>Your stories, photos and trips are stored on your phone, not on our servers. We can’t see them. There are no ads and no advertising trackers in the app.</p><p>Maps, weather, place suggestions and subscriptions do connect to outside services. The <a href="./privacy">Privacy Policy</a> lists what each one receives.</p><p>Because we don’t hold a copy, please back up your iPhone regularly.</p></div></div></section>
 
 <!-- EDIT: facts about the app -->
-<section class="block" id="details"><div class="wrap">
-<h2>App details</h2>
-<dl class="facts">
-<dt>Works on</dt><dd>iPhone with iOS 16.4 or later</dd>
-<dt>Price</dt><dd>Free, with an optional reWind Plus subscription</dd>
-<dt>Language</dt><dd>English</dd>
-<dt>Internet</dt><dd>Needed for maps, place search, weather and purchases. Your saved stories and plans open offline.</dd>
-<dt>Permissions</dt><dd>Photos and location, both optional</dd>
-<dt>Availability</dt><dd>Coming soon to the App Store</dd>
-<dt>Made by</dt><dd><a href="https://www.rencalago.com/about">Ren Calago</a>, an independent developer in the Philippines</dd>
-<dt>Contact</dt><dd><a href="mailto:rencalago@gmail.com">rencalago@gmail.com</a>, or visit <a href="./support">Support</a></dd>
-</dl></div></section>
+<section class="block" id="details"><div class="wrap colophon">
+<div class="ident"><svg class="icon" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="ka" gradientUnits="userSpaceOnUse" x1="300" y1="200" x2="720" y2="800"><stop offset="0" stop-color="#fdeccd"/><stop offset=".45" stop-color="#e6c48d"/><stop offset="1" stop-color="#d3a86f"/></linearGradient>
+<linearGradient id="kb" gradientUnits="userSpaceOnUse" x1="500" y1="600" x2="720" y2="810"><stop offset="0" stop-color="#8f6535"/><stop offset=".35" stop-color="#bd9058"/><stop offset="1" stop-color="#eccf9c"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" rx="230" fill="#24211d"/><g fill="none" stroke-width="106" stroke-linecap="round" stroke-linejoin="round"><g stroke="url(#kb)"><path d="M475 578L695 787"/></g><g stroke="url(#ka)"><path d="M330 787V357A120 120 0 0 1 450 237H615A121 121 0 0 1 675 463L475 578"/></g></g>
+</svg><h2>App details</h2><p>reWind is made by <a href="https://www.rencalago.com/about">Ren Calago</a>, an independent developer in the Philippines.</p>
+<!-- EDIT: change this line when the app is live -->
+<p class="avail">Coming soon to the App Store</p></div>
+<div><dl class="spec">
+<div><dt>Works on</dt><dd>iPhone<small>iOS 16.4 or later</small></dd></div>
+<div><dt>Price</dt><dd>Free<small>Optional reWind Plus subscription</small></dd></div>
+<div><dt>Language</dt><dd>English</dd></div>
+<div><dt>Account</dt><dd>None needed<small>Nothing to sign up for</small></dd></div>
+<div><dt>Offline</dt><dd>Saved stories and plans<small>Maps, place search, weather and purchases need internet</small></dd></div>
+<div><dt>Permissions</dt><dd>Photos and location<small>Both optional</small></dd></div>
+</dl>
+<div class="reach"><p><b>Questions about reWind?</b> Write to <a href="mailto:rencalago@gmail.com">rencalago@gmail.com</a></p><a class="btn dark" href="./support">Visit support</a></div></div>
+</div></section>
 </main>
 <footer><div class="wrap"><span>© 2026 Ren Calago</span><nav aria-label="Footer"><a href="./">About reWind</a><a href="./support">Support</a><a href="./privacy">Privacy Policy</a><a href="./terms">Terms of Use</a><a href="https://www.rencalago.com/">rencalago.com</a></nav></div></footer>
 </body>
