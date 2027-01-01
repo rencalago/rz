@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/limasawa-island-southern-leyte-beach-aerial.jpg",
+    postNumber: 394,
+    title: "Limasawa Island Travel Guide: History, Beaches & Snorkeling",
+    desc: "Plan a Limasawa Island trip: boat schedule and fares via Padre Burgos, the First Mass shrine, Dakdak Beach, snorkeling spots, where to stay and costs.",
+    datePublished: "1 January 2027",
+    comments: 0,
+    link: "./limasawa-island-travel-guide",
+    location: "Limasawa, Southern Leyte",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/sinulog-grand-parade-dancer-santo-nino-cebu.jpg",
     postNumber: 393,
     title: "Sinulog 2027 Parade: Where to Watch, Street by Street",
