@@ -1,5 +1,17 @@
 let newPostTwo = [
   {
+    category: "Travel",
+    imagesrc: "./Images/featured-images/devotees-raised-hands-crowd.jpg",
+    postNumber: 396,
+    title: "Fiesta Señor 2027: Novena Masses, Walk with Jesus and Mary",
+    desc: "Fiesta Señor 2027 in Cebu: daily novena Mass times in Cebuano and English, Walk with Jesus on January 7, Walk with Mary on January 14, routes and dress code.",
+    datePublished: "1 January 2027",
+    comments: 0,
+    link: "./fiesta-senor-2027-novena-masses-walk-with-jesus-mary",
+    location: "Cebu City, Cebu",
+    author: "Ren Calago",
+  },
+  {
     category: "News",
     imagesrc: "./Images/featured-images/cclex-bridge-cebu-sunset.jpg",
     postNumber: 395,
@@ -1399,7 +1411,7 @@ let newPostTwo = [
     title: "Sinulog 2027 Schedule of Events: Day-by-Day Calendar",
     desc: "Sinulog 2027 day by day: Fiesta Señor dates, the January 16 processions, the January 17 Grand Parade program, all 37 contingents and road closure tips.",
     datePublished: "24 November 2026",
-    dateModified: "29 December 2026",
+    dateModified: "1 January 2027",
     comments: 0,
     link: "./sinulog-2027-schedule-of-events",
     location: "Cebu City, Cebu",
