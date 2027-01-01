@@ -1,5 +1,17 @@
 let newPostTwo = [
   {
+    category: "News",
+    imagesrc: "./Images/featured-images/cclex-bridge-cebu-sunset.jpg",
+    postNumber: 395,
+    title: "CCLEX Toll 2027: New Rates, RFID and How to Cross to Cordova",
+    desc: "CCLEX toll rates for 2027: ₱117 for cars and ₱73 for small motorcycles. See who gets the rebate, how to get an RFID, and how to cross to Cordova by jeepney.",
+    datePublished: "1 January 2027",
+    comments: 0,
+    link: "./cclex-toll-2027-rates-rfid-cordova",
+    location: "Cordova, Cebu",
+    author: "Ren Calago",
+  },
+  {
     category: "Travel",
     imagesrc: "./Images/featured-images/limasawa-island-southern-leyte-beach-aerial.jpg",
     postNumber: 394,
@@ -4079,6 +4091,7 @@ let newPostTwo = [
     title: "Cordova, Cebu: Why It's the Most-Visited Town in 2026",
     desc: "Cordova topped Cebu Province arrivals in 2026. How to get there via CCLEX, island hopping, Day-as mangroves, Bantayan Bay sandbar, bakasi and costs to expect.",
     datePublished: "16 October 2026",
+    dateModified: "1 January 2027",
     comments: 0,
     link: "./cordova-cebu-most-visited-town-2026",
     location: "Cordova, Cebu",
