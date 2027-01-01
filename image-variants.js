@@ -277,6 +277,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/subic-beach-matnog-sorsogon-pink-sand.jpg": [1169, 400, 720],
   "featured-images/sumilon-oslob-tour-swimming.jpg": [900, 400],
   "featured-images/sunset-dumaguete-blvd.jpeg": [1024, 400, 720],
+  "featured-images/taal-volcano-from-tagaytay.jpg": [900, 400],
   "featured-images/taal-volcano-view-from-tagaytay.jpg": [900, 400, 720],
   "featured-images/tagaytay-food-trip-filipino-dishes-table.jpg": [900, 400],
   "featured-images/tagaytay-restaurants-taal-volcano-view.jpg": [1000, 400, 720],

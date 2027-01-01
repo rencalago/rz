@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/taal-volcano-from-tagaytay.jpg",
+    postNumber: 398,
+    title: "Where to Stay in Tagaytay: Best Areas for Every Budget",
+    desc: "Where to stay in Tagaytay by area: Rotonda, Sky Ranch, Mahogany Market, Picnic Grove and Alfonso, with room rates, condo fees and tips for a real Taal view.",
+    datePublished: "2 January 2027",
+    comments: 0,
+    link: "./where-to-stay-in-tagaytay-best-areas",
+    location: "Tagaytay City, Cavite",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/flower-farm-pink-blooms-mountain-view.jpg",
     postNumber: 397,
     title: "Atok, Benguet Flower Farms: Fees, Roads and Best Months",
