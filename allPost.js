@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/sinulog-grand-parade-dancer-santo-nino-cebu.jpg",
+    postNumber: 393,
+    title: "Sinulog 2027 Parade: Where to Watch, Street by Street",
+    desc: "Where to watch the Sinulog 2027 Grand Parade on January 17: the best streets and seats, expected road closures, how to walk in, where to stay and how to leave.",
+    datePublished: "1 January 2027",
+    comments: 0,
+    link: "./sinulog-2027-where-to-watch-grand-parade",
+    location: "Cebu City, Cebu",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/ati-atihan-festival.jpg",
     postNumber: 392,
     title: "Ati-Atihan Festival 2027 Guide: Schedule and Where to Stay",
