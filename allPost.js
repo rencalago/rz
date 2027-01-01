@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/flower-farm-pink-blooms-mountain-view.jpg",
+    postNumber: 397,
+    title: "Atok, Benguet Flower Farms: Fees, Roads and Best Months",
+    desc: "Atok, Benguet flower farms guide: Northern Blossom and Haight's Place fees and hours, Halsema Highway road conditions, cherry blossoms and the best months.",
+    datePublished: "1 January 2027",
+    comments: 0,
+    link: "./atok-benguet-flower-farms-fees-road-conditions-best-months",
+    location: "Atok, Benguet",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/devotees-raised-hands-crowd.jpg",
     postNumber: 396,
     title: "Fiesta Señor 2027: Novena Masses, Walk with Jesus and Mary",
