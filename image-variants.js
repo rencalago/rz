@@ -124,6 +124,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/davao-food-trip-durian-stall.jpg": [1000, 400, 720],
   "featured-images/davao-samal-island-cove-turquoise-water.jpg": [864, 400],
   "featured-images/davao-samal-island.jpg": [1600, 400],
+  "featured-images/devotees-raised-hands-crowd.jpg": [1200, 400, 720],
   "featured-images/dinagat-islands-travel-guide-outrigger-boats.jpg": [688, 400],
   "featured-images/divilacan-isabela-beach-pacific-coast.jpg": [1200, 400],
   "featured-images/don-carlos-gothong-avenue-arch.jpg": [1000, 400, 720],
