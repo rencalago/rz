@@ -1,7 +1,7 @@
 let newPostTwo = [
   {
     category: "News",
-    imagesrc: "./Images/featured-images/cordova-most-visited-town-in-2026.jpg",
+    imagesrc: "./Images/featured-images/cclex-bridge-cebu-sunset.jpg",
     postNumber: 395,
     title: "CCLEX Toll 2027: New Rates, RFID and How to Cross to Cordova",
     desc: "CCLEX toll rates for 2027: ₱117 for cars and ₱73 for small motorcycles. See who gets the rebate, how to get an RFID, and how to cross to Cordova by jeepney.",
