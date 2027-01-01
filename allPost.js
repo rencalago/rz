@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/boracay-white-beach-sunset-palm-trees.jpg",
+    postNumber: 399,
+    title: "Valentine's Day 2027 Getaways in the Philippines: 6 Ideas",
+    desc: "Plan a Valentine's Day getaway in the Philippines for 2027: Tagaytay, Siquijor, Dauin, El Nido, Coron and Boracay, with costs for two and weekend plans.",
+    datePublished: "2 January 2027",
+    comments: 0,
+    link: "./valentines-day-getaways-philippines",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/taal-volcano-from-tagaytay.jpg",
     postNumber: 398,
     title: "Where to Stay in Tagaytay: Best Areas for Every Budget",
