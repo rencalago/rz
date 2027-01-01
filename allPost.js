@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/tagaytay-food-trip-filipino-dishes-table.jpg",
+    postNumber: 391,
+    title: "10 Underrated Food Destinations in the Philippines",
+    desc: "Ten underrated food destinations in the Philippines, with what to eat in each, the best hour to go, and easy picks for noodles, seafood, sweets or a day trip.",
+    datePublished: "1 January 2027",
+    comments: 0,
+    link: "./underrated-food-destinations-in-the-philippines",
+    location: "Philippines",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/tagaytay-ridge-road-taal-lake.jpg",
     postNumber: 390,
     title: "Best Weekend Getaways Near Manila Without Flying",
