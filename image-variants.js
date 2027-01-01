@@ -262,6 +262,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/sinadya-festival-2026-roxas-city-guitar-jam.jpg": [900, 400],
   "featured-images/sinulog-2027-festival-queen-santo-nino.jpg": [1000, 400],
   "featured-images/sinulog-festival-dancers-santo-nino-cebu.jpg": [960, 400],
+  "featured-images/sinulog-grand-parade-dancer-santo-nino-cebu.jpg": [1000, 400, 720],
   "featured-images/sinulog-in-cebu.jpg": [600, 400],
   "featured-images/siomai-sa-tisa.jpg": [1400, 400, 720],
   "featured-images/siquijor-folk-healing-sunset-beach.jpg": [1024, 400, 720],
