@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/ati-atihan-festival.jpg",
+    postNumber: 392,
+    title: "Ati-Atihan Festival 2027 Guide: Schedule and Where to Stay",
+    desc: "Ati-Atihan Festival 2027 peaks on 17 January in Kalibo. See the day-by-day schedule to expect, how to join the sadsad, where to stay and how to get there.",
+    datePublished: "1 January 2027",
+    comments: 0,
+    link: "./ati-atihan-festival-kalibo-travel-guide",
+    location: "Kalibo, Aklan",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/tagaytay-food-trip-filipino-dishes-table.jpg",
     postNumber: 391,
     title: "10 Underrated Food Destinations in the Philippines",
@@ -3724,7 +3736,7 @@ let newPostTwo = [
     title: "Ati-Atihan and Dinagyang 2027: January Festival Guide",
     desc: "Ati-Atihan and Dinagyang 2027 compared: which January festival suits you, the Sinulog clash on 17 January, and how to get to Kalibo and Iloilo from Cebu.",
     datePublished: "18 October 2026",
-    dateModified: "8 December 2026",
+    dateModified: "1 January 2027",
     comments: 0,
     link: "./ati-atihan-dinagyang-2027",
     festival: [{ name: "Ati-Atihan", place: "Kalibo, Aklan", month: 1, start: "2027-01-17", end: "2027-01-17", region: "visayas", when: "Main Sunday on 17 January 2027", about: "Painted faces, drums and crowds that dance through Kalibo's streets for the Santo Niño." }, { name: "Dinagyang", place: "Iloilo City", month: 1, start: "2027-01-22", end: "2027-01-24", region: "visayas", when: "22 to 24 January 2027; Tribes Competition on 24 January", about: "Iloilo's choreographed warrior-tribe performances on the fourth weekend of January." }],
