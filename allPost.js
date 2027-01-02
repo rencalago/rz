@@ -1,6 +1,19 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/pahiyas-festival-lucban-decorated-houses.jpg",
+    postNumber: 402,
+    title: "Pahiyas Festival 2027: Lucban Date, Route and Travel Tips",
+    desc: "Pahiyas Festival 2027 is on Saturday, May 15, in Lucban, Quezon. See how the day runs, how to find the route, bus and jeepney fares, and where to stay.",
+    datePublished: "2 January 2027",
+    comments: 0,
+    link: "./pahiyas-festival-lucban-travel-guide",
+    location: "Lucban, Quezon Province",
+    author: "Ren Calago",
+    festival: [{ name: "Pahiyas", place: "Lucban, Quezon", month: 5, start: "2027-05-15", end: "2027-05-15", region: "luzon", when: "Every 15 May", about: "Houses dressed in rice wafers called kiping, fruit and vegetables for the feast of San Isidro." }],
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/davao-city-downtown-street.jpg",
     postNumber: 401,
     title: "Where to Stay in Davao City: Best Areas by Trip Plan",
