@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/osmenia-peak-mantalongon-dalaguete-cebu.jpg",
+    postNumber: 403,
+    title: "Casino Peak Dalaguete: Hike, Fees and Osmeña Peak Compared",
+    desc: "Casino Peak in Dalaguete, Cebu takes 10 to 30 minutes to climb and costs about ₱50. See the trail, fares, guide rules and how it compares with Osmeña Peak.",
+    datePublished: "2 January 2027",
+    comments: 0,
+    link: "./casino-peak-dalaguete-hike-fees-vs-osmena-peak",
+    location: "Dalaguete, Cebu",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/pahiyas-festival-lucban-decorated-houses.jpg",
     postNumber: 402,
     title: "Pahiyas Festival 2027: Lucban Date, Route and Travel Tips",
