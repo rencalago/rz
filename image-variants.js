@@ -221,6 +221,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/osmena-peak-traverse-to-kawasan.jpg": [1024, 400],
   "featured-images/osmenia-peak-mantalongon-dalaguete-cebu.jpg": [800, 400],
   "featured-images/pagadian-city-hill-road-illana-bay.jpg": [1000, 400],
+  "featured-images/pahiyas-festival-lucban-decorated-houses.jpg": [900, 400],
   "featured-images/palawan-quiet-beach-bangka-kayak.jpg": [1200, 400, 720],
   "featured-images/pampanga-food-trip.jpg": [1000, 400, 720],
   "featured-images/panagbenga-festival-in-baguio-city.jpg": [2000, 400],
