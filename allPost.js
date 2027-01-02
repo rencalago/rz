@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/batanes-itinerary-stone-house.jpg",
+    postNumber: 404,
+    title: "Batanes Itinerary: 4 or 5 Days in Batan and Sabtang",
+    desc: "A 4 or 5 day Batanes itinerary for Batan and Sabtang, with boat times, the 2026 online registration, flights from Clark, daily costs and a bad-weather plan.",
+    datePublished: "3 January 2027",
+    comments: 0,
+    link: "./batanes-itinerary-4-or-5-days",
+    location: "Batanes",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/osmenia-peak-mantalongon-dalaguete-cebu.jpg",
     postNumber: 403,
     title: "Casino Peak Dalaguete: Hike, Fees and Osmeña Peak Compared",
