@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/davao-city-downtown-street.jpg",
+    postNumber: 401,
+    title: "Where to Stay in Davao City: Best Areas by Trip Plan",
+    desc: "Where to stay in Davao City by area and next stop: Downtown, Bajada, Agdao, Lanang or Ecoland, with room rates, pool hotels and tips for early departures.",
+    datePublished: "2 January 2027",
+    comments: 0,
+    link: "./where-to-stay-in-davao-city-best-areas",
+    location: "Davao City, Davao del Sur",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/kadaugan-sa-mactan-battle-reenactment-warriors.jpg",
     postNumber: 400,
     title: "Kadaugan sa Mactan 2027: Schedule and Visitor Guide",
