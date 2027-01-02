@@ -1,6 +1,18 @@
 let newPostTwo = [
   {
     category: "Travel",
+    imagesrc: "./Images/featured-images/kadaugan-sa-mactan-battle-reenactment-warriors.jpg",
+    postNumber: 400,
+    title: "Kadaugan sa Mactan 2027: Schedule and Visitor Guide",
+    desc: "Kadaugan sa Mactan 2027 falls on Tuesday, April 27. See the schedule of activities, reenactment time, road advice and where to watch at the Liberty Shrine.",
+    datePublished: "2 January 2027",
+    comments: 0,
+    link: "./kadaugan-sa-mactan-schedule-visitor-guide",
+    location: "Lapu-Lapu City, Cebu",
+    author: "Ren Calago",
+  },
+  {
+    category: "Travel",
     imagesrc: "./Images/featured-images/boracay-white-beach-sunset-palm-trees.jpg",
     postNumber: 399,
     title: "Valentine's Day 2027 Getaways in the Philippines: 6 Ideas",

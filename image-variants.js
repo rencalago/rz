@@ -165,6 +165,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/iwahig-firefly-watching-puerto-princesa.jpg": [682, 400],
   "featured-images/jaro-cathedral-belfry-iloilo-heritage-walk.jpg": [1024, 400],
   "featured-images/kaamulan-festival-bukidnon-street-dancers.jpg": [640, 400],
+  "featured-images/kadaugan-sa-mactan-battle-reenactment-warriors.jpg": [735, 400],
   "featured-images/kadayawan-festival-dancer-davao.jpg": [900, 400],
   "featured-images/kalanggaman-island.jpg": [758, 400],
   "featured-images/kawa-bath-in-antique.jpg": [672, 400],
