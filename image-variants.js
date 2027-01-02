@@ -44,6 +44,7 @@ export const IMAGE_VARIANTS = {
   "featured-images/baler-ditumabo-falls.jpg": [1920, 400],
   "featured-images/balicasag-virgin-island-bohol-philippines.jpg": [1376, 400, 720],
   "featured-images/banaue-rice-terraces.jpg": [1920, 400],
+  "featured-images/batanes-itinerary-stone-house.jpg": [900, 400],
   "featured-images/batanes.jpg": [1984, 400],
   "featured-images/beginner-friendly-hikes-philippines.jpg": [768, 400],
   "featured-images/best-beaches-philippines-region-by-region.jpg": [768, 400],
